@@ -1,0 +1,1264 @@
+{
+  "vak": "Biologie",
+  "hoofdstuk": "12 - Voeding en vertering",
+  "methode": "10 voor Biologie havo",
+  "scope": "12.1 t/m 12.4",
+  "totaal_vragen": 71,
+  "leerdoelen": [
+    {
+      "leerdoel_id": 37,
+      "leerdoel_titel": "Voedingsstoffen",
+      "paragraaf": "12.1",
+      "uitleg_tekst": "Er zijn zes typen voedingsstoffen: koolhydraten, vetten, eiwitten, mineralen, vitamines en water. Koolhydraten en vetten zijn vooral brandstoffen, eiwitten, water en mineralen vooral bouwstoffen, vitamines hulpstoffen. Een overschot aan glucose wordt opgeslagen als de reservestoffen glycogeen en vet. Vezels zijn geen voedingsstof, maar bevorderen de darmperistaltiek. Een goede samenstelling van voedingsstoffen is belangrijk voor de homeostase.",
+      "begrippen": [
+        {
+          "begrip": "voedingsstoffen",
+          "definitie": "nutriënten; stoffen die het organisme uit de voeding opneemt en die als bouw- of brandstoffen of als beschermende stoffen in het lichaam gebruikt worden"
+        },
+        {
+          "begrip": "voedingsmiddelen",
+          "definitie": "alles wat je drinkt en eet, zoals een boterham, een appel, melk of cola"
+        },
+        {
+          "begrip": "homeostase",
+          "definitie": "(handhaving van een) constant inwendig milieu"
+        },
+        {
+          "begrip": "brandstoffen",
+          "definitie": "voedingsstoffen die vooral als energiebron dienen: koolhydraten en vetten"
+        },
+        {
+          "begrip": "bouwstoffen",
+          "definitie": "voedingsstoffen waarmee het lichaam wordt opgebouwd: vooral eiwitten, water en mineralen"
+        },
+        {
+          "begrip": "hulpstoffen",
+          "definitie": "stoffen die een rol spelen bij de stofwisselingsprocessen, zoals vitamines"
+        },
+        {
+          "begrip": "voedingsvezel",
+          "definitie": "organische stof in plantaardige voeding, meestal onverteerbaar; stimuleert de darmperistaltiek"
+        },
+        {
+          "begrip": "vitamine",
+          "definitie": "organische stof die in kleine hoeveelheden nodig is voor het goed verlopen van de celstofwisseling; de meeste vitamines kun je zelf niet maken"
+        },
+        {
+          "begrip": "essentiële vetzuren",
+          "definitie": "onverzadigde vetzuren die de mens niet zelf kan maken"
+        },
+        {
+          "begrip": "essentiële aminozuren",
+          "definitie": "aminozuren die de mens niet kan maken"
+        },
+        {
+          "begrip": "hemoglobine",
+          "definitie": "Hb; ijzerhoudende rode kleurstof in rode bloedcellen; in staat zuurstof en koolstofdioxide te binden"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "37.1",
+          "subdoel_titel": "Zes typen voedingsstoffen en hun functie",
+          "uitleg_tekst": "Brandstoffen: koolhydraten en vetten. Bouwstoffen: eiwitten, water en mineralen (en vet in celmembranen en zenuwstelsel). Hulpstoffen: vitamines. Reservestoffen: glycogeen en vet. Een goede samenstelling van voedingsstoffen helpt het inwendig milieu constant te houden (homeostase).",
+          "vragen": [
+            {
+              "id": 503,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke van deze stoffen behoren tot de zes typen voedingsstoffen?",
+              "opties": [
+                "Mineralen",
+                "Vezels",
+                "Water",
+                "Vitamines",
+                "Additieven"
+              ],
+              "juiste_antwoorden": [
+                0,
+                2,
+                3
+              ],
+              "uitleg": "De zes voedingsstoffen zijn koolhydraten, vetten, eiwitten, mineralen, vitamines en water. Vezels worden niet tot de voedingsstoffen gerekend (je verteert ze niet) en additieven zijn stoffen die een producent toevoegt."
+            },
+            {
+              "id": 504,
+              "type": "multiple_choice",
+              "vraag": "Welke voedingsstoffen zijn vooral brandstoffen?",
+              "opties": [
+                "Koolhydraten en vetten",
+                "Eiwitten en mineralen",
+                "Vitamines en water",
+                "Eiwitten, water en mineralen"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Koolhydraten en vetten zijn de belangrijkste energiebronnen. Eiwitten, water en mineralen zijn vooral bouwstoffen; vitamines zijn hulpstoffen."
+            },
+            {
+              "id": 505,
+              "type": "invullen",
+              "vraag": "Vitamines ondersteunen de stofwisselingsreacties, bijvoorbeeld de werking van enzymen. Daarom noem je vitamines ___.",
+              "juiste_antwoord": "hulpstoffen",
+              "uitleg": "Vitamines heb je maar in kleine hoeveelheden nodig, maar ze zorgen ervoor dat stofwisselingsreacties goed verlopen."
+            },
+            {
+              "id": 506,
+              "type": "multiple_choice",
+              "vraag": "Je eet meer koolhydraten dan je lichaam direct nodig heeft. In welke vorm wordt het overschot opgeslagen?",
+              "opties": [
+                "Als eiwit in de spieren",
+                "Als zetmeel in de lever en de spieren",
+                "Als de reservestoffen glycogeen en vet",
+                "Als vezels in de dikke darm"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Het overschot aan glucose wordt opgeslagen als glycogeen en vet. Eiwitten kun je niet als reserve opslaan en zetmeel is een plantaardige stof."
+            },
+            {
+              "id": 507,
+              "type": "choose_all_that_apply",
+              "vraag": "Waarvoor gebruikt je lichaam vetten?",
+              "opties": [
+                "Als brandstof",
+                "Als reservestof",
+                "Als bouwstof in celmembranen en het zenuwstelsel",
+                "Als hulpstof die enzymen ondersteunt",
+                "Als bouwstof voor hemoglobine"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Vet is een brandstof met een hoog energierendement, overschot wordt reservevet, en vet is bouwstof in celmembranen en het zenuwstelsel. Vitamines zijn de hulpstoffen; voor hemoglobine is het mineraal ijzer nodig."
+            },
+            {
+              "id": 508,
+              "type": "multiple_choice",
+              "vraag": "Wat is het verband tussen voedselvertering en homeostase?",
+              "opties": [
+                "Vertering zorgt dat de lichaamstemperatuur stijgt na het eten",
+                "Vertering levert de stoffen om het inwendig milieu constant te houden",
+                "Homeostase zorgt ervoor dat voedsel niet wordt verteerd",
+                "Vertering en homeostase hebben in het lichaam helemaal niets met elkaar te maken"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Homeostase is de handhaving van een constant inwendig milieu. Daarvoor is een goede samenstelling van voedingsstoffen nodig; de vertering breekt die af tot moleculen die de cellen kunnen opnemen."
+            },
+            {
+              "id": 509,
+              "type": "volgorde",
+              "vraag": "Zet de stappen in de juiste volgorde: van een boterham tot energie in een spiercel.",
+              "opties": {
+                "A": "Glucose wordt in het bloed opgenomen",
+                "B": "Je eet een boterham (voedingsmiddel)",
+                "C": "De spiercel verbrandt glucose als brandstof",
+                "D": "Zetmeel wordt in het darmkanaal afgebroken tot glucose"
+              },
+              "juiste_antwoord": "1:B, 2:D, 3:A, 4:C",
+              "uitleg": "Een voedingsmiddel bevat voedingsstoffen (zetmeel). Die worden verteerd tot glucose, opgenomen in het bloed en in de cellen gebruikt als brandstof."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "37.2",
+          "subdoel_titel": "Koolhydraten, vetten en eiwitten in je voeding",
+          "uitleg_tekst": "Aardappelen, brood, rijst en pasta leveren vooral zetmeel, dat wordt afgebroken tot glucose. Olie, boter, noten en vette vis bevatten vetten (glycerol + vetzuren); essentiële vetzuren zoals linolzuur kun je niet zelf maken. Vlees, eieren en melk bevatten eiwitten; essentiële aminozuren moeten in je voedsel zitten. Eiwitten zijn bouwstof voor cellen, bot, spieren, bloed, enzymen, afweerstoffen en hormonen.",
+          "vragen": [
+            {
+              "id": 510,
+              "type": "multiple_choice",
+              "vraag": "Wat is de belangrijkste koolhydraat in aardappelen, brood, rijst en pasta?",
+              "opties": [
+                "Glycogeen",
+                "Cellulose",
+                "Lactose",
+                "Zetmeel"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Zetmeel is de belangrijkste koolhydraat in deze voedingsmiddelen. Het wordt in het darmkanaal afgebroken tot glucose. Glycogeen is dierlijk en cellulose is een onverteerbare vezel."
+            },
+            {
+              "id": 511,
+              "type": "invullen",
+              "vraag": "Vetzuren die je lichaam niet zelf kan maken en die dus in je voedsel moeten zitten, heten ___ vetzuren.",
+              "juiste_antwoord": "essentiële",
+              "uitleg": "Daarom is een kleine hoeveelheid vet in je voedsel noodzakelijk. Linolzuur is een voorbeeld van een essentieel vetzuur."
+            },
+            {
+              "id": 512,
+              "type": "multiple_choice",
+              "vraag": "Een veganist eet geen vlees, eieren of zuivel. Wat moet hij volgens het boek vooral in de gaten houden?",
+              "opties": [
+                "Dat hij geen koolhydraten meer eet",
+                "Dat hij extra vezels uit vlees haalt",
+                "Voldoende plantaardige eiwitten met de juiste aminozuren",
+                "Dat hij genoeg vezels uit dierlijke producten binnenkrijgt"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Essentiële aminozuren moeten in je voedsel zitten. Er zijn veel plantaardige voedingsmiddelen die voldoende eiwitten bevatten met geschikte verhoudingen van aminozuren."
+            },
+            {
+              "id": 513,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke stoffen in je lichaam zijn eiwitten?",
+              "opties": [
+                "Enzymen",
+                "Afweerstoffen",
+                "Hormonen (veel ervan)",
+                "Glycogeen",
+                "Linolzuur"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Eiwitten zijn de bouwstof voor cellen, bot, spieren en bloed, en ook enzymen, afweerstoffen en hormonen zijn eiwitten. Glycogeen is een koolhydraat; linolzuur is een vetzuur."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "37.3",
+          "subdoel_titel": "Water, vitamines, mineralen en vezels",
+          "uitleg_tekst": "Je cellen bestaan voor 70% uit water; je hebt dagelijks 2-2,5 liter nodig, waarvan je 1-1,5 liter moet drinken. Vitamines zijn hulpstoffen; bij gebrek ontstaan specifieke gebreksziekten. Mineralen zijn zouten en bouwstoffen: ijzer voor hemoglobine, kalk voor bot, jodium voor schildklierhormoon. Vezels (houtstof, cellulose) worden niet verteerd maar stimuleren de darmperistaltiek.",
+          "vragen": [
+            {
+              "id": 514,
+              "type": "multiple_choice",
+              "vraag": "In de tabel zie je de functies van vitamines. Bij welke vitamine past een tekort dat leidt tot een tragere bloedstolling?",
+              "opties": [
+                "Vitamine K",
+                "Vitamine A",
+                "Vitamine C",
+                "Vitamine E"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Vitamine K is van belang voor de bloedstolling en botaanmaak. Een tekort aan vitamine A geeft nachtblindheid, aan C scheurbuik en aan E bloedarmoede en spierzwakte.",
+              "afbeelding": "images/H12/12.1_fig5.jpeg"
+            },
+            {
+              "id": 515,
+              "type": "multiple_choice",
+              "vraag": "Een kind krijgt kromme benen en een scheve rug door Engelse ziekte (rachitis). Welke vitamine komt het tekort, volgens de tabel?",
+              "opties": [
+                "Vitamine B",
+                "Vitamine E",
+                "Vitamine K",
+                "Vitamine D"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Vitamine D is nodig voor de botopbouw. Het zit in vette vis, melk, ei en margarine en wordt in de huid gevormd onder invloed van zonlicht.",
+              "afbeelding": "images/H12/12.1_fig5.jpeg"
+            },
+            {
+              "id": 516,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke mineralen worden met de juiste functie genoemd?",
+              "opties": [
+                "IJzer voor de aanmaak van hemoglobine",
+                "Kalk voor de opbouw van botweefsel",
+                "Jodium voor het schildklierhormoon",
+                "IJzer voor de opbouw van tandglazuur",
+                "Jodium voor de bloedstolling"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "IJzer is nodig voor hemoglobine in rode bloedcellen, kalk voor botweefsel en jodium voor het schildklierhormoon. Fluor beschermt het tandglazuur en vitamine K helpt bij de bloedstolling."
+            },
+            {
+              "id": 517,
+              "type": "multiple_choice",
+              "vraag": "Waarom moeten vezels in je voedsel zitten, ook al zijn het geen voedingsstoffen?",
+              "opties": [
+                "Ze leveren veel glucose na vertering",
+                "Ze stimuleren de darmperistaltiek",
+                "Ze worden in de lever omgezet in vitamines",
+                "Ze zijn de belangrijkste bouwstof voor spieren"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Vezels, zoals houtstof en cellulose, worden niet verteerd. Ze stimuleren wel de darmperistaltiek, zodat de ontlasting goed gaat."
+            },
+            {
+              "id": 518,
+              "type": "multiple_choice",
+              "vraag": "Je lichaam heeft dagelijks 2 tot 2,5 liter water nodig. Hoeveel daarvan moet je ongeveer drinken?",
+              "opties": [
+                "1 tot 1,5 liter",
+                "2 tot 2,5 liter",
+                "0,5 liter",
+                "3 tot 4,5 liter"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Niet al het water hoef je te drinken: een deel krijg je binnen via je voedsel (zie de vochtbalans in het boek). Daarom hoef je 'maar' 1 tot 1,5 liter per dag te drinken."
+            },
+            {
+              "id": 519,
+              "type": "multiple_choice",
+              "vraag": "Waarom is ernstige diarree vooral gevaarlijk voor baby's en ouderen?",
+              "opties": [
+                "Door diarree verliezen ze vooral veel eiwitten",
+                "Diarree vernietigt bij hen alle vitamines en mineralen in het lichaam",
+                "Door watertekort ontstaat binnen een dag levensgevaar",
+                "Diarree zorgt voor een tekort aan vezels"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Watertekort heeft al snel ernstige gevolgen. Bij ernstige diarree verliest het lichaam veel water, wat binnen een dag levensgevaarlijk kan zijn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 38,
+      "leerdoel_titel": "Gezonde voeding",
+      "paragraaf": "12.2",
+      "uitleg_tekst": "Gezonde voeding bevat alle voedingsstoffen in de goede verhoudingen; de Schijf van Vijf helpt daarbij. Bederf door bacteriën en schimmels kun je tegengaan door te conserveren (steriliseren, pasteuriseren, invriezen, drogen, roken, vacuüm verpakken) of conserveringsmiddelen toe te voegen. Additieven zijn alle stoffen die een producent toevoegt: conserveringsmiddelen, emulgatoren, stabilisatoren, antioxidanten, kleurstoffen en smaakstoffen. Ze staan met een E-nummer op de verpakking, samen met ingrediënten en voedingswaarden.",
+      "begrippen": [
+        {
+          "begrip": "Schijf van Vijf",
+          "definitie": "voorlichtingsmodel voor gezond eten; de grootte van de vakken geeft de verhouding aan waarin je voedsel uit de verschillende vakken moet eten"
+        },
+        {
+          "begrip": "conserveringsmiddelen",
+          "definitie": "stoffen die worden toegevoegd om voedselbederf tegen te gaan, zoals zout, suiker, azijn, citroenzuur en vitamine C"
+        },
+        {
+          "begrip": "additieven",
+          "definitie": "alle stoffen die een voedselproducent aan een voedingsmiddel toevoegt"
+        },
+        {
+          "begrip": "steriliseren",
+          "definitie": "1. onvruchtbaar maken; 2. vrij van micro-organismen maken"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "38.1",
+          "subdoel_titel": "Voedingswaardetabel lezen",
+          "uitleg_tekst": "Op de verpakking staan ingrediënten (in volgorde van hoeveelheid) en de voedingswaarde per 100 g en per portie: energie, vetten (verzadigd en onverzadigd), koolhydraten (waarvan suikers), vezels, eiwitten en zout.",
+          "vragen": [
+            {
+              "id": 520,
+              "type": "multiple_choice",
+              "vraag": "Bekijk het etiket van de krokante muesli. Welke voedingsstof zit er per 100 g het meest in?",
+              "opties": [
+                "Vetten",
+                "Koolhydraten",
+                "Eiwitten",
+                "Vezels en zout"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Per 100 g bevat de muesli 58 g koolhydraten, 16 g vet, 13 g eiwit en 8,5 g vezels. Koolhydraten zijn dus de grootste groep.",
+              "afbeelding": "images/H12/12.2_fig3.jpeg"
+            },
+            {
+              "id": 521,
+              "type": "invullen",
+              "vraag": "Bekijk het etiket van de krokante muesli. Hoeveel gram eiwit bevat één schaaltje (40 g)? (alleen het getal, in hele grammen)",
+              "juiste_antwoord": "5",
+              "uitleg": "In de rechterkolom staat de voedingswaarde per schaaltje van 40 g: 5,0 g eiwitten. Per 100 g is dat 13 g.",
+              "afbeelding": "images/H12/12.2_fig3.jpeg"
+            },
+            {
+              "id": 522,
+              "type": "multiple_choice",
+              "vraag": "Op het etiket van de muesli staat 'antioxidant (E306)'. Wat betekent de E?",
+              "opties": [
+                "Dat het een essentiële voedingsstof is die je zelf niet kunt maken",
+                "Dat het een energierijke stof is",
+                "Dat het een emulgator is",
+                "Dat het additief een Europese goedkeuring heeft"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Additieven staan vaak met een E-nummer op de verpakking. De E staat voor Europese goedkeuring.",
+              "afbeelding": "images/H12/12.2_fig3.jpeg"
+            },
+            {
+              "id": 523,
+              "type": "choose_all_that_apply",
+              "vraag": "Bekijk het etiket van de muesli. Welke uitspraken zijn juist?",
+              "opties": [
+                "Er zitten meer onverzadigde dan verzadigde vetzuren in",
+                "Haver is het belangrijkste ingrediënt",
+                "Er zit meer suiker dan vet in per 100 g",
+                "Mensen met een notenallergie moeten opletten",
+                "Eén schaaltje levert meer dan de helft van de dagelijkse energie"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                3
+              ],
+              "uitleg": "Per 100 g: 2,0 g verzadigde tegenover 14 g onverzadigde vetzuren; 71% volkoren havervlok; 15 g suikers tegenover 16 g vet; het is gemaakt in een bedrijf waar ook noten worden verwerkt. Een schaaltje levert 745 kJ van de 8400 kJ per dag, dus veel minder dan de helft.",
+              "afbeelding": "images/H12/12.2_fig3.jpeg"
+            },
+            {
+              "id": 524,
+              "type": "multiple_choice",
+              "vraag": "Wat geeft het kleine vak voor vet en olie in de Schijf van Vijf aan?",
+              "opties": [
+                "Dat vet geen voedingsstof is",
+                "Dat je helemaal geen vet nodig hebt",
+                "Dat je zuinig moet zijn met vet, om overgewicht te voorkomen",
+                "Dat vet alleen een bouwstof is en geen brandstof voor je cellen"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "De grootte van de vakken geeft de verhouding aan. Je hebt wel wat vet nodig (essentiële vetzuren), maar je moet er zuinig mee zijn om overgewicht te voorkomen."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "38.2",
+          "subdoel_titel": "Conservering en additieven",
+          "uitleg_tekst": "Voedsel bestaat uit organische stoffen waar bacteriën en schimmels van leven, vooral als het vochtig en warm is. Conserveren gaat bederf tegen. Natuurlijke conserveringsmiddelen zijn zout, suiker, azijn, citroenzuur en vitamine C. Emulgatoren en stabilisatoren houden een voedingsmiddel in de juiste meng- en stevigheidstoestand (margarine, ketchup). Vermelding van additieven is verplicht, onder andere vanwege allergieën.",
+          "vragen": [
+            {
+              "id": 525,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke stoffen zijn natuurlijke conserveringsmiddelen?",
+              "opties": [
+                "Zout",
+                "Azijn",
+                "Vitamine C",
+                "Emulgatoren",
+                "Kleurstoffen"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Zout, suiker, azijn, citroenzuur en vitamine C zijn natuurlijke conserveringsmiddelen. Emulgatoren en kleurstoffen zijn ook additieven, maar ze gaan geen bederf tegen."
+            },
+            {
+              "id": 526,
+              "type": "multiple_choice",
+              "vraag": "Waarvoor dienen emulgatoren en stabilisatoren in bijvoorbeeld margarine en ketchup?",
+              "opties": [
+                "Ze houden het product in de juiste meng- en stevigheidstoestand",
+                "Ze doden bacteriën en schimmels in het product",
+                "Ze geven het product een mooiere kleur",
+                "Ze verhogen de voedingswaarde en het aantal vitamines van het product"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Emulgatoren en stabilisatoren zorgen ervoor dat het voedingsmiddel goed gemengd en stevig blijft. Conserveringsmiddelen gaan bederf tegen en kleurstoffen geven kleur."
+            },
+            {
+              "id": 527,
+              "type": "invullen",
+              "vraag": "Alle stoffen die een voedselproducent aan een voedingsmiddel toevoegt, noem je ___.",
+              "juiste_antwoord": "additieven",
+              "uitleg": "Voorbeelden zijn conserveringsmiddelen, emulgatoren, stabilisatoren, antioxidanten, kleurstoffen en smaakstoffen."
+            },
+            {
+              "id": 528,
+              "type": "multiple_choice",
+              "vraag": "Waarom bederft voedsel sneller als het vochtig en warm wordt bewaard?",
+              "opties": [
+                "Enzymen in het voedsel denatureren dan sneller",
+                "De additieven lossen dan op in het vocht",
+                "Het voedsel neemt dan zuurstof op uit de lucht en wordt daardoor giftig",
+                "Bacteriën en schimmels groeien dan beter op de organische stoffen"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Voedsel bestaat uit organische stoffen waar bacteriën en schimmels van leven. Bij vocht en warmte groeien ze snel en bederft het voedsel."
+            },
+            {
+              "id": 529,
+              "type": "multiple_choice",
+              "vraag": "Waarom zijn producenten wettelijk verplicht om additieven op de verpakking te vermelden?",
+              "opties": [
+                "Additieven zijn altijd ongezond",
+                "Sommige mensen zijn allergisch voor bepaalde additieven",
+                "Alleen kunstmatige additieven moeten vermeld worden",
+                "Zodat je kunt zien hoeveel energie en hoeveel vet het product levert per portie"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Of ze nu natuurlijk of kunstmatig zijn: additieven moeten vermeld worden, omdat sommige mensen er allergisch voor zijn."
+            },
+            {
+              "id": 530,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke methoden zijn manieren om voedsel te conserveren?",
+              "opties": [
+                "Pasteuriseren",
+                "Invriezen",
+                "Roken",
+                "Emulgeren",
+                "Vacuüm verpakken"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2,
+                4
+              ],
+              "uitleg": "Steriliseren, pasteuriseren, invriezen, drogen, roken en vacuüm verpakken zijn conserveringsmethoden. Emulgeren is het verdelen van vet in kleine druppeltjes (door gal of emulgatoren)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 39,
+      "leerdoel_titel": "Vertering in mond, slokdarm en maag",
+      "paragraaf": "12.3",
+      "uitleg_tekst": "Vertering maakt voedsel geschikt voor resorptie: opname in het bloed. Mechanische vertering is kauwen, verkleinen en kneden; chemische vertering gebeurt door enzymen. In de mond splitst amylase uit speeksel zetmeel. Slikken is een reflex; huig en strotklepje sluiten neusholte en luchtpijp af. De slokdarm duwt voedsel met peristaltiek naar de maag. Maagsap bevat slijm, zoutzuur en pepsine; pepsine start de eiwitvertering in een zeer zuur milieu.",
+      "begrippen": [
+        {
+          "begrip": "mechanische vertering",
+          "definitie": "het kauwen, verkleinen en kneden van voedsel"
+        },
+        {
+          "begrip": "chemische vertering",
+          "definitie": "vertering door enzymen, die de voedseldeeltjes in steeds kleinere stukken knippen"
+        },
+        {
+          "begrip": "resorptie",
+          "definitie": "opname van stoffen in het bloed door middel van actief transport"
+        },
+        {
+          "begrip": "speeksel",
+          "definitie": "door speekselklieren geproduceerd waterig vocht; bestaat uit water, slijm en amylase"
+        },
+        {
+          "begrip": "amylase",
+          "definitie": "zetmeelafbrekend enzym"
+        },
+        {
+          "begrip": "maltose",
+          "definitie": "moutsuiker; disacharide, bestaande uit twee glucosemoleculen"
+        },
+        {
+          "begrip": "tanderosie",
+          "definitie": "het afslijten van tandglazuur; kan niet meer herstellen"
+        },
+        {
+          "begrip": "reflex",
+          "definitie": "een snelle, onwillekeurige en voorspelbare reactie op een prikkel"
+        },
+        {
+          "begrip": "peristaltiek",
+          "definitie": "wormachtige golvende beweging van holle organen; ontstaat door achtereenvolgende samentrekking en ontspanning van kring- en lengtespieren"
+        },
+        {
+          "begrip": "maagsap",
+          "definitie": "sap uit klieren in de maagwand; bestaat uit slijm, zoutzuur en pepsine"
+        },
+        {
+          "begrip": "pepsine",
+          "definitie": "eiwitsplitsend enzym"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "39.1",
+          "subdoel_titel": "Mechanische en chemische vertering",
+          "uitleg_tekst": "Het doel van vertering is voedingsstoffen zo te bewerken dat ze in het bloed opgenomen kunnen worden. Mechanisch: kauwen, verkleinen, kneden. Chemisch: enzymen uit verteringsklieren knippen voedseldeeltjes in steeds kleinere stukken.",
+          "vragen": [
+            {
+              "id": 531,
+              "type": "multiple_choice",
+              "vraag": "Wat is het verschil tussen mechanische en chemische vertering?",
+              "opties": [
+                "Bij chemische vertering knippen enzymen de moleculen in kleinere stukken",
+                "Bij mechanische vertering worden moleculen door zuren afgebroken",
+                "Chemische vertering gebeurt alleen in de mond",
+                "Bij mechanische vertering worden de voedingsstoffen via de darmwand opgenomen in het bloed"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Mechanische vertering is verkleinen en kneden (kauwen, maagbewegingen). Chemische vertering gebeurt door enzymen die moleculen in kleinere stukken knippen. Opname in het bloed heet resorptie."
+            },
+            {
+              "id": 532,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke voorbeelden zijn mechanische vertering?",
+              "opties": [
+                "Kauwen met tanden en kiezen",
+                "Het kneden van voedsel door de maagwand",
+                "Het splitsen van zetmeel door amylase",
+                "Het splitsen van eiwitten door pepsine",
+                "Het husselen van voedsel met je tong"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                4
+              ],
+              "uitleg": "Kauwen, kneden en husselen verkleinen en mengen het voedsel: mechanische vertering. Amylase en pepsine zijn enzymen, dus dat is chemische vertering."
+            },
+            {
+              "id": 533,
+              "type": "invullen",
+              "vraag": "Het opnemen van voedingsstoffen in het bloed noem je ___.",
+              "juiste_antwoord": "resorptie",
+              "uitleg": "Het doel van de vertering is voedingsstoffen zo te bewerken dat ze via de darmwand in het bloed kunnen worden opgenomen: resorptie."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "39.2",
+          "subdoel_titel": "Mond en slikken",
+          "uitleg_tekst": "In de mond wordt voedsel verkleind en vermengd met speeksel uit de speekselklieren. Amylase splitst zetmeel. Bacteriën maken van suiker zuren die tandglazuur aantasten; ook zure frisdrank geeft tanderosie. Fluor beschermt het glazuur. Slikken is een reflex: de huig sluit de neusholte af, het strotklepje de luchtpijp.",
+          "vragen": [
+            {
+              "id": 534,
+              "type": "multiple_choice",
+              "vraag": "Je kauwt lang op een stuk brood en het gaat zoeter smaken. Hoe komt dat?",
+              "opties": [
+                "Pepsine uit speeksel splitst eiwitten in suikers",
+                "Je tong maakt suiker aan uit zetmeel",
+                "Amylase uit speeksel splitst zetmeel in kleinere koolhydraten",
+                "Bacteriën in de mond zetten het vet uit het brood om in zoete suikers"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Speeksel bevat amylase, dat zetmeel splitst in kleinere koolhydraten (zoals maltose) die zoet smaken. De vertering begint dus al voordat je doorslikt."
+            },
+            {
+              "id": 535,
+              "type": "multiple_choice",
+              "vraag": "Waardoor verslik je je meestal niet tijdens het slikken?",
+              "opties": [
+                "De slokdarm ligt vóór de luchtpijp",
+                "Het strotklepje sluit de luchtpijp af en de huig de neusholte",
+                "De tong sluit de luchtpijp af",
+                "De luchtpijp trekt zich tijdens het slikken samen door peristaltiek"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Tijdens het slikken duwt de voedselbrok de huig omhoog (neusholte dicht) en het strotklepje omlaag (luchtpijp dicht). De slokdarm ligt juist áchter de luchtpijp."
+            },
+            {
+              "id": 536,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke uitspraken over tanden en tandglazuur zijn juist?",
+              "opties": [
+                "Bacteriën maken van suiker zuren die het tandglazuur aantasten",
+                "Tanderosie kan niet meer herstellen",
+                "Fluor verhardt en beschermt het tandglazuur",
+                "Tanden hebben twee of drie wortels",
+                "Mond spoelen met cola beschermt tegen tanderosie"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Zuren van bacteriën en zure dranken tasten het glazuur aan; tanderosie herstelt niet; fluor beschermt. Tanden hebben één wortel en kiezen twee of drie. Spoelen met water (niet met cola!) verkleint de kans op tanderosie."
+            },
+            {
+              "id": 537,
+              "type": "volgorde",
+              "vraag": "Zet de stappen van het slikken in de juiste volgorde.",
+              "opties": {
+                "A": "De tong duwt de voedselbrok achter in de mond",
+                "B": "De voedselbrok wordt de slokdarm in geduwd",
+                "C": "De keelholte knijpt samen en het strottenhoofd komt omhoog",
+                "D": "De voedselbrok duwt de huig omhoog en het strotklepje omlaag"
+              },
+              "juiste_antwoord": "1:A, 2:D, 3:C, 4:B",
+              "uitleg": "Zodra de tong de brok naar achteren duwt, start de slikreflex. Huig en strotklepje sluiten neusholte en luchtpijp af, de keelholte knijpt samen en de brok gaat de slokdarm in."
+            },
+            {
+              "id": 538,
+              "type": "invullen",
+              "vraag": "Het enzym in speeksel dat zetmeel splitst, heet ___.",
+              "juiste_antwoord": "amylase",
+              "uitleg": "Amylase splitst zetmeel in kleinere koolhydraten. De naam komt van amylum (zetmeel) + -ase."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "39.3",
+          "subdoel_titel": "Slokdarm en maag",
+          "uitleg_tekst": "Peristaltiek: achter de voedselbrok trekken de spieren samen, ter hoogte ervan ontspannen ze. De maag is rekbaar, slaat voedsel tijdelijk op en kneedt het. Maagsap (2,5 liter per etmaal) bevat slijm (beschermt de maagwand), zoutzuur (lage pH, doodt bacteriën) en pepsine (start eiwitvertering).",
+          "vragen": [
+            {
+              "id": 539,
+              "type": "multiple_choice",
+              "vraag": "Hoe wordt een voedselbrok door peristaltiek verder geduwd?",
+              "opties": [
+                "De zwaartekracht laat de brok naar beneden vallen",
+                "Trilhaartjes in de wand vegen de brok verder",
+                "De spieren vóór de brok trekken samen en zuigen hem zo steeds verder het darmkanaal in",
+                "Achter de brok trekken de spieren samen en ter hoogte van de brok ontspannen ze"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Bij peristaltiek maken spieren in de wand knijpbewegingen, zoals wanneer je een balletje door een slang duwt. Dat gebeurt in het hele darmkanaal, niet alleen in de slokdarm."
+            },
+            {
+              "id": 540,
+              "type": "choose_all_that_apply",
+              "vraag": "Waaruit bestaat maagsap?",
+              "opties": [
+                "Slijm",
+                "Zoutzuur",
+                "Pepsine",
+                "Gal",
+                "Amylase"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Maagsap bestaat uit slijm, zoutzuur en pepsine. Gal komt uit de lever (via de galblaas) en amylase zit in speeksel en alvleessap."
+            },
+            {
+              "id": 541,
+              "type": "multiple_choice",
+              "vraag": "Wat is de functie van het slijm in maagsap?",
+              "opties": [
+                "Het neutraliseert het zoutzuur volledig",
+                "Het splitst eiwitten in aminozuren",
+                "Het vormt een beschermend laagje op de maagwand",
+                "Het emulgeert de vetten in het voedsel tot kleine druppeltjes"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Maagsap is zo agressief (zoutzuur, pepsine) dat de maagwand beschermd moet worden. Dat doet het slijm. Neutraliseren gebeurt pas in de twaalfvingerige darm door bicarbonaat."
+            },
+            {
+              "id": 542,
+              "type": "multiple_choice",
+              "vraag": "Welke twee functies heeft het zoutzuur in de maag?",
+              "opties": [
+                "Het zorgt voor de lage pH voor pepsine en doodt bacteriën",
+                "Het splitst zetmeel en emulgeert vetten",
+                "Het beschermt de maagwand en neutraliseert het voedsel",
+                "Het splitst eiwitten in aminozuren en maakt vitamine K aan"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Zoutzuur zorgt voor het heel zure milieu waarin pepsine het best werkt. De extreem zure omstandigheden doden bovendien veel bacteriën en andere parasieten."
+            },
+            {
+              "id": 543,
+              "type": "invullen",
+              "vraag": "In de maag start de eiwitvertering door het enzym ___.",
+              "juiste_antwoord": "pepsine",
+              "uitleg": "Pepsine is een eiwitsplitsend enzym dat het best werkt in een heel zuur milieu. Die lage pH komt door het zoutzuur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 40,
+      "leerdoel_titel": "Darmen, resorptie en darmmicrobioom",
+      "paragraaf": "12.3",
+      "uitleg_tekst": "De maagportier laat zure voedselbrij beetje bij beetje door naar de twaalfvingerige darm. Daar komen alvleessap (enzymen en bicarbonaat, pH wordt ongeveer 8) en gal (emulgeert vet zodat lipase goed werkt). In de dunne darm (ca. 5 m) voltooit darmsap de vertering tot monosachariden, vetzuren, glycerol en aminozuren, die worden geresorbeerd. Darmplooien, darmvlokken en microvilli vergroten het oppervlak tot 32 m². In de dikke darm leeft het darmmicrobioom, dat onder andere vitamine K maakt; hier wordt veel water geresorbeerd.",
+      "begrippen": [
+        {
+          "begrip": "maagportier",
+          "definitie": "kringspier tussen de maag en de twaalfvingerige darm die zure voedselbrij beetje bij beetje doorlaat"
+        },
+        {
+          "begrip": "twaalfvingerige darm",
+          "definitie": "eerste deel van de dunne darm, ongeveer 30 cm lang (12 duim), waarin de afvoerbuizen van alvleesklier en galblaas uitmonden"
+        },
+        {
+          "begrip": "alvleessap",
+          "definitie": "sap uit de alvleesklier met verteringsenzymen en bicarbonaat, dat het zoutzuur uit de maag neutraliseert"
+        },
+        {
+          "begrip": "pancreas",
+          "definitie": "alvleesklier"
+        },
+        {
+          "begrip": "gal",
+          "definitie": "geelgroenige vloeistof die continu door de lever wordt geproduceerd en in de galblaas wordt opgeslagen; emulgeert vetten"
+        },
+        {
+          "begrip": "emulgeren",
+          "definitie": "het verdelen van vetten in microscopisch kleine druppeltjes"
+        },
+        {
+          "begrip": "darmsap",
+          "definitie": "sap uit klieren in de wand van de dunne darm met enzymen die de vertering voltooien"
+        },
+        {
+          "begrip": "vetzuur",
+          "definitie": "carbonzuur met een koolstofketen die langer is dan tien koolstofatomen"
+        },
+        {
+          "begrip": "darmvlokken",
+          "definitie": "kleine uitstulpingen op de darmplooien van de dunne darm die het oppervlak vergroten"
+        },
+        {
+          "begrip": "microvilli",
+          "definitie": "uitstulpingen van het celmembraan van darmepitheelcellen"
+        },
+        {
+          "begrip": "appendix",
+          "definitie": "wormvormig aanhangsel van de blinde darm"
+        },
+        {
+          "begrip": "darmmicrobioom",
+          "definitie": "de honderden soorten bacteriën, schimmels en virussen die in de dikke darm van voedselresten leven"
+        },
+        {
+          "begrip": "rectum",
+          "definitie": "endeldarm"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "40.1",
+          "subdoel_titel": "Twaalfvingerige darm: alvleessap en gal",
+          "uitleg_tekst": "De maagportier gaat pas weer open als de vorige portie geneutraliseerd is. Alvleessap bevat enzymen voor koolhydraten, eiwitten en vetten en bicarbonaat dat de pH op ongeveer 8 brengt. Gal wordt gemaakt door de lever, opgeslagen in de galblaas en emulgeert vetten, zodat lipase goed kan werken.",
+          "vragen": [
+            {
+              "id": 544,
+              "type": "multiple_choice",
+              "vraag": "Wat is de functie van gal?",
+              "opties": [
+                "Het splitst vetten in glycerol en vetzuren",
+                "Het neutraliseert het zoutzuur uit de maag",
+                "Het start de vertering van eiwitten in de twaalfvingerige darm",
+                "Het emulgeert vetten, zodat lipase beter kan werken"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Gal bevat geen enzymen. Het verdeelt vet in microscopisch kleine druppeltjes (emulgeren), zodat het vetsplitsende enzym lipase een groter oppervlak heeft om op te werken. Neutraliseren doet het bicarbonaat uit alvleessap."
+            },
+            {
+              "id": 545,
+              "type": "multiple_choice",
+              "vraag": "Welk orgaan maakt gal?",
+              "opties": [
+                "De galblaas",
+                "De lever",
+                "De alvleesklier",
+                "De twaalfvingerige darm"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Gal wordt continu door de lever geproduceerd en daarna opgeslagen in de galblaas. Bij vetrijk voedsel in de twaalfvingerige darm komt er gal bij."
+            },
+            {
+              "id": 546,
+              "type": "multiple_choice",
+              "vraag": "Wat is een andere naam voor de alvleesklier?",
+              "opties": [
+                "Pancreas",
+                "Rectum",
+                "Appendix",
+                "Twaalfvingerige darm"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Pancreas is de officiële naam voor de alvleesklier. Rectum is de endeldarm en de appendix is het wormvormig aanhangsel van de blinde darm."
+            },
+            {
+              "id": 547,
+              "type": "invullen",
+              "vraag": "Het verdelen van vetten in microscopisch kleine druppeltjes door gal noem je ___.",
+              "juiste_antwoord": "emulgeren",
+              "uitleg": "Door emulgeren wordt het oppervlak van het vet veel groter, zodat het enzym lipase het vet sneller kan afbreken."
+            },
+            {
+              "id": 548,
+              "type": "multiple_choice",
+              "vraag": "Waarom bevat alvleessap bicarbonaat?",
+              "opties": [
+                "Om eiwitten in aminozuren te splitsen",
+                "Om bacteriën in de darm te doden",
+                "Om het zure voedsel te neutraliseren tot de optimum-pH van ongeveer 8",
+                "Om vetten in microscopisch kleine druppeltjes te verdelen voor lipase"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Bicarbonaat neutraliseert het zoutzuur uit de maag. De pH wordt ongeveer 8: de optimum-pH voor de enzymen uit de alvleesklier."
+            },
+            {
+              "id": 549,
+              "type": "multiple_choice",
+              "vraag": "Wanneer gaat de maagportier weer open om een nieuwe portie voedselbrij door te laten?",
+              "opties": [
+                "Zodra de maag helemaal leeg is",
+                "Als de vorige portie in de twaalfvingerige darm geneutraliseerd is",
+                "Als er gal in de maag terechtkomt",
+                "Elke keer dat je een nieuwe hap voedsel doorslikt, via een reflex"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "De maagportier (een kringspier) laat een kleine portie zure brij door en sluit dan. Hij gaat pas weer open als die portie door alvleessap minder zuur is geworden."
+            },
+            {
+              "id": 550,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke organen monden met een afvoerbuis uit in de twaalfvingerige darm?",
+              "opties": [
+                "Alvleesklier",
+                "Galblaas",
+                "Speekselklieren",
+                "Maag",
+                "Dikke darm"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1
+              ],
+              "uitleg": "In de twaalfvingerige darm monden de afvoerbuizen van de alvleesklier (alvleessap) en de galblaas (gal) uit. De maag is via de maagportier verbonden, maar dat is geen afvoerbuis van een klier.",
+              "afbeelding": "images/H12/12.3_fig1.jpeg"
+            }
+          ]
+        },
+        {
+          "subdoel_id": "40.2",
+          "subdoel_titel": "Dunne darm en resorptie",
+          "uitleg_tekst": "Darmsap bevat enzymen die de vertering voltooien tot de eindproducten monosachariden, vetzuren, glycerol en aminozuren. Water en verteringsproducten worden door de darmwandcellen opgenomen en afgegeven aan weefselvocht en bloed; grotere vetzuren gaan via de lymfevaten. Darmplooien, darmvlokken en microvilli vergroten het oppervlak tot 32 m².",
+          "vragen": [
+            {
+              "id": 551,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke stoffen zijn eindproducten van de voedselvertering?",
+              "opties": [
+                "Monosachariden",
+                "Aminozuren",
+                "Glycerol en vetzuren",
+                "Zetmeel",
+                "Maltose"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "De vertering eindigt bij monosachariden, aminozuren, glycerol en vetzuren: kleine moleculen die geresorbeerd kunnen worden. Zetmeel en maltose moeten eerst nog verder gesplitst worden."
+            },
+            {
+              "id": 552,
+              "type": "volgorde",
+              "vraag": "Zet de oppervlaktevergrotingen van de dunne darm in volgorde van groot naar klein.",
+              "opties": {
+                "A": "Microvilli op de darmwandcellen",
+                "B": "Darmvlokken op de darmplooien",
+                "C": "Darmplooien in de darmwand"
+              },
+              "juiste_antwoord": "1:C, 2:B, 3:A",
+              "uitleg": "De darmwand is geplooid; op de plooien zitten darmvlokken (ongeveer 3500 per cm²); de darmwandcellen zelf hebben microvilli. Samen geven ze een werkzaam oppervlak van 32 m²."
+            },
+            {
+              "id": 553,
+              "type": "multiple_choice",
+              "vraag": "Waarom is het grote oppervlak van de dunne darm belangrijk?",
+              "opties": [
+                "Het zorgt ervoor dat er meer darmsap wordt gemaakt",
+                "Het zorgt ervoor dat er meer bacteriën kunnen leven",
+                "Hoe groter het oppervlak, hoe langzamer het voedsel door de darm wordt geduwd",
+                "Hoe groter het oppervlak, hoe meer stoffen per tijdseenheid worden opgenomen"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "De bouw van de dunne darmwand is aangepast aan de resorptiefunctie: een groot oppervlak betekent snelle opname van veel voedingsstoffen in korte tijd."
+            },
+            {
+              "id": 554,
+              "type": "invullen",
+              "vraag": "Microscopisch kleine uitstulpingen van het celmembraan van darmwandcellen heten ___.",
+              "juiste_antwoord": "microvilli",
+              "uitleg": "Microvilli zijn de derde (en kleinste) oppervlaktevergroting van de dunne darm, na de darmplooien en de darmvlokken."
+            },
+            {
+              "id": 555,
+              "type": "multiple_choice",
+              "vraag": "Hoe komen de grotere vetzuren na resorptie in het bloed terecht?",
+              "opties": [
+                "Direct via de haarvaten in de darmvlok",
+                "Via de galblaas",
+                "Via de lymfevaten",
+                "Via de dikke darm"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Bijna alle verteringsproducten gaan via weefselvocht naar het bloed, maar de grotere vetzuren worden via de lymfevaten afgevoerd en komen zo uiteindelijk in het bloed."
+            },
+            {
+              "id": 556,
+              "type": "multiple_choice",
+              "vraag": "In de figuur zie je het darmkanaal. Waar wordt de vertering voltooid en vindt de meeste resorptie van voedingsstoffen plaats?",
+              "opties": [
+                "In de dunne darm",
+                "In de maag",
+                "In de dikke darm",
+                "In de endeldarm"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "In de dunne darm voltooit darmsap de vertering en worden verteringsproducten geresorbeerd. In de dikke darm worden geen enzymen meer afgescheiden; daar wordt vooral water geresorbeerd.",
+              "afbeelding": "images/H12/12.3_fig1.jpeg"
+            }
+          ]
+        },
+        {
+          "subdoel_id": "40.3",
+          "subdoel_titel": "Dikke darm en darmmicrobioom",
+          "uitleg_tekst": "In de dikke darm (ca. 1,5 m) is de vertering voltooid. Onverteerde resten zijn voedsel voor het darmmicrobioom (ongeveer evenveel bacteriën als lichaamscellen), dat nuttige stoffen maakt zoals vitamine K voor de bloedstolling. De dikke darm resorbeert die stoffen en veel water (ruim 8 liter per dag zit in verteringssappen). De ontlasting wordt in de endeldarm opgeslagen; de anus is een kringspier.",
+          "vragen": [
+            {
+              "id": 557,
+              "type": "multiple_choice",
+              "vraag": "Waarom is een gezond darmmicrobioom belangrijk?",
+              "opties": [
+                "De microben verteren zetmeel tot glucose in de maag",
+                "De microben maken gal voor de vetvertering",
+                "De microben voorkomen dat er water uit de darminhoud in het bloed wordt geresorbeerd",
+                "De microben maken nuttige stoffen, zoals vitamine K voor de bloedstolling"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Het darmmicrobioom leeft van voedselresten en produceert als afvalproduct nuttige stoffen, zoals vitamine K. De dikke darm resorbeert die stoffen."
+            },
+            {
+              "id": 558,
+              "type": "multiple_choice",
+              "vraag": "Waarom is langdurige hevige diarree gevaarlijk?",
+              "opties": [
+                "De maag kan dan geen pepsine meer maken",
+                "Het lichaam verliest veel water en kan snel uitdrogen",
+                "Er ontstaan dan te veel darmvlokken",
+                "De lever stopt dan met de productie van gal voor de vetvertering"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "In de verteringssappen komt dagelijks ruim acht liter water in het darmkanaal. De dikke darm resorbeert dat water terug. Bij diarree gebeurt dat niet en droogt het lichaam uit."
+            },
+            {
+              "id": 559,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke uitspraken over de dikke darm zijn juist?",
+              "opties": [
+                "Er worden geen verteringsenzymen meer afgescheiden",
+                "Er wordt veel water geresorbeerd",
+                "Het darmmicrobioom leeft hier van voedselresten",
+                "Hier wordt eiwit verteerd door pepsine",
+                "De appendix zit aan het eind van de endeldarm"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "In de dikke darm is de vertering voltooid: er worden geen enzymen meer gemaakt, wel water geresorbeerd, en het microbioom leeft er. Pepsine werkt in de maag; de appendix zit aan de blinde darm."
+            },
+            {
+              "id": 560,
+              "type": "invullen",
+              "vraag": "Het laatste deel van de dikke darm, waar de ontlasting wordt opgeslagen, heet de ___.",
+              "juiste_antwoord": "endeldarm",
+              "uitleg": "De endeldarm (rectum) wordt afgesloten door de anus, een kringspier. Ook hier kunnen nog stoffen worden geresorbeerd, zoals medicijnen uit zetpillen."
+            },
+            {
+              "id": 561,
+              "type": "volgorde",
+              "vraag": "Zet de delen van het darmkanaal in de volgorde waarin het voedsel ze passeert.",
+              "opties": {
+                "A": "Dikke darm",
+                "B": "Endeldarm",
+                "C": "Dunne darm",
+                "D": "Maag",
+                "E": "Twaalfvingerige darm",
+                "F": "Mond",
+                "G": "Slokdarm"
+              },
+              "juiste_antwoord": "1:F, 2:G, 3:D, 4:E, 5:C, 6:A, 7:B",
+              "uitleg": "Het darmkanaal begint bij de mond en eindigt bij de anus aan het eind van de endeldarm. De twaalfvingerige darm is het eerste deel van de dunne darm.",
+              "afbeelding": "images/H12/12.3_fig1.jpeg"
+            },
+            {
+              "id": 562,
+              "type": "multiple_choice",
+              "vraag": "Wat is een 'blindedarmontsteking' eigenlijk?",
+              "opties": [
+                "Een ontsteking van de appendix, het wormvormig aanhangsel",
+                "Een ontsteking van de hele dikke darm",
+                "Een ontsteking van de endeldarm",
+                "Een ontsteking van het eerste, doodlopende deel van de dikke darm zelf"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "De blinde darm zelf is niet ontstoken, alleen het wormvormig aanhangsel eraan: de appendix. Officieel heet het appendicitis."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "40.4",
+          "subdoel_titel": "Verteringssappen en hun plaats",
+          "uitleg_tekst": "Speeksel (mond): amylase voor zetmeel. Maagsap (maag): pepsine voor eiwit, zoutzuur, slijm. Alvleessap (twaalfvingerige darm): enzymen voor koolhydraten, eiwitten en vetten plus bicarbonaat. Gal (lever → galblaas → twaalfvingerige darm): emulgeert vet. Darmsap (dunne darm): voltooit de vertering.",
+          "vragen": [
+            {
+              "id": 563,
+              "type": "multiple_choice",
+              "vraag": "Welk verteringssap bevat enzymen voor de vertering van koolhydraten, eiwitten én vetten?",
+              "opties": [
+                "Speeksel",
+                "Maagsap",
+                "Alvleessap",
+                "Gal uit de galblaas"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Alvleessap bevat verteringsenzymen voor alle drie de groepen. Speeksel bevat alleen amylase (zetmeel), maagsap pepsine (eiwit) en gal bevat helemaal geen enzymen."
+            },
+            {
+              "id": 564,
+              "type": "volgorde",
+              "vraag": "Zet de verteringssappen in de volgorde waarin ze met het voedsel in contact komen.",
+              "opties": {
+                "A": "Darmsap",
+                "B": "Alvleessap en gal",
+                "C": "Maagsap",
+                "D": "Speeksel"
+              },
+              "juiste_antwoord": "1:D, 2:C, 3:B, 4:A",
+              "uitleg": "Speeksel in de mond, maagsap in de maag, alvleessap en gal in de twaalfvingerige darm en darmsap in de rest van de dunne darm."
+            },
+            {
+              "id": 565,
+              "type": "multiple_choice",
+              "vraag": "Iemand heeft een verstopte afvoerbuis van de galblaas. Welke vertering verloopt dan slechter?",
+              "opties": [
+                "De vertering van zetmeel in de mond",
+                "De vertering van vetten",
+                "De vertering van eiwitten in de maag",
+                "De resorptie van water in de dikke darm"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Zonder gal wordt vet niet geëmulgeerd. Lipase kan dan minder goed werken, waardoor de vetvertering slechter verloopt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 41,
+      "leerdoel_titel": "Regeling van de voedselvertering",
+      "paragraaf": "12.4",
+      "uitleg_tekst": "De voedselvertering wordt geregeld door het zenuwstelsel en het hormoonstelsel. Vooral het autonome zenuwstelsel is betrokken via veel reflexen: de speekselreflex, de slikreflex, de peristaltiek, de maagsapproductie en de aandrang tot ontlasting. Regelkringen van hormonen regelen het openen en sluiten van de maagportier en de afscheiding van alvleessap. Bij zindelijkheid werken reflexen (autonoom) en de wil (animaal zenuwstelsel) samen.",
+      "begrippen": [
+        {
+          "begrip": "autonome zenuwstelsel",
+          "definitie": "deel van het zenuwstelsel dat processen regelt die niet onder invloed van de wil staan, zoals de reflexen tijdens de voedselvertering"
+        },
+        {
+          "begrip": "slikreflex",
+          "definitie": "reflex waardoor voedsel en vocht via de keelholte in de slokdarm komen"
+        },
+        {
+          "begrip": "speekselreflex",
+          "definitie": "het op gang komen van speekselproductie, bijvoorbeeld bij de gedachte aan lekker eten; op gang gebracht door de hersenen"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "41.1",
+          "subdoel_titel": "Reflexen en het autonome zenuwstelsel",
+          "uitleg_tekst": "Speekselreflex (al bij de gedachte aan eten), slikreflex, peristaltiek als reactie op voedsel, maagsapproductie zodra voedsel in de maag komt en de aandrang tot ontlasting zijn reflexen van het autonome zenuwstelsel.",
+          "vragen": [
+            {
+              "id": 566,
+              "type": "multiple_choice",
+              "vraag": "Welk deel van het zenuwstelsel is vooral betrokken bij de regeling van de voedselvertering?",
+              "opties": [
+                "Het animale zenuwstelsel",
+                "Alleen de grote hersenen",
+                "Het animale en autonome zenuwstelsel evenveel",
+                "Het autonome zenuwstelsel"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Bij de vertering spelen veel reflexen een rol, zoals slikken, peristaltiek en maagsapproductie. Die worden geregeld door het autonome zenuwstelsel, dat niet onder invloed van de wil staat."
+            },
+            {
+              "id": 567,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke processen bij de vertering verlopen reflexmatig?",
+              "opties": [
+                "Het slikken nadat de tong het voedsel naar achteren heeft geduwd",
+                "De peristaltiek in de slokdarm",
+                "De productie van maagsap als er voedsel in de maag komt",
+                "Het kauwen op een stuk brood",
+                "Het kiezen van wat je gaat eten"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Slikken, peristaltiek en maagsapproductie zijn reflexen. Kauwen en kiezen wat je eet doe je bewust, met je wil (animaal zenuwstelsel)."
+            },
+            {
+              "id": 568,
+              "type": "multiple_choice",
+              "vraag": "Je denkt aan je lievelingseten en het water loopt je in de mond. Hoe heet dit?",
+              "opties": [
+                "De slikreflex, op gang gebracht door de tong",
+                "Peristaltiek in de speekselklieren",
+                "De speekselreflex, op gang gebracht door de hersenen",
+                "Een hormonale regelkring tussen de maag en de alvleesklier"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Dit is de speekselreflex. Hij wordt al op gang gebracht door de hersenen, nog voordat er eten in je mond zit."
+            },
+            {
+              "id": 569,
+              "type": "invullen",
+              "vraag": "Door de ___ komen voedsel en vocht via de keelholte in de slokdarm. (één woord: een reflex)",
+              "juiste_antwoord": "slikreflex",
+              "uitleg": "Zodra je de voedselbrok met je tong achter in je mond hebt geduwd, verloopt het slikken als reflex. Je kunt het dan niet meer stoppen."
+            },
+            {
+              "id": 570,
+              "type": "multiple_choice",
+              "vraag": "Wat regelen hormonale regelkringen bij de voedselvertering volgens het boek?",
+              "opties": [
+                "Het openen en sluiten van de maagportier en de afscheiding van alvleessap",
+                "Het kauwen en het mengen met speeksel",
+                "De slikreflex en het sluiten van het strotklepje",
+                "De productie van vitamine K door het darmmicrobioom in de dikke darm"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Er zijn meerdere regelkringen van hormonen die de maagportier open en dicht laten gaan en de afscheiding van alvleessap regelen. Slikken en speekselproductie zijn reflexen."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "41.2",
+          "subdoel_titel": "Zindelijkheid: reflex en wil",
+          "uitleg_tekst": "Aan het eind van het darmkanaal regelen reflexen de aandrang voor de ontlasting. Kleine kinderen zijn daarom niet zindelijk. Tijdens zindelijkheidstraining leren ze de reflex te onderdrukken; dan werken het autonome zenuwstelsel (reflex) en het animale zenuwstelsel (wil) samen.",
+          "vragen": [
+            {
+              "id": 571,
+              "type": "multiple_choice",
+              "vraag": "Waarom zijn kleine kinderen nog niet zindelijk?",
+              "opties": [
+                "Hun endeldarm is nog niet volgroeid",
+                "Hun darmmicrobioom is nog niet aanwezig",
+                "Ze maken nog geen peristaltiek in de dikke darm en de endeldarm",
+                "De aandrang tot ontlasting is een reflex die ze nog niet kunnen onderdrukken"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Reflexen regelen de aandrang tot ontlasting. Tijdens zindelijkheidstraining leren kinderen deze reflex met hun wil te onderdrukken."
+            },
+            {
+              "id": 572,
+              "type": "multiple_choice",
+              "vraag": "Welke twee systemen regelen samen de gang naar het toilet bij iemand die zindelijk is?",
+              "opties": [
+                "Hormonen en het darmmicrobioom",
+                "Reflexen (autonoom zenuwstelsel) en de wil (animaal zenuwstelsel)",
+                "Peristaltiek en gal",
+                "De speekselreflex in de mond en de slikreflex in de keelholte"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Na zindelijkheidstraining wordt de ontlasting geregeld door reflexen van het autonome zenuwstelsel én door de wil (het animale zenuwstelsel), die de kringspier van de anus bewust kan bedienen."
+            },
+            {
+              "id": 573,
+              "type": "volgorde",
+              "vraag": "Zet de reflexen in de volgorde waarin ze tijdens de vertering van een maaltijd optreden.",
+              "opties": {
+                "A": "Maagsapproductie in de maag",
+                "B": "Peristaltiek in de slokdarm",
+                "C": "Speekselreflex bij de gedachte aan eten",
+                "D": "Slikreflex",
+                "E": "Aandrang tot ontlasting"
+              },
+              "juiste_antwoord": "1:C, 2:D, 3:B, 4:A, 5:E",
+              "uitleg": "De speekselreflex start al vóór het eten. Daarna volgen slikken, peristaltiek in de slokdarm, maagsapproductie zodra voedsel in de maag komt en ten slotte de aandrang tot ontlasting."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

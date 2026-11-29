@@ -1,0 +1,1873 @@
+{
+  "vak": "Biologie",
+  "hoofdstuk": "15 - Ecologie",
+  "methode": "10 voor Biologie havo",
+  "scope": "15.1 t/m 15.6",
+  "totaal_vragen": 108,
+  "leerdoelen": [
+    {
+      "leerdoel_id": 42,
+      "leerdoel_titel": "Ecosystemen",
+      "paragraaf": "15.1",
+      "uitleg_tekst": "Een ecosysteem is een begrensd gebied waarin abiotische factoren (niet-levend: klimaat, bodem, water) en biotische factoren (levend of ooit levend) een kenmerkende eenheid vormen. Organismen hebben voedingsrelaties, woonrelaties en voortplantingsrelaties. Het klimaat bepaalt de vegetatiegordels (biomen): tropisch regenwoud, grasland, woestijn, struikvegetatie, loofbos, naaldbos, toendra en poolijs. In Nederland zijn de ecosystemen door de mens beïnvloed: half-natuurlijke ecosystemen (duinen, wadden), ruigten en cultuurlandschappen (weidegebied, heide).",
+      "begrippen": [
+        {
+          "begrip": "ecosysteem",
+          "definitie": "min of meer duidelijk begrensd gebied waarin de abiotische en biotische factoren een kenmerkende eenheid vormen"
+        },
+        {
+          "begrip": "abiotische factor",
+          "definitie": "factor uit de levenloze wereld, zoals temperatuur, water of licht"
+        },
+        {
+          "begrip": "biotische factoren",
+          "definitie": "invloeden die het gevolg zijn van levende organismen"
+        },
+        {
+          "begrip": "bioom",
+          "definitie": "ecosysteem op wereldniveau, bijvoorbeeld: woestijn, tropisch regenwoud, toendra"
+        },
+        {
+          "begrip": "vegetatiegordels",
+          "definitie": "zones op aarde met een kenmerkende plantengroei die bij een klimaatgebied hoort; ze komen overeen met de grote ecosystemen"
+        },
+        {
+          "begrip": "biodiversiteit",
+          "definitie": "soortenrijkdom"
+        },
+        {
+          "begrip": "cultuurlandschap",
+          "definitie": "landschap dat door de mens is ontstaan en wordt onderhouden, zoals het weidegebied en de heide"
+        },
+        {
+          "begrip": "ruigten",
+          "definitie": "gebieden waar geen beheer plaatsvindt en de natuur haar gang kan gaan, zoals randen langs bossen en spoorlijnen"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "42.1",
+          "subdoel_titel": "Abiotisch, biotisch en relaties",
+          "uitleg_tekst": "Droogte, waterstand en bodemgesteldheid zijn abiotische factoren. Planten, dieren en ook dode bomen en kadavers zijn biotische factoren. Relaties tussen organismen: voedingsrelaties (eten en gegeten worden), woonrelaties (hol in een boom) en voortplantingsrelaties (paren, broeden, zorgen voor jongen).",
+          "vragen": [
+            {
+              "id": 574,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke factoren zijn biotische factoren?",
+              "opties": [
+                "Een kadaver van een konijn",
+                "Een dode boom",
+                "Regenwormen in de bodem",
+                "De waterstand in een weiland",
+                "De bodemsoort klei"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Biotische factoren leven of hebben geleefd; dus ook een dode boom en een kadaver horen erbij. De waterstand en de bodemsoort zijn abiotische (niet-levende) factoren."
+            },
+            {
+              "id": 575,
+              "type": "multiple_choice",
+              "vraag": "Een specht maakt een hol in een boom om in te broeden. Om welke twee soorten relaties gaat het?",
+              "opties": [
+                "Een woonrelatie en een voortplantingsrelatie",
+                "Een voedingsrelatie en een woonrelatie",
+                "Alleen een voedingsrelatie met de boom",
+                "Een voedingsrelatie en een voortplantingsrelatie met insecten"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Het hol is een woonplek (woonrelatie) en het broeden hoort bij de voortplanting (voortplantingsrelatie). Als de specht insecten uit de boom eet, is dat een voedingsrelatie, maar daar gaat deze situatie niet over."
+            },
+            {
+              "id": 576,
+              "type": "multiple_choice",
+              "vraag": "Waarom groeit helmgras goed in droog, stuivend duinzand?",
+              "opties": [
+                "Het slaat water op in dikke stengels zoals een cactus",
+                "Het groeit alleen in de winter, als het zand nat is",
+                "Het heeft heel lange wortels die bij het diepe grondwater komen",
+                "Het neemt water op uit de zoute zeelucht via de huidmondjes in zijn bladeren"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Helmgras is aangepast aan de abiotische factoren van de duinen: de lange wortels bereiken het dieper gelegen grondwater. In een natte omgeving zou het wegrotten."
+            },
+            {
+              "id": 577,
+              "type": "invullen",
+              "vraag": "Een begrensd gebied waarin abiotische en biotische factoren een kenmerkende eenheid vormen, heet een ___.",
+              "juiste_antwoord": "ecosysteem",
+              "uitleg": "Voorbeelden van ecosystemen in Nederland zijn de duinen, een dennenbos, een weiland, een meertje en het waddengebied."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "42.2",
+          "subdoel_titel": "Klimaat en de grote ecosystemen (biomen)",
+          "uitleg_tekst": "Het klimaat (temperatuur, lucht, wind, neerslag) en de bodemgesteldheid bepalen welk ecosysteem ontstaat. Tropisch regenwoud: altijd warm en nat, enorme biodiversiteit. Grasland: warm met natte en droge seizoenen, grassen groeien vanuit de basis. Woestijn: droog, cactussen met oppervlakkige wortels en stekels. Loofbos: seizoenen, bladval. Naaldbos (taiga): korte zomers, lange koude winters. Toendra: te koud voor bomen, permafrost. Poolkappen: ijs, leven in de zee eromheen. Op berghellingen zie je dezelfde volgorde als van evenaar naar pool.",
+          "vragen": [
+            {
+              "id": 578,
+              "type": "multiple_choice",
+              "vraag": "Wat is de belangrijkste voorwaarde voor het ontstaan en voortbestaan van een ecosysteem?",
+              "opties": [
+                "De dieren die er leven",
+                "Het klimaat",
+                "De hoeveelheid zuurstof in de lucht",
+                "Het aantal bomen"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Het klimaat (temperatuur, lucht, wind en neerslag) is de belangrijkste voorwaarde. Daarnaast speelt de plaatselijke bodemgesteldheid een grote rol."
+            },
+            {
+              "id": 579,
+              "type": "multiple_choice",
+              "vraag": "In twee gebieden is het gemiddeld 30 °C. In het ene valt veel regen en is de bodem voedselrijk, in het andere valt weinig regen op rots en zand. Welke ecosystemen verwacht je?",
+              "opties": [
+                "Grasland en toendra",
+                "Loofbos en naaldbos",
+                "Woestijn en grasland met veel kuddes grazers",
+                "Tropisch regenwoud en woestijn"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Bij gelijke temperatuur bepalen neerslag en bodem het verschil: veel regen en een rijke bodem geeft tropisch regenwoud, weinig regen en een onvruchtbare bodem geeft woestijn."
+            },
+            {
+              "id": 580,
+              "type": "multiple_choice",
+              "vraag": "Grassen op de savanne herstellen snel na vraat of brand. Hoe komt dat?",
+              "opties": [
+                "Ze hebben diepe wortels tot in het grondwater",
+                "Ze bloeien alleen in het natte seizoen",
+                "Ze groeien vanuit de basis van de bladeren",
+                "Ze slaan water op in dikke, vlezige bladeren"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Omdat graslandgrassen vanuit de basis van de bladeren groeien, kunnen ze na begrazing of branden (die geregeld voorkomen) snel weer uitgroeien."
+            },
+            {
+              "id": 581,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke aanpassingen van woestijnplanten zoals cactussen noemt het boek?",
+              "opties": [
+                "Een oppervlakkig wortelstelsel om regenwater snel op te nemen",
+                "Wateropslag in dikke stengels",
+                "Bladeren omgevormd tot stekels",
+                "Grote, dunne bladeren met veel huidmondjes",
+                "Bladval in de herfst"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Cactussen nemen met hun oppervlakkige wortels snel veel water op, slaan het op in hun stengels en verliezen weinig vocht door hun stekels. Grote, dunne bladeren passen bij schaduw- of oeverplanten; bladval bij loofbossen."
+            },
+            {
+              "id": 582,
+              "type": "volgorde",
+              "vraag": "Zet de vegetatiegordels in de juiste volgorde, van de evenaar naar de pool.",
+              "opties": {
+                "A": "Naaldbos (taiga)",
+                "B": "Loofbos",
+                "C": "Toendra",
+                "D": "Tropisch regenwoud",
+                "E": "Poolijs"
+              },
+              "juiste_antwoord": "1:D, 2:B, 3:A, 4:C, 5:E",
+              "uitleg": "Hoe kouder het klimaat, hoe minder plantengroei: van regenwoud via loofbos en naaldbos naar toendra (te koud voor bomen) en poolijs (niets op het ijs)."
+            },
+            {
+              "id": 583,
+              "type": "multiple_choice",
+              "vraag": "Welk kenmerk hoort bij de toendra?",
+              "opties": [
+                "De ondergrond is het hele jaar bevroren (permafrost)",
+                "Er groeien hoge naaldbomen met kleine naalden die in de winter blijven zitten",
+                "Het is er het hele jaar warm en nat",
+                "Er leven grote kuddes zebra's en antilopen"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Op de toendra is het te koud voor bomen. De begroeiing bestaat uit lage struiken, planten en mos, en de ondergrond is permanent bevroren."
+            },
+            {
+              "id": 584,
+              "type": "invullen",
+              "vraag": "De soortenrijkdom in een gebied, die in tropische regenwouden indrukwekkend groot is, heet de ___.",
+              "juiste_antwoord": "biodiversiteit",
+              "uitleg": "In tropische regenwouden leven honderdduizenden soorten insecten en meer dan 100 soorten bomen, en er worden nog steeds nieuwe soorten ontdekt."
+            },
+            {
+              "id": 585,
+              "type": "invullen",
+              "vraag": "Ecologen noemen de grote ecosystemen van de vegetatiegordels op aarde ook wel ___ (meervoud).",
+              "juiste_antwoord": "biomen",
+              "uitleg": "Een bioom (meervoud biomen) is een ecosysteem op wereldniveau, zoals woestijn, tropisch regenwoud of toendra."
+            },
+            {
+              "id": 586,
+              "type": "multiple_choice",
+              "vraag": "Je beklimt een berg in de Alpen. Wat zie je aan de vegetatie?",
+              "opties": [
+                "Overal dezelfde vegetatie, want het klimaat is op de hele berg gelijk",
+                "Onderaan toendra en bij de top tropisch regenwoud",
+                "Bij de top meer bomen dan onderaan, door meer licht",
+                "Onderaan loofbos en bij de top een vegetatie zoals op de toendra"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Op berghellingen zie je dezelfde samenhang tussen klimaat en vegetatie als bij de vegetatiegordels: hoe hoger, hoe kouder, tot een toendra-achtig klimaat bij de top."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "42.3",
+          "subdoel_titel": "Nederlandse ecosystemen",
+          "uitleg_tekst": "Alle Nederlandse ecosystemen zijn door de mens beïnvloed. Duinen: harde wind, zoute bodem, snel uitdrogend zand; landinwaarts meer begroeiing (binnenduinen). Weidegebied: vochtig, vee, bemesting en maaien; cultuurlandschap voor weidevogels. Heide: cultuurlandschap op arme bodem dat zonder begrazing door schapen dichtgroeit tot bos.",
+          "vragen": [
+            {
+              "id": 587,
+              "type": "multiple_choice",
+              "vraag": "Waarom wordt de heide een cultuurlandschap genoemd?",
+              "opties": [
+                "Er groeien alleen planten die door de mens zijn gezaaid en worden bemest",
+                "Zonder begrazing door schapen zou de heide dichtgroeien tot bos",
+                "Er leven geen wilde dieren op de heide",
+                "De heide is ontstaan doordat de zee zich terugtrok"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "De heide vervangt het bos dat er ooit stond. Zonder beheer door de mens (begrazing) zou het weer bos worden."
+            },
+            {
+              "id": 588,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke kenmerken horen bij de Nederlandse duinen dicht bij zee?",
+              "opties": [
+                "Harde wind",
+                "Een hoog zoutgehalte in de bodem",
+                "Grote temperatuurverschillen",
+                "Een vochtige, bemeste bodem",
+                "Veel hoge bomen"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Dicht bij zee waait het hard, is de bodem zout, droogt het zand snel uit en zijn de temperatuurverschillen groot. Pas landinwaarts (binnenduinen) verschijnen bomen. Een vochtige, bemeste bodem hoort bij het weidegebied."
+            },
+            {
+              "id": 589,
+              "type": "multiple_choice",
+              "vraag": "Wat is voor weidevogels zoals de grutto een voorwaarde om in een weiland te kunnen broeden?",
+              "opties": [
+                "Dat er niet te vroeg in het jaar gemaaid wordt",
+                "Dat er geen vee in het weiland staat",
+                "Dat de bodem droog en voedselarm is",
+                "Dat er veel hoge bomen rond het weiland staan voor beschutting"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Het weidegebied is een geschikt leefgebied voor kievit, grutto en tureluur, mits er niet in de broedtijd (vroeg in het jaar) gemaaid wordt."
+            },
+            {
+              "id": 590,
+              "type": "invullen",
+              "vraag": "Gebieden zonder beheer, waar de natuur haar gang kan gaan, zoals randen langs spoorlijnen, heten ___.",
+              "juiste_antwoord": "ruigten",
+              "uitleg": "Ruigten ontstaan steeds vaker in Nederland, bijvoorbeeld langs bossen, spoorlijnen en in waterrijke gebieden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 43,
+      "leerdoel_titel": "Abiotische factoren",
+      "paragraaf": "15.2",
+      "uitleg_tekst": "Abiotische factoren zijn chemische en natuurkundige factoren: licht, temperatuur, water, lucht en bodem. Het macroklimaat is de gemiddelde weergesteldheid in een gebied, het microklimaat het klimaat vlak bij een organisme. Een soort overleeft tussen een minimum en maximum (het tolerantiegebied) en functioneert het best bij het optimum. Voorbeelden: zonne- en schaduwplanten (licht), ecto- en endotherme dieren (temperatuur), aanpassingen van water-, land- en zoutplanten (water), zuurstof en wind (lucht), klei- en zandbodem en humus (bodem).",
+      "begrippen": [
+        {
+          "begrip": "abiotisch",
+          "definitie": "de levenloze wereld betreffende"
+        },
+        {
+          "begrip": "macroklimaat",
+          "definitie": "de gemiddelde weergesteldheid in een bepaald gebied"
+        },
+        {
+          "begrip": "microklimaat",
+          "definitie": "klimaatomstandigheden in een klein gebied binnen een ecosysteem"
+        },
+        {
+          "begrip": "tolerantiegebied",
+          "definitie": "gezamenlijke waarden van een milieufactor waarbij een soort of individu kan (over)leven"
+        },
+        {
+          "begrip": "optimum",
+          "definitie": "de waarde van een abiotische factor, meestal in het midden van het tolerantiegebied, waarbij de soort het best functioneert"
+        },
+        {
+          "begrip": "ectotherme dieren",
+          "definitie": "'koudbloedige' dieren met een wisselende lichaamstemperatuur die afhankelijk zijn van de omgevingstemperatuur"
+        },
+        {
+          "begrip": "endotherme dieren",
+          "definitie": "'warmbloedige' dieren met een constante lichaamstemperatuur"
+        },
+        {
+          "begrip": "huidmondjes",
+          "definitie": "openingen in de opperhuid van planten"
+        },
+        {
+          "begrip": "humus",
+          "definitie": "dode plantaardige en dierlijke resten in de bovenste laag van de bodem"
+        },
+        {
+          "begrip": "voorjaarsbloeiers",
+          "definitie": "planten die in het vroege voorjaar groeien en bloeien, voordat de bomen bladeren hebben, met behulp van opgeslagen reservestoffen"
+        },
+        {
+          "begrip": "soort",
+          "definitie": "groep organismen die onderling kunnen voortplanten en die vruchtbare nakomelingen voortbrengen"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "43.1",
+          "subdoel_titel": "Tolerantiegebied, optimum en microklimaat",
+          "uitleg_tekst": "Tussen de minimum- en maximumwaarde (de tolerantiegrenzen) ligt het tolerantiegebied; daarbinnen ligt het optimum. Vlak bij een organisme kan het microklimaat sterk afwijken van het macroklimaat, bijvoorbeeld op een bosbodem of een kale zuidhelling van een duin.",
+          "vragen": [
+            {
+              "id": 591,
+              "type": "multiple_choice",
+              "vraag": "In het diagram zie je de overlevingskans van soort a en soort b bij een milieufactor. Welke uitspraak is juist?",
+              "opties": [
+                "Soort a en b hebben hetzelfde optimum",
+                "Soort a kan bij hogere waarden leven dan soort b",
+                "Soort b heeft een groter tolerantiegebied dan soort a",
+                "Soort b overleeft niet bij de optimumwaarde van soort a"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Het tolerantiegebied van soort b is breder dan dat van soort a. De optima verschillen. Bij de optimumwaarde van a kan b nog net overleven, maar met een kleine overlevingskans.",
+              "afbeelding": "images/H15/15.2_fig1.jpeg"
+            },
+            {
+              "id": 592,
+              "type": "invullen",
+              "vraag": "De waarde van een abiotische factor waarbij een soort het best functioneert, heet het ___.",
+              "juiste_antwoord": "optimum",
+              "uitleg": "Het optimum ligt tussen de minimum- en maximumgrens, meestal ongeveer in het midden van het tolerantiegebied."
+            },
+            {
+              "id": 593,
+              "type": "multiple_choice",
+              "vraag": "De verwarming van een aquarium met tropische vissen valt uit en de vissen sterven. Wat is er gebeurd?",
+              "opties": [
+                "De maximumgrens van hun tolerantiegebied is overschreden",
+                "De minimumgrens van hun tolerantiegebied is overschreden",
+                "De temperatuur is precies op het optimum gekomen",
+                "De vissen hebben een te groot tolerantiegebied"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Bij uitvallende verwarming daalt de temperatuur onder het minimum. Bij een kapotte thermostaat die doorverwarmt, zou juist het maximum overschreden worden."
+            },
+            {
+              "id": 594,
+              "type": "multiple_choice",
+              "vraag": "Waarom heb je weinig aan KNMI-gegevens als je wilt weten welke temperatuur een plantje op de bosbodem ervaart?",
+              "opties": [
+                "Het KNMI meet alleen de temperatuur boven zee",
+                "Planten reageren niet op temperatuur",
+                "Op de bosbodem is het altijd precies even warm als in de boomtoppen",
+                "Het microklimaat op de bosbodem wijkt af van het macroklimaat"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Het KNMI meet het macroklimaat. Temperatuur en vochtigheid op de bosbodem zijn heel anders dan een paar meter hoger: dat is het microklimaat, dat je ter plekke moet meten."
+            },
+            {
+              "id": 595,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke uitspraken over microklimaat zijn juist?",
+              "opties": [
+                "Planten temperen de klimaatsfactoren",
+                "Een onbegroeide zuidhelling van een duin kan overdag 40 °C en 's nachts 0 °C zijn",
+                "Het microklimaat is de gemiddelde weergesteldheid van heel Nederland",
+                "In de boomtoppen meet je andere waarden dan op de bosbodem",
+                "Het microklimaat is overal in een ecosysteem gelijk"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                3
+              ],
+              "uitleg": "Planten temperen het klimaat; kale plekken hebben grote temperatuurverschillen; op verschillende hoogtes in een bos meet je andere waarden. De gemiddelde weergesteldheid van een gebied is het macroklimaat."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "43.2",
+          "subdoel_titel": "Licht en temperatuur",
+          "uitleg_tekst": "Licht is nodig voor fotosynthese en is vaak beperkend. Zonneplanten hebben een hogere optimale lichtintensiteit dan schaduwplanten; schaduwplanten hebben grotere bladeren met meer bladgroen. Voorjaarsbloeiers groeien op reservestoffen voordat de bomen blad hebben. Daglengte stuurt seizoensritmiek, vogeltrek en bladval. Ectotherme dieren zijn afhankelijk van de omgevingstemperatuur; endotherme dieren hebben een constante temperatuur en hebben meer voedsel nodig. Door de oppervlakte-inhoudrelatie leven grotere soorten in koudere gebieden.",
+          "vragen": [
+            {
+              "id": 596,
+              "type": "multiple_choice",
+              "vraag": "In de grafiek zie je de fotosynthese bij toenemende lichtintensiteit. Wat valt op aan schaduwplanten?",
+              "opties": [
+                "Ze hebben bij veel licht de hoogste fotosynthese",
+                "Hun fotosynthese blijft het langst doorstijgen als er meer licht komt",
+                "Ze bereiken al bij weinig licht hun maximale fotosynthese",
+                "Ze doen pas aan fotosynthese bij veel licht"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "De lijn van schaduwplanten stijgt bij weinig licht heel snel en blijft daarna laag en vlak. Ze zijn aangepast aan weinig licht; mais heeft juist de hoogste fotosynthese bij veel licht.",
+              "afbeelding": "images/H15/15.2_fig2.jpeg"
+            },
+            {
+              "id": 597,
+              "type": "choose_all_that_apply",
+              "vraag": "Hoe zijn veel schaduwplanten aangepast aan weinig licht?",
+              "opties": [
+                "Ze hebben grotere bladeren dan zonneplanten",
+                "Hun bladgroenkorrels bevatten meer bladgroen",
+                "Ze hebben een hogere optimale lichtintensiteit",
+                "Ze hebben bladeren omgevormd tot stekels",
+                "Ze gedijen het best in volle zon"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1
+              ],
+              "uitleg": "Schaduwplanten vangen met grotere bladeren en meer bladgroen het weinige licht beter op. Een hogere optimale lichtintensiteit hoort bij zonneplanten; bij te veel zon gedijen schaduwplanten juist niet."
+            },
+            {
+              "id": 598,
+              "type": "multiple_choice",
+              "vraag": "De bosanemoon groeit onder bomen, maar is géén schaduwplant. Hoe kan dat?",
+              "opties": [
+                "Hij bloeit in het vroege voorjaar, voordat de bomen bladeren hebben",
+                "Hij groeit alleen 's nachts als er geen schaduw is",
+                "Hij haalt zijn energie als parasiet uit de wortels van de bomen erboven",
+                "Hij heeft extra grote bladeren met veel bladgroen"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Voorjaarsbloeiers zoals bosanemoon en speenkruid groeien snel op reservestoffen uit wortelknolletjes, wortelstokken of bollen, in de periode dat er nog veel licht op de bosbodem valt."
+            },
+            {
+              "id": 599,
+              "type": "multiple_choice",
+              "vraag": "Wat is volgens het boek vooral de oorzaak van de vogeltrek in de nazomer?",
+              "opties": [
+                "De lagere temperatuur",
+                "Het voedselgebrek",
+                "De sterkere wind in de herfst",
+                "De kortere daglengte"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "De vogeltrek is meer een gevolg van de kortere daglengte dan van de lagere temperatuur of voedselgebrek. Daglengte stuurt ook bladval en het voorjaarsgedrag van dieren."
+            },
+            {
+              "id": 600,
+              "type": "multiple_choice",
+              "vraag": "Waarom vind je grote pinguïnsoorten in koudere gebieden en kleine pinguïnsoorten in minder koude gebieden?",
+              "opties": [
+                "Een groot dier heeft naar verhouding meer oppervlak en neemt daardoor meer warmte op",
+                "Een groot dier heeft naar verhouding minder oppervlak en verliest minder warmte",
+                "Grote pinguïns zijn ectotherm en hebben geen warmte nodig",
+                "Grote pinguïns eten minder en hebben dus minder energie nodig"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Volgens de oppervlakte-inhoudrelatie heeft een groter dier een kleiner oppervlak ten opzichte van zijn inhoud. Er straalt dan naar verhouding minder warmte uit. Daarom is ook de ijsbeer de grootste berensoort."
+            },
+            {
+              "id": 601,
+              "type": "invullen",
+              "vraag": "Dieren met een wisselende lichaamstemperatuur die afhankelijk zijn van de omgevingstemperatuur, heten ___ dieren.",
+              "juiste_antwoord": "ectotherme",
+              "uitleg": "Ectotherme ('koudbloedige') dieren, zoals amfibieën, reptielen en insecten, warmen op in de zon en worden actiever als hun lichaamstemperatuur stijgt."
+            },
+            {
+              "id": 602,
+              "type": "multiple_choice",
+              "vraag": "Waarom hebben endotherme dieren naar verhouding meer voedsel nodig dan ectotherme dieren?",
+              "opties": [
+                "Ze gebruiken veel energie om hun lichaamstemperatuur constant te houden",
+                "Ze hebben een kleiner tolerantiegebied voor zuurstof en moeten daardoor meer eten",
+                "Ze verbranden hun voedsel minder volledig",
+                "Ze bewegen alleen als het buiten warm is"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Endotherme ('warmbloedige') dieren houden hun lichaamstemperatuur constant, ook bij kou. Dat kost veel energie en dus veel voedsel."
+            },
+            {
+              "id": 603,
+              "type": "multiple_choice",
+              "vraag": "Waarom verlopen levensprocessen bij een vis dicht bij zijn minimumtemperatuur traag?",
+              "opties": [
+                "De enzymen denatureren bij lage temperatuur",
+                "Er lost bij lage temperatuur helemaal geen zuurstof meer op",
+                "De enzymen in de stofwisseling zijn dan weinig actief",
+                "Het bloed van de vis bevriest"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Temperatuurgevoeligheid hangt samen met de enzymwerking. Onder het minimum zijn enzymen niet actief; pas boven het maximum gaan ze kapot (denatureren)."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "43.3",
+          "subdoel_titel": "Water, lucht en bodem",
+          "uitleg_tekst": "Waterplanten onder water hebben smalle, dunne bladeren; drijvende bladeren hebben huidmondjes aan de bovenkant. Planten in droge of zoute gebieden hebben een dikke waslaag, weinig ingezonken huidmondjes en grote wortelstelsels. Warmer water bevat minder zuurstof; zuur water maakt giftig aluminium vrij en lost kalk op; te veel nitraat en fosfaat geeft algenbloei. Lucht bevat 21% zuurstof en 0,04% CO₂; wind verspreidt stuifmeel en zaden. Klei houdt water en voedingsstoffen vast maar bevat weinig lucht; zand is droog, voedselarm en goed doorlucht. Humus verbetert de bodemstructuur.",
+          "vragen": [
+            {
+              "id": 604,
+              "type": "multiple_choice",
+              "vraag": "Bij een waterlelie drijven de bladeren op het water. Waar zitten de huidmondjes?",
+              "opties": [
+                "Aan de onderkant van de bladeren",
+                "Aan de bovenkant van de bladeren",
+                "Alleen in de stengel onder water",
+                "In de wortels op de bodem van de sloot"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Bij drijvende bladeren zitten de huidmondjes aan de bovenkant, want alleen daar is contact met de lucht. Landplanten in een gematigd milieu hebben ze juist aan de onderkant."
+            },
+            {
+              "id": 605,
+              "type": "multiple_choice",
+              "vraag": "Zoutplanten op de kwelders lijken qua bouw op planten uit droge gebieden. Waarom?",
+              "opties": [
+                "Op de kwelders regent het bijna nooit",
+                "Zout water bevat meer zuurstof dan zoet water",
+                "Zoutplanten hebben geen wortels en nemen daardoor helemaal geen water op uit de bodem",
+                "Door de hoge osmotische waarde van de zoute omgeving dreigen ze uit te drogen"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "De omgeving van zoutplanten heeft een hoge osmotische waarde, waardoor ze water dreigen te verliezen. Daarom hebben ze vergelijkbare aanpassingen als planten in een droog milieu."
+            },
+            {
+              "id": 606,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke kenmerken passen bij planten in een droog ecosysteem?",
+              "opties": [
+                "Een erg dikke waslaag op de bladeren",
+                "Zeer weinig, vaak ingezonken huidmondjes",
+                "Een uitgebreid wortelstelsel",
+                "Holle stengels met luchtkanalen",
+                "Overal huidmondjes en een heel dun waslaagje"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Een dikke waslaag en weinig ingezonken huidmondjes beperken het waterverlies; uitgebreide wortels halen meer water op. Holle stengels horen bij waterplanten en overal huidmondjes met een dun waslaagje bij oeverplanten."
+            },
+            {
+              "id": 607,
+              "type": "multiple_choice",
+              "vraag": "In een warme zomer sterven vissen in een stilstaande plas. Wat is een waarschijnlijke abiotische oorzaak?",
+              "opties": [
+                "In warmer water lost meer giftig aluminium op",
+                "Warm water bevat meer kalk",
+                "In warmer water lost minder zuurstof op",
+                "In warm water zit minder nitraat"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Als de watertemperatuur stijgt, kan er minder zuurstof in water oplossen. Stilstaand water bevat bovendien al minder zuurstof dan stromend water."
+            },
+            {
+              "id": 608,
+              "type": "multiple_choice",
+              "vraag": "In een zoetwatermeer daalt de pH tot onder de 6. Welk gevolg beschrijft het boek?",
+              "opties": [
+                "Er kunnen geen schelpdieren meer leven, omdat zuur de kalk oplost",
+                "Er ontstaat algenbloei door het zuur",
+                "Het water bevat meer zuurstof",
+                "Vissen groeien sneller, omdat er in zuur water meer zuurstof oplost"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Zuur lost kalk op, waardoor schelpdieren geen schelp kunnen houden. Bovendien lost bij een hoge zuurgraad het voor vissen giftige aluminium op. Algenbloei komt door te veel nitraat en fosfaat."
+            },
+            {
+              "id": 609,
+              "type": "invullen",
+              "vraag": "Als er te veel nitraten en fosfaten in het water zitten, neemt de groei van algen massaal toe. Dit heet ___.",
+              "juiste_antwoord": "algenbloei",
+              "uitleg": "Door algenbloei kan een sloot of plas volledig verstikken. Het is een voorbeeld van de invloed van opgeloste voedingsstoffen als abiotische factor."
+            },
+            {
+              "id": 610,
+              "type": "multiple_choice",
+              "vraag": "Wat is een kenmerk van een kleiige bodem in vergelijking met een zandige bodem?",
+              "opties": [
+                "Klei heeft grotere korrels en is daardoor beter doorlucht dan zand, maar droger",
+                "Klei laat water snel zakken naar de diepere ondergrond",
+                "Klei is droog en voedselarm, ideaal voor heide",
+                "Klei houdt vocht en voedingsstoffen lang vast, maar bevat weinig lucht"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Kleideeltjes zijn klein (ca. 0,002 mm) en plakken aan elkaar: weinig lucht, maar veel vocht en voedingsstoffen. Zand heeft grote korrels, is goed doorlucht maar droog en voedselarm; daar groeit heide."
+            },
+            {
+              "id": 611,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke uitspraken over lucht als abiotische factor zijn juist?",
+              "opties": [
+                "Lucht bevat ongeveer 21% zuurstof",
+                "Wind helpt bij het verspreiden van stuifmeel en zaden",
+                "De meeste organismen gebruiken de stikstof uit de lucht",
+                "Orkanen kunnen ruimte voor verjonging in een ecosysteem maken",
+                "Lucht bevat ongeveer 4% koolstofdioxide"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                3
+              ],
+              "uitleg": "Lucht bevat 21% zuurstof en 0,04% CO₂. Stikstof (79%) wordt behalve door een aantal bacteriën niet gebruikt. Wind verspreidt stuifmeel en zaden, en een orkaan kan ruimte voor verjonging geven."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 44,
+      "leerdoel_titel": "Biotische factoren",
+      "paragraaf": "15.3",
+      "uitleg_tekst": "Biotische factoren zijn organismen en hun gedrag, met relaties als voedselrelaties, voortplantingsrelaties, woonrelaties en competitie. Een voedselketen begint altijd met een groene plant (producent, autotroof); daarna volgen consumenten (heterotroof) van de 1e, 2e, 3e orde. Meestal is er sprake van een voedselweb. Competitie is wedijveren om schaarse behoeften; predatie is het opeten van een prooi. Aanpassingen als gif, waarschuwingskleuren, mimicry en camouflage beschermen prooien. Symbiose is een langdurige relatie: mutualisme (+/+), commensalisme (+/0) en parasitisme (+/−).",
+      "begrippen": [
+        {
+          "begrip": "voedselketen",
+          "definitie": "reeks soorten waarvan de volgende soort voedselbron is voor de vorige; eerste soort van de keten is een producent"
+        },
+        {
+          "begrip": "voedselweb",
+          "definitie": "het geheel van voedselrelaties binnen een leefgemeenschap"
+        },
+        {
+          "begrip": "voedselrelatie",
+          "definitie": "het verband tussen twee soorten die gekenmerkt is doordat de ene soort voedselbron is voor de andere"
+        },
+        {
+          "begrip": "producenten",
+          "definitie": "organismen (groene planten, autotrofe bacteriën) die met behulp van energie en stoffen uit de levenloze natuur hun lichaamseigen organische stoffen maken"
+        },
+        {
+          "begrip": "consumenten",
+          "definitie": "organismen (dieren, schimmels, heterotrofe bacteriën) die andere organismen of delen daarvan als voedsel gebruiken"
+        },
+        {
+          "begrip": "autotroof",
+          "definitie": "in staat om energierijke organische verbindingen te maken met energie uit zonlicht of energie uit oxidatie van anorganische stoffen"
+        },
+        {
+          "begrip": "heterotroof",
+          "definitie": "niet in staat tot koolstofassimilatie"
+        },
+        {
+          "begrip": "competitie",
+          "definitie": "concurrentie; strijd tussen organismen om een bepaalde - vaak beperkende - milieufactor; komt binnen een soort en tussen soorten voor"
+        },
+        {
+          "begrip": "predatie",
+          "definitie": "het doden en opeten van dieren"
+        },
+        {
+          "begrip": "adaptatie",
+          "definitie": "aanpassing"
+        },
+        {
+          "begrip": "mimicry",
+          "definitie": "nabootsing in gedrag of uiterlijk; meestal wordt een als prooidier ongewenst dier nagebootst"
+        },
+        {
+          "begrip": "symbiose",
+          "definitie": "langdurige samenleving tussen twee verschillende soorten organismen"
+        },
+        {
+          "begrip": "mutualisme",
+          "definitie": "samenlevingsvorm tussen twee organismen waar beide voordeel van hebben"
+        },
+        {
+          "begrip": "commensalisme",
+          "definitie": "samenlevingsvorm tussen twee organismen, waarvan de ene voordeel heeft en de ander geen voor- of nadeel"
+        },
+        {
+          "begrip": "parasitisme",
+          "definitie": "samenlevingsvorm tussen twee organismen waarbij het ene organisme voordeel heeft en het andere nadeel"
+        },
+        {
+          "begrip": "parasiet",
+          "definitie": "organisme dat ten koste van zijn gastheer leeft"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "44.1",
+          "subdoel_titel": "Voedselketens en voedselwebben",
+          "uitleg_tekst": "Groene planten leggen zonne-energie vast in organische stoffen en maken die uit anorganische stoffen: producenten, altijd de eerste schakel. Consumenten van de 1e orde zijn planteneters, van de 2e orde eten planteneters, enzovoort. In een voedselweb teken je elke soort één keer; naar de meeste soorten lopen meerdere pijlen.",
+          "vragen": [
+            {
+              "id": 612,
+              "type": "multiple_choice",
+              "vraag": "Waarom is de eerste schakel van een voedselketen altijd een groene plant?",
+              "opties": [
+                "Groene planten worden door alle dieren in het ecosysteem gegeten, ook door roofdieren",
+                "Groene planten maken met zonne-energie organische stof uit anorganische stof",
+                "Groene planten zijn de grootste organismen in een ecosysteem",
+                "Groene planten hebben zelf geen energie nodig om te leven"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Groene planten zijn autotroof: door fotosynthese leggen ze zonne-energie vast in organische stoffen die ze maken uit anorganische stoffen. Alle andere schakels zijn heterotroof en afhankelijk van die organische stof."
+            },
+            {
+              "id": 613,
+              "type": "multiple_choice",
+              "vraag": "In de voedselketen helmplant ► duinsnuittor ► zandhagedis ► vos: welke rol heeft de zandhagedis?",
+              "opties": [
+                "Consument van de 2e orde",
+                "Consument van de 1e orde",
+                "Producent",
+                "Consument van de 3e orde (toppredator)"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "De helmplant is de producent, de duinsnuittor eet de plant (1e orde), de zandhagedis eet de planteneter (2e orde) en de vos eet de hagedis (3e orde)."
+            },
+            {
+              "id": 614,
+              "type": "volgorde",
+              "vraag": "Zet de schakels van deze voedselketen in de juiste volgorde.",
+              "opties": {
+                "A": "Vos",
+                "B": "Helmplant",
+                "C": "Zandhagedis",
+                "D": "Duinsnuittor"
+              },
+              "juiste_antwoord": "1:B, 2:D, 3:C, 4:A",
+              "uitleg": "De pijl wijst van wie gegeten wordt naar wie eet. De helmplant (producent) wordt gegeten door de duinsnuittor, die door de zandhagedis, die door de vos."
+            },
+            {
+              "id": 615,
+              "type": "multiple_choice",
+              "vraag": "Wat is het verschil tussen een voedselketen en een voedselweb?",
+              "opties": [
+                "In een voedselweb staan alleen planten",
+                "In een voedselketen staat elke soort meerdere keren met steeds een eigen pijl",
+                "In een voedselweb lopen naar de meeste soorten meerdere pijlen",
+                "Een voedselweb begint niet met een producent"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Een voedselketen is een versimpeling: één lijn. In werkelijkheid eten organismen meer soorten, dus is er een voedselweb waarin elke soort één keer staat met meerdere pijlen ernaartoe.",
+              "afbeelding": "images/H15/15.3_fig2.jpeg"
+            },
+            {
+              "id": 616,
+              "type": "invullen",
+              "vraag": "Het verband tussen twee soorten waarbij de ene soort voedselbron is voor de andere, heet een ___.",
+              "juiste_antwoord": "voedselrelatie",
+              "uitleg": "Een voedselketen is een reeks voedselrelaties; het geheel van voedselrelaties in een levensgemeenschap is het voedselweb."
+            },
+            {
+              "id": 617,
+              "type": "invullen",
+              "vraag": "Organismen die andere organismen of delen daarvan als voedsel gebruiken, heten ___.",
+              "juiste_antwoord": "consumenten",
+              "uitleg": "Consumenten zijn heterotroof: dieren, schimmels en heterotrofe bacteriën. Planteneters zijn consumenten van de 1e orde."
+            },
+            {
+              "id": 618,
+              "type": "multiple_choice",
+              "vraag": "Een mens eet zowel groenten als vlees. Wat voor consument is de mens dan?",
+              "opties": [
+                "Alleen consument van de 1e orde",
+                "Zowel consument van de 1e als van een hogere orde",
+                "Producent én consument",
+                "Alleen consument van de 3e orde, want hij staat bovenaan de keten"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Wie groenten eet, is consument van de 1e orde; wie vlees eet van een planteneter, is consument van de 2e orde. Mensen zijn dus van meerdere ordes tegelijk."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "44.2",
+          "subdoel_titel": "Competitie, predatie en aanpassingen",
+          "uitleg_tekst": "Competitie: wedijveren met de eigen of een andere soort om licht, water, voedsel, ruimte of partners. Predatie: een predator eet een prooi; bij planten spreek je van vraat. Prooien zijn aangepast door gif, verstoppen, camouflage of een groot voortplantingsvermogen. Waarschuwingskleuren (wesp, lieveheersbeestje, zebrarups) en mimicry (hoornaarvlinder lijkt op hoornaar) beschermen ze.",
+          "vragen": [
+            {
+              "id": 619,
+              "type": "multiple_choice",
+              "vraag": "Twee hertenbokken vechten in de voortplantingstijd om een hinde. Welke relatie is dit?",
+              "opties": [
+                "Predatie",
+                "Mutualisme",
+                "Commensalisme tussen twee bokken",
+                "Competitie binnen dezelfde soort"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Competitie is wedijveren om schaarse behoeften, zoals partners. Het kan binnen een soort (zoals hier) of tussen soorten voorkomen."
+            },
+            {
+              "id": 620,
+              "type": "multiple_choice",
+              "vraag": "De hoornaarvlinder is niet giftig, maar lijkt sprekend op de hoornaar (een grote wesp). Hoe heet dit verschijnsel?",
+              "opties": [
+                "Camouflage",
+                "Parasitisme",
+                "Mimicry",
+                "Commensalisme"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Bij mimicry lijkt een onschuldige soort op een giftige of onsmakelijke soort en wordt zo beschermd. Bij camouflage valt een dier juist zo min mogelijk op."
+            },
+            {
+              "id": 621,
+              "type": "multiple_choice",
+              "vraag": "Waarom laten vogels de oranje-zwarte zebrarups van de Sint-Jacobsvlinder met rust?",
+              "opties": [
+                "Door de waarschuwingskleuren, want de rups is giftig",
+                "Omdat de rups goed gecamoufleerd is tussen de bladeren",
+                "Omdat de rups te groot is om op te eten",
+                "Omdat de rups zich 's nachts verstopt"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "De zebrarups eet giftig jacobskruiskruid en wordt zelf giftig. De contrastrijke kleuren werken als waarschuwing: een predator leert ze snel te vermijden."
+            },
+            {
+              "id": 622,
+              "type": "multiple_choice",
+              "vraag": "Een betere aanpassing geeft een prooidier betere overlevingskansen. Welk biologisch begrip betekent 'aanpassing'?",
+              "opties": [
+                "Mimicry",
+                "Predatie",
+                "Competitie",
+                "Adaptatie"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Adaptatie betekent aanpassing. Mimicry is één vorm van aanpassing (lijken op een giftige soort); predatie en competitie zijn relaties die zulke aanpassingen juist sturen."
+            },
+            {
+              "id": 623,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke aanpassingen van prooidieren tegen predatie noemt het boek?",
+              "opties": [
+                "Giftig zijn",
+                "Camouflage",
+                "Een enorm voortplantingsvermogen",
+                "Waarschuwingskleuren",
+                "Mutualisme met de predator"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "uitleg": "Gif, verstoppen, camouflage, een groot voortplantingsvermogen (bladluizen) en waarschuwingskleuren beschermen prooien. Mutualisme met de eigen predator komt niet voor."
+            },
+            {
+              "id": 624,
+              "type": "invullen",
+              "vraag": "Als een dier planten eet, spreek je liever niet van predatie maar van ___.",
+              "juiste_antwoord": "vraat",
+              "uitleg": "Predator betekent roofdier. Planteneters zijn geen predatoren in strikte zin; het eten van planten noem je vraat."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "44.3",
+          "subdoel_titel": "Symbiose",
+          "uitleg_tekst": "Symbiose is een innige en langdurige relatie tussen twee soorten waarvan er minstens één voordeel heeft. Mutualisme: beide voordeel (mieren en bladluizen). Commensalisme: één voordeel, de ander geen voor- of nadeel (mijten liften mee op mestkevers). Parasitisme: één voordeel, de ander (de gastheer) nadeel (hoofdluis).",
+          "vragen": [
+            {
+              "id": 625,
+              "type": "multiple_choice",
+              "vraag": "Mieren beschermen bladluizen en eten het zoete vocht dat de bladluizen afgeven. Welke vorm van symbiose is dit?",
+              "opties": [
+                "Commensalisme",
+                "Mutualisme",
+                "Parasitisme",
+                "Predatie"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Beide soorten hebben voordeel: de bladluizen worden beschermd en de mieren krijgen voedsel. Dat is mutualisme."
+            },
+            {
+              "id": 626,
+              "type": "multiple_choice",
+              "vraag": "Mijten liften mee op vliegende mestkevers naar nieuwe mest. De kevers hebben er geen last van. Welke vorm van symbiose is dit?",
+              "opties": [
+                "Commensalisme",
+                "Mutualisme",
+                "Parasitisme",
+                "Competitie om voedsel"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Bij commensalisme heeft de ene soort voordeel (de mijten komen bij nieuw voedsel) en ondervindt de andere geen voor- of nadeel."
+            },
+            {
+              "id": 627,
+              "type": "invullen",
+              "vraag": "Het organisme waarop of waarin een parasiet leeft, heet de ___.",
+              "juiste_antwoord": "gastheer",
+              "uitleg": "Bij parasitisme heeft de parasiet voordeel en de gastheer nadeel, zoals bij de hoofdluis die bloed zuigt bij de mens."
+            },
+            {
+              "id": 628,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke voorbeelden zijn parasitisme?",
+              "opties": [
+                "Een hoofdluis zuigt bloed op het hoofd van een mens",
+                "Een micro-organisme veroorzaakt een besmettelijke ziekte bij een plant",
+                "Mijten liften mee op mestkevers",
+                "Mieren verzorgen bladluizen voor hun zoete vocht",
+                "Een vos eet een konijn"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1
+              ],
+              "uitleg": "Bij parasitisme leeft de ene soort ten koste van de andere. Meeliftende mijten zijn commensalisme, mieren en bladluizen mutualisme en een vos die een konijn eet is predatie (geen langdurige samenleving)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 45,
+      "leerdoel_titel": "Populatie, niche en habitat",
+      "paragraaf": "15.4",
+      "uitleg_tekst": "Een populatie is een groep individuen van één soort in een bepaald gebied. De niche (ecologische nis) is de rol van een soort in het ecosysteem; de habitat is het leefgebied. Alle organismen samen vormen de levensgemeenschap. De populatiedichtheid (aantal per oppervlakte of volume) wordt beïnvloed door geboortecijfer, sterftecijfer, immigratie en emigratie, en begrensd door een beperkende factor. Je meet haar door de hele populatie te tellen, een steekproef te tellen of te vangen-merken-terugvangen. Predator en prooi schommelen samen rond een biologisch evenwicht. Een J-curve is exponentiële groei (plaag); een S-curve groeit eerst exponentieel en schommelt daarna rond de draagkracht.",
+      "begrippen": [
+        {
+          "begrip": "populatie",
+          "definitie": "groep individuen van een soort die in een bepaald gebied een voortplantingsgemeenschap vormt"
+        },
+        {
+          "begrip": "ecologische nis",
+          "definitie": "niche; functie/rol die een soort organisme in een ecosysteem heeft/speelt"
+        },
+        {
+          "begrip": "habitat",
+          "definitie": "woonplaats van een soort binnen een ecosysteem"
+        },
+        {
+          "begrip": "levensgemeenschap",
+          "definitie": "alle organismen in een ecosysteem"
+        },
+        {
+          "begrip": "populatiedichtheid",
+          "definitie": "aantal individuen per soort per oppervlakte-eenheid of per volume-eenheid"
+        },
+        {
+          "begrip": "geboortecijfer",
+          "definitie": "het aantal individuen in een populatie dat per tijdseenheid geboren wordt"
+        },
+        {
+          "begrip": "sterftecijfer",
+          "definitie": "het aantal individuen in een populatie dat per tijdseenheid sterft"
+        },
+        {
+          "begrip": "immigratie",
+          "definitie": "vestiging van een individu in een nieuw leefgebied"
+        },
+        {
+          "begrip": "emigratie",
+          "definitie": "definitief vertrek van een organisme uit zijn leefgebied"
+        },
+        {
+          "begrip": "beperkende factoren",
+          "definitie": "factoren die remmend werken op een fysiologisch of biologisch proces (zoals groei, ontwikkeling en populatievorming)"
+        },
+        {
+          "begrip": "biologisch evenwicht",
+          "definitie": "situatie waarin de populatiedichtheid in de loop van de tijd schommelt rond een bepaalde zelfde waarde"
+        },
+        {
+          "begrip": "populatiegroei",
+          "definitie": "toename van het aantal individuen van een populatie per tijdseenheid"
+        },
+        {
+          "begrip": "draagkracht",
+          "definitie": "maximale populatiegrootte die een ecosysteem nog kan verdragen; maximale beïnvloeding van een milieufactor waarbij een ecosysteem zich kan handhaven"
+        },
+        {
+          "begrip": "negatieve terugkoppeling",
+          "definitie": "verschijnsel dat een proces geremd wordt door het effect dat het proces veroorzaakt"
+        },
+        {
+          "begrip": "invasieve exoten",
+          "definitie": "wildvreemde soorten die in een nieuw leefgebied terechtkomen, een plaag worden en een bedreiging voor het ecosysteem vormen"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "45.1",
+          "subdoel_titel": "Organisme, populatie, niche, habitat en ecosysteem",
+          "uitleg_tekst": "Een organisme hoort bij een soort; alle individuen van die soort in een gebied vormen een populatie. Alle populaties samen zijn de levensgemeenschap; die vormt met de abiotische factoren het ecosysteem. Elke soort heeft een niche (rol) en een habitat (leefgebied).",
+          "vragen": [
+            {
+              "id": 629,
+              "type": "volgorde",
+              "vraag": "Zet de begrippen in volgorde van klein naar groot.",
+              "opties": {
+                "A": "Levensgemeenschap",
+                "B": "Ecosysteem",
+                "C": "Populatie",
+                "D": "Organisme"
+              },
+              "juiste_antwoord": "1:D, 2:C, 3:A, 4:B",
+              "uitleg": "Eén organisme hoort bij een populatie (alle individuen van één soort in een gebied). Alle populaties samen vormen de levensgemeenschap, en die vormt met de abiotische factoren het ecosysteem."
+            },
+            {
+              "id": 630,
+              "type": "multiple_choice",
+              "vraag": "De veldmuis eet planten en zaden, graaft holletjes en is voedsel voor uilen. Hoe noem je deze beschrijving van zijn rol in het ecosysteem?",
+              "opties": [
+                "Zijn habitat",
+                "Zijn populatie",
+                "Zijn niche",
+                "Zijn populatiedichtheid"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "De niche (ecologische nis) is de rol of functie van een soort in het ecosysteem. De habitat is alleen het gebied waar de soort leeft."
+            },
+            {
+              "id": 631,
+              "type": "multiple_choice",
+              "vraag": "Welk voorbeeld is een populatie?",
+              "opties": [
+                "Alle dieren in een bepaald bos",
+                "Alle eekhoorns in een bepaald bos",
+                "Eén eekhoorn met zijn nest",
+                "Alle eekhoorns en boommarters in een bos"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Een populatie bestaat uit individuen van dezelfde soort in een bepaald gebied. Alle dieren of meerdere soorten samen horen bij de levensgemeenschap."
+            },
+            {
+              "id": 632,
+              "type": "invullen",
+              "vraag": "Het gebied waar een soort leeft, ook wel leefomgeving of leefgebied genoemd, heet de ___.",
+              "juiste_antwoord": "habitat",
+              "uitleg": "De habitat is de woonplaats van een soort binnen een ecosysteem. De niche beschrijft wat de soort daar doet."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "45.2",
+          "subdoel_titel": "Populatiedichtheid en meetmethoden",
+          "uitleg_tekst": "De populatiedichtheid stijgt door geboorte en immigratie en daalt door sterfte en emigratie. Meten: (1) de hele populatie tellen (grote dieren vanuit de lucht, zangvogels aan hun zang), (2) een steekproef tellen op een klein oppervlak of volume of langs een vaste route, (3) vangen, merken en terugvangen: x = (y × o) : g.",
+          "vragen": [
+            {
+              "id": 633,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke factoren laten de populatiedichtheid toenemen?",
+              "opties": [
+                "Een hoog geboortecijfer",
+                "Immigratie",
+                "Emigratie",
+                "Een hoog sterftecijfer",
+                "Een koude, natte lente met weinig voedsel"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1
+              ],
+              "uitleg": "Geboorte en immigratie (dieren die zich blijvend vestigen) laten de populatie groeien. Emigratie, sterfte en ongunstige omstandigheden laten haar afnemen."
+            },
+            {
+              "id": 634,
+              "type": "invullen",
+              "vraag": "Een onderzoeker merkt 20 bosspitsmuizen. Bij terugvangen vangt hij 18 muizen, waarvan er 2 gemerkt zijn. Hoe groot is de populatie? (alleen het getal)",
+              "juiste_antwoord": "180",
+              "uitleg": "Gebruik x : y = o : g, dus x = (y × o) : g = (20 × 18) : 2 = 180 bosspitsmuizen."
+            },
+            {
+              "id": 635,
+              "type": "invullen",
+              "vraag": "Je merkt 30 vissen in een vijver. Bij terugvangen vang je 40 vissen, waarvan er 6 gemerkt zijn. Hoe groot is de populatie? (alleen het getal)",
+              "juiste_antwoord": "200",
+              "uitleg": "x = (y × o) : g = (30 × 40) : 6 = 1200 : 6 = 200 vissen."
+            },
+            {
+              "id": 636,
+              "type": "multiple_choice",
+              "vraag": "Welke methode is het meest geschikt om de populatiedichtheid van madeliefjes in een grasveld te bepalen?",
+              "opties": [
+                "Vangen, merken en terugvangen",
+                "Vanuit een vliegtuig foto's maken van het hele grasveld en alles tellen",
+                "Tellen aan de hand van hun zang",
+                "Een steekproef: tellen op een aantal kleine vlakken"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Planten blijven op hun plaats. Je telt ze op een aantal kleine oppervlakken en berekent het gemiddelde. Vangen-merken-terugvangen is voor dieren die bewegen, zoals nachtdieren, vissen en vogels."
+            },
+            {
+              "id": 637,
+              "type": "volgorde",
+              "vraag": "Zet de stappen van de methode vangen-merken-terugvangen in de juiste volgorde.",
+              "opties": {
+                "A": "Tel het aantal gemerkte en niet-gemerkte dieren",
+                "B": "Plaats een aantal vallen",
+                "C": "Bereken x = (y × o) : g",
+                "D": "Merk de gevangen dieren en laat ze weer los",
+                "E": "Plaats de vallen na enkele dagen opnieuw"
+              },
+              "juiste_antwoord": "1:B, 2:D, 3:E, 4:A, 5:C",
+              "uitleg": "Na het vangen en merken laat je de dieren los zodat ze zich mengen met de populatie. Bij de tweede vangst tel je gemerkte en ongemerkte dieren en bereken je de populatiegrootte."
+            },
+            {
+              "id": 638,
+              "type": "multiple_choice",
+              "vraag": "Waarom geeft één keer tellen van een populatie weinig inzicht?",
+              "opties": [
+                "Dieren lopen bij de tweede keer niet meer in de val, waardoor je er te weinig telt",
+                "Bij één telling worden alle dieren dubbel geteld",
+                "De populatiedichtheid schommelt in de loop van de tijd",
+                "De beperkende factor verandert elke dag van soort"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "De populatiedichtheid vertoont schommelingen onder invloed van omgevingsfactoren. Daarom moet je een populatie langere tijd achtereen onderzoeken."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "45.3",
+          "subdoel_titel": "Biologisch evenwicht en populatiegroei",
+          "uitleg_tekst": "Ransuilen en muizen beïnvloeden elkaar: weinig muizen → uilen sterven of emigreren → muizen groeien weer → uilen groeien (ook door immigratie) → muizen nemen af. Zo schommelen ze rond een biologisch evenwicht. Zonder vijanden en met veel voedsel groeit een populatie exponentieel (J-curve) en kan een plaag ontstaan, vaak gevolgd door massale sterfte. Met regulerende factoren ontstaat een S-curve die rond de draagkracht schommelt, mede door negatieve terugkoppeling.",
+          "vragen": [
+            {
+              "id": 639,
+              "type": "multiple_choice",
+              "vraag": "Na een koude, natte lente zijn er weinig muizen. Wat gebeurt er volgens het voorbeeld eerst met de ransuilen?",
+              "opties": [
+                "Er gaan uilen dood van de honger en andere trekken weg",
+                "Er komen extra uilen van elders bij",
+                "De uilen gaan tijdelijk over op het eten van zaden en andere planten",
+                "Het aantal uilen blijft precies gelijk"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Door voedselgebrek sterven uilen en trekken er weg (emigratie). Daardoor worden er minder muizen gegeten en kan de muizenpopulatie weer groeien."
+            },
+            {
+              "id": 640,
+              "type": "volgorde",
+              "vraag": "Zet de gebeurtenissen in het voorbeeld van ransuilen en muizen in de juiste volgorde, te beginnen bij een koude lente.",
+              "opties": {
+                "A": "De muizenpopulatie neemt weer af",
+                "B": "Uilen sterven van de honger of emigreren",
+                "C": "Door een koude, natte lente zijn er weinig muizen",
+                "D": "De muizenpopulatie groeit weer, omdat er minder worden opgegeten",
+                "E": "De uilenpopulatie groeit, ook door immigratie"
+              },
+              "juiste_antwoord": "1:C, 2:B, 3:D, 4:E, 5:A",
+              "uitleg": "Predator en prooi beïnvloeden elkaar steeds: de aantallen schommelen rond een bepaalde waarde. Dat noem je een biologisch evenwicht."
+            },
+            {
+              "id": 641,
+              "type": "multiple_choice",
+              "vraag": "In de grafiek zie je een J-curve met een stippellijn. Wat stelt de stippellijn voor?",
+              "opties": [
+                "Een biologisch evenwicht rond de draagkracht",
+                "Immigratie van nieuwe individuen",
+                "De groei van een populatie die juist veel natuurlijke vijanden en weinig voedsel heeft",
+                "Massale sterfte na een plaag, bijvoorbeeld door voedselgebrek of ziekte"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Een J-curve is exponentiële groei zonder vijanden en met veel voedsel: een plaag. Vaak komt daar abrupt een einde aan door massale sterfte (de stippellijn).",
+              "afbeelding": "images/H15/15.4_fig5.jpeg"
+            },
+            {
+              "id": 642,
+              "type": "multiple_choice",
+              "vraag": "Welke grafiekvorm zie je hier en wat is er aan de hand?",
+              "opties": [
+                "Een J-curve: de populatie groeit onbeperkt door",
+                "Een S-curve: na exponentiële groei schommelt de populatie rond een evenwicht",
+                "Een J-curve: er is een plaag die na een tijd eindigt in massale sterfte door ziekte",
+                "Een S-curve: de populatie sterft langzaam uit"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Bij een S-curve remmen competitie, voedselgebrek en sterfte de groei af. De populatie schommelt daarna rond een bepaalde waarde: een biologisch evenwicht bij de draagkracht.",
+              "afbeelding": "images/H15/15.4_fig6.jpeg"
+            },
+            {
+              "id": 643,
+              "type": "multiple_choice",
+              "vraag": "Konijnen uit Europa werden in Australië een plaag. Waarom kon dat gebeuren?",
+              "opties": [
+                "Er waren weinig natuurlijke vijanden en er was veel voedsel",
+                "Het geboortecijfer van konijnen daalde in Australië, maar het sterftecijfer nog meer",
+                "De draagkracht van Australië voor konijnen was nul",
+                "Er was veel competitie met andere konijnensoorten"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Invasieve exoten kunnen een plaag worden in een gebied zonder natuurlijke vijanden: het voedselaanbod is dan de enige regulerende factor."
+            },
+            {
+              "id": 644,
+              "type": "invullen",
+              "vraag": "Het maximale aantal organismen dat in een ecosysteem kan leven, heet de ___ van het ecosysteem.",
+              "juiste_antwoord": "draagkracht",
+              "uitleg": "Bij een S-curve schommelt de populatie rond de draagkracht. Wordt de populatie te groot, dan remt negatieve terugkoppeling de groei."
+            },
+            {
+              "id": 645,
+              "type": "multiple_choice",
+              "vraag": "Wat versta je onder populatiegroei?",
+              "opties": [
+                "Het aantal individuen per oppervlakte-eenheid",
+                "Het maximale aantal individuen dat een ecosysteem kan verdragen",
+                "De toename van het aantal individuen van een populatie per tijdseenheid",
+                "Het aantal individuen dat per jaar wegtrekt uit een populatie"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Populatiegroei is de toename per tijdseenheid. Het aantal per oppervlakte is de populatiedichtheid, het maximum de draagkracht en wegtrekken heet emigratie."
+            },
+            {
+              "id": 646,
+              "type": "choose_all_that_apply",
+              "vraag": "Een populatie wordt te groot. Welke mechanismen binnen de populatie kunnen het aantal weer laten afnemen?",
+              "opties": [
+                "Kannibalisme, zoals bij muizen",
+                "Minder nakomelingen per nest",
+                "Massale emigratie, zoals bij lemmingen",
+                "Een hoger geboortecijfer",
+                "Immigratie van soortgenoten"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Door negatieve terugkoppeling neemt het aantal weer af: kannibalisme, kleinere nesten en massale emigratie. Een hoger geboortecijfer en immigratie laten de populatie juist groeien."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 46,
+      "leerdoel_titel": "Kringlopen en energie in ecosystemen",
+      "paragraaf": "15.5",
+      "uitleg_tekst": "In elk ecosysteem is er een kringloop van stoffen en een energiestroom. Producenten maken organische stof, consumenten eten die, reducenten zetten dode resten om in anorganische stoffen die de producenten weer opnemen. In de koolstofkringloop gaat C via fotosynthese, voedsel en verbranding rond; fossiele brandstoffen voegen extra CO₂ toe. In de stikstofkringloop gaat N via nitraat, eiwitten, ammoniak en nitrificerende bacteriën rond; stikstof kan verdwijnen (uitspoeling, denitrificatie, anammox) en worden aangevuld (bliksem, stikstofbindende bacteriën, industriële binding). Energie stroomt in één richting: bij elk trofisch niveau gaat veel verloren, daarom is er geen energiekringloop en hebben voedselpiramide en piramide van energie een piramidevorm.",
+      "begrippen": [
+        {
+          "begrip": "kringloop",
+          "definitie": "het steeds opnieuw rondgaan van stoffen (atomen) in een ecosysteem, van producenten via consumenten en reducenten terug naar producenten"
+        },
+        {
+          "begrip": "energiestroom",
+          "definitie": "het doorgeven van energie van schakel naar schakel in een ecosysteem; geen kringloop, want er gaat steeds energie verloren"
+        },
+        {
+          "begrip": "reducenten",
+          "definitie": "organismen (schimmels en heterotrofe bacteriën) die organisch materiaal omzetten in anorganische stoffen"
+        },
+        {
+          "begrip": "rottingsbacteriën",
+          "definitie": "bacteriën die de eiwitten van organische resten veelal in zuurstofloze omstandigheden afbreken"
+        },
+        {
+          "begrip": "fossiele brandstoffen",
+          "definitie": "brandstoffen (steenkool, aardolie en aardgas) die in vroegere (oer)tijden gevormd zijn; de afvalstoffen van de verbranding worden in de huidige kringlopen op aarde toegevoegd"
+        },
+        {
+          "begrip": "nitrificerende bacteriën",
+          "definitie": "nitriet- en nitraatbacteriën, die samen ammoniak in een paar stappen omzetten in nitraat"
+        },
+        {
+          "begrip": "denitrificerende bacteriën",
+          "definitie": "bacteriën die nitraat, via nitriet, in vrije stikstof omzetten"
+        },
+        {
+          "begrip": "stikstofbindende bacteriën",
+          "definitie": "bacteriën, onder andere in wortelknolletjes van vlinderbloemigen, die stikstofgas uit de lucht binden en omzetten in stikstofverbindingen"
+        },
+        {
+          "begrip": "groenbemesting",
+          "definitie": "het zaaien en daarna onderploegen van planten met wortelknolletjes, zodat de bodem nitraatrijker wordt"
+        },
+        {
+          "begrip": "bruto primaire productie",
+          "definitie": "het deel van de zonne-energie dat door planten in organische stof wordt vastgelegd"
+        },
+        {
+          "begrip": "netto primaire productie",
+          "definitie": "het deel van de bruto primaire productie dat planten gebruiken om plantaardige biomassa te maken (na aftrek van de verbranding)"
+        },
+        {
+          "begrip": "trofisch niveau",
+          "definitie": "plaats in de voedselkringloop, bijvoorbeeld: producent of consument van de 2e orde"
+        },
+        {
+          "begrip": "piramide van biomassa",
+          "definitie": "grafiek die de biomassa per trofisch niveau van een levensgemeenschap weergeeft"
+        },
+        {
+          "begrip": "biomassa",
+          "definitie": "massa van een organisme of een groep organismen"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "46.1",
+          "subdoel_titel": "Voedselkringloop en koolstofkringloop",
+          "uitleg_tekst": "Het zijn niet steeds dezelfde stoffen maar wel dezelfde atomen die rondgaan. Koolstofkringloop: A fotosynthese (CO₂ → glucose), B omzetting in andere organische stoffen, C voedsel voor consumenten, D dode resten naar rottingsbacteriën, E verbranding door consumenten en reducenten (CO₂ terug in de lucht). Koolstof kan lang vastliggen in hout of miljoenen jaren in fossiele brandstoffen.",
+          "vragen": [
+            {
+              "id": 647,
+              "type": "multiple_choice",
+              "vraag": "Welke organismen zetten in een voedselkringloop dode organische resten om in anorganische stoffen?",
+              "opties": [
+                "Producenten",
+                "Reducenten",
+                "Consumenten van de 1e orde",
+                "Consumenten van de hoogste orde"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Reducenten (schimmels en heterotrofe bacteriën) breken dode resten af tot anorganische stoffen, die de producenten weer opnemen. Zo wordt de kringloop gesloten."
+            },
+            {
+              "id": 648,
+              "type": "multiple_choice",
+              "vraag": "In de figuur van de koolstofkringloop staat bij pijl A 'fotosynthese'. Wat gebeurt daar?",
+              "opties": [
+                "Consumenten ademen CO₂ uit bij de verbranding",
+                "Rottingsbacteriën breken dode resten af",
+                "Glucose wordt in de plant omgezet in andere organische stoffen met koolstof",
+                "Planten zetten CO₂ en water met zonne-energie om in glucose"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Bij A wordt CO₂ uit de lucht met zonne-energie vastgelegd in glucose. Het omzetten van glucose in andere organische stoffen is pijl B; verbranding is E; afbraak van resten is D.",
+              "afbeelding": "images/H15/15.5_fig2.jpeg"
+            },
+            {
+              "id": 649,
+              "type": "multiple_choice",
+              "vraag": "Wat gebeurt er bij de pijlen E in de koolstofkringloop?",
+              "opties": [
+                "De koolstof wordt voor miljoenen jaren vastgelegd in fossiele brandstoffen",
+                "De koolstof wordt door planten in glucose vastgelegd",
+                "Bij verbranding komt de koolstof als CO₂ terug in de lucht",
+                "De koolstof wordt in de bodem omgezet in nitraat"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Consumenten en reducenten (en ook de planten zelf) gebruiken organische stoffen voor de verbranding. De koolstof gaat daarbij als CO₂ terug naar de atmosfeer.",
+              "afbeelding": "images/H15/15.5_fig2.jpeg"
+            },
+            {
+              "id": 650,
+              "type": "volgorde",
+              "vraag": "Volg een koolstofatoom door de koolstofkringloop. Zet de stappen in de juiste volgorde.",
+              "opties": {
+                "A": "CO₂ in de lucht",
+                "B": "Organische stof in een konijn dat de plant eet",
+                "C": "Fotosynthese: glucose in een plant",
+                "D": "Dode resten in de bodem",
+                "E": "Verbranding door reducenten: CO₂ terug in de lucht"
+              },
+              "juiste_antwoord": "1:A, 2:C, 3:B, 4:D, 5:E",
+              "uitleg": "Koolstof gaat van CO₂ via fotosynthese naar planten, via voedsel naar consumenten, via dode resten naar reducenten en via verbranding weer terug als CO₂."
+            },
+            {
+              "id": 651,
+              "type": "multiple_choice",
+              "vraag": "Waarom zorgt het verbranden van fossiele brandstoffen voor extra CO₂ in de atmosfeer?",
+              "opties": [
+                "De koolstof lag miljoenen jaren buiten de kringloop vastgelegd",
+                "Fossiele brandstoffen bevatten meer koolstof dan planten maken",
+                "Bij het verbranden van fossiele brandstoffen ontstaat ook stikstof",
+                "Planten kunnen CO₂ uit fossiele brandstoffen niet opnemen"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Door fossilisatie (veen, steenkool, aardolie, aardgas) is koolstof voor miljoenen jaren uit de kringloop weggevangen. Verbranding brengt die extra koolstof als CO₂ terug in de atmosfeer."
+            },
+            {
+              "id": 652,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke uitspraken over de koolstofkringloop zijn juist?",
+              "opties": [
+                "Koolstof kan lange tijd vastliggen in hout",
+                "Grote bosbranden versnellen de CO₂-uitstoot",
+                "Ondanks de lage concentratie wordt CO₂ relatief snel verwerkt, omdat planten veel CO₂ nodig hebben",
+                "Koolstof kan voorgoed uit de kringloop lekken als stikstofgas",
+                "Alleen planten geven CO₂ af aan de lucht"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Hout houdt koolstof lang vast; bosbranden geven die snel vrij; CO₂ wordt snel verwerkt door de grote CO₂-behoefte van planten, en ongeveer evenveel komt terug door verbranding. Lekken als stikstofgas hoort bij de stikstofkringloop, en alle organismen geven CO₂ af."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "46.2",
+          "subdoel_titel": "Stikstofkringloop",
+          "uitleg_tekst": "A: planten nemen nitraat op voor eiwitten, DNA en RNA. B: consumenten eten plantaardige eiwitten. C: resten en uitscheiding (ureum) komen in de bodem. D: rottingsbacteriën en reducenten maken er ammoniak van. E en F: nitriet- en nitraatbacteriën maken van ammoniak nitraat. G en H: bliksem en stikstofbindende bacteriën brengen stikstof terug in de bodem. I: anammox-bacteriën maken stikstofgas. Stikstof verdwijnt door uitspoeling, denitrificatie (anaeroob) en anammox; aanvulling door onweer, stikstofbindende bacteriën (vrij of in wortelknolletjes) en industriële binding (kunstmest).",
+          "vragen": [
+            {
+              "id": 653,
+              "type": "multiple_choice",
+              "vraag": "Wat gebeurt er bij de pijlen E en F in de figuur van de stikstofkringloop?",
+              "opties": [
+                "Planten nemen nitraat op met hun wortels",
+                "Bliksem zet stikstofgas om in nitraat",
+                "Denitrificerende bacteriën maken onder zuurstofloze omstandigheden stikstofgas van nitraat",
+                "Nitrificerende bacteriën zetten ammonium via nitriet om in nitraat"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Bij E zetten nitrietbacteriën ammonium om in nitriet, bij F zetten nitraatbacteriën nitriet om in nitraat. Samen heten ze nitrificerende bacteriën.",
+              "afbeelding": "images/H15/15.5_fig3.jpeg"
+            },
+            {
+              "id": 654,
+              "type": "multiple_choice",
+              "vraag": "Wat gebeurt er bij pijl D in de stikstofkringloop?",
+              "opties": [
+                "Konijnen eten plantaardige eiwitten op",
+                "Rottingsbacteriën en reducenten zetten dode resten om in ammoniak",
+                "Anammox-bacteriën maken stikstofgas",
+                "Stikstofbindende bacteriën in wortelknolletjes binden stikstof uit de lucht"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Bij D worden dode organische resten met stikstof door rottingsbacteriën en reducenten afgebroken tot ammoniak (NH₃).",
+              "afbeelding": "images/H15/15.5_fig3.jpeg"
+            },
+            {
+              "id": 655,
+              "type": "choose_all_that_apply",
+              "vraag": "Op welke manieren kan stikstof uit de stikstofkringloop verdwijnen?",
+              "opties": [
+                "Uitspoeling van nitraat naar diepere bodemlagen",
+                "Denitrificatie: bacteriën zetten nitraat om in stikstofgas",
+                "Anammox-bacteriën zetten ammoniak en nitriet om in stikstofgas",
+                "Elektrische ontlading bij onweer",
+                "Groenbemesting met vlinderbloemigen"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Stikstof 'lekt' weg door uitspoeling, denitrificatie en de anammox-bacterie. Onweer en groenbemesting met vlinderbloemigen vullen de kringloop juist aan."
+            },
+            {
+              "id": 656,
+              "type": "choose_all_that_apply",
+              "vraag": "Op welke manieren kan de stikstofkringloop worden aangevuld met stikstof uit de lucht?",
+              "opties": [
+                "Elektrische ontladingen bij onweer",
+                "Stikstofbindende bacteriën in wortelknolletjes van vlinderbloemigen",
+                "Vrij levende stikstofbindende bacteriën in de bodem",
+                "Industriële stikstofbinding tot ammoniak (kunstmest)",
+                "Uitspoeling van nitraat"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "uitleg": "Het boek noemt vier manieren: onweer, stikstofbindende bacteriën in wortelknolletjes, vrij levende stikstofbindende bacteriën en industriële binding. Uitspoeling laat stikstof juist verdwijnen."
+            },
+            {
+              "id": 657,
+              "type": "multiple_choice",
+              "vraag": "In welke bodem spoelt nitraat het makkelijkst uit?",
+              "opties": [
+                "Een humusarme, zandige bodem",
+                "Een humusrijke kleibodem",
+                "Een bodem met veel vlinderbloemigen",
+                "Een bodem met veel nitrificerende bacteriën"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Bij uitspoeling lost nitraat op in water dat naar diepere lagen wegzakt, buiten bereik van de wortels. Dat gebeurt vooral in humusarme en zandige bodems."
+            },
+            {
+              "id": 658,
+              "type": "multiple_choice",
+              "vraag": "Een boer zaait klaver (een vlinderbloemige) en ploegt die later onder. Waarom?",
+              "opties": [
+                "De klaver doodt de denitrificerende bacteriën, zodat er geen stikstof meer verdwijnt",
+                "De klaver neemt alle nitraat uit de bodem op",
+                "De bodem wordt nitraatrijker, zodat hij minder kunstmest nodig heeft",
+                "De klaver zorgt voor meer CO₂ in de bodem"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Dit heet groenbemesting. Stikstofbindende bacteriën in de wortelknolletjes maken stikstofverbindingen; na onderploegen vormen nitrificerende bacteriën nitraat voor het volgende gewas."
+            },
+            {
+              "id": 659,
+              "type": "invullen",
+              "vraag": "Bacteriën die onder zuurstofloze omstandigheden nitraat via nitriet omzetten in stikstofgas, heten ___ bacteriën.",
+              "juiste_antwoord": "denitrificerende",
+              "uitleg": "Denitrificatie laat stikstof uit de kringloop verdwijnen: stikstofgas (N₂) is voor de meeste organismen onbruikbaar."
+            },
+            {
+              "id": 660,
+              "type": "multiple_choice",
+              "vraag": "Wat hebben de stikstofbindende bacteriën in de wortelknolletjes en de plant aan elkaar?",
+              "opties": [
+                "De bacteriën krijgen nitraat van de plant en de plant krijgt glucose van de bacteriën",
+                "De bacteriën krijgen glucose en de plant krijgt stikstofverbindingen",
+                "Alleen de bacteriën hebben er voordeel van",
+                "De plant krijgt zuurstof en de bacteriën krijgen CO₂"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "De bacteriën krijgen glucose van de plant en maken stikstofverbindingen die de bodem rond de plant nitraatrijk maken. Beide hebben voordeel: een vorm van mutualisme."
+            },
+            {
+              "id": 661,
+              "type": "volgorde",
+              "vraag": "Volg een stikstofatoom door de stikstofkringloop. Zet de stappen in de juiste volgorde.",
+              "opties": {
+                "A": "Nitraat in de bodem wordt opgenomen door een plant",
+                "B": "Nitriet",
+                "C": "Dode resten en ureum in de bodem",
+                "D": "Ammoniak",
+                "E": "Weer nitraat: de kringloop is rond",
+                "F": "Dierlijk eiwit in een konijn",
+                "G": "Plantaardig eiwit"
+              },
+              "juiste_antwoord": "1:A, 2:G, 3:F, 4:C, 5:D, 6:B, 7:E",
+              "uitleg": "Planten maken van nitraat eiwitten (A), konijnen eten die (B), resten komen in de bodem (C), worden ammoniak (D), en nitrificerende bacteriën maken er via nitriet weer nitraat van (E, F).",
+              "afbeelding": "images/H15/15.5_fig3.jpeg"
+            }
+          ]
+        },
+        {
+          "subdoel_id": "46.3",
+          "subdoel_titel": "Energiestroom en piramiden",
+          "uitleg_tekst": "Zonne-energie wordt door planten vastgelegd: bruto primaire productie. Na aftrek van de eigen verbranding blijft de netto primaire productie over als plantaardige biomassa. Productiviteit is het hoogst in warme, vochtige ecosystemen. Bij elk trofisch niveau gaat veel energie en biomassa verloren: verbranding, onverteerd voedsel, niet opgegeten delen. Slechts 10-20% wordt groei en opslag. Daarom is er geen energiekringloop en hebben de voedselpiramide en de piramide van energie een piramidevorm.",
+          "vragen": [
+            {
+              "id": 662,
+              "type": "multiple_choice",
+              "vraag": "Waarom bestaat er wel een kringloop van stoffen, maar geen kringloop van energie?",
+              "opties": [
+                "Energie wordt door reducenten omgezet in anorganische stoffen die in de bodem achterblijven",
+                "Planten kunnen energie niet in organische stof vastleggen",
+                "Energie wordt in de bodem opgeslagen en komt nooit terug",
+                "Bij elke schakel gaat energie verloren en de zon levert steeds nieuwe energie"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Stoffen (atomen) gaan steeds opnieuw rond. Energie stroomt in één richting: bij elke schakel gaat energie verloren, onder andere als warmte, en de zon levert steeds nieuwe energie aan."
+            },
+            {
+              "id": 663,
+              "type": "invullen",
+              "vraag": "Het doorgeven van energie van schakel naar schakel in een ecosysteem noem je een ___.",
+              "juiste_antwoord": "energiestroom",
+              "uitleg": "Energie stroomt in één richting door het ecosysteem: bij elke schakel gaat energie verloren en de zon levert steeds nieuwe energie."
+            },
+            {
+              "id": 664,
+              "type": "multiple_choice",
+              "vraag": "Wat is het verschil tussen bruto en netto primaire productie?",
+              "opties": [
+                "Netto is de energie die consumenten van de plant opeten",
+                "Bruto is alleen de energie die als warmte verloren gaat bij de verbranding van de plant",
+                "Netto is wat overblijft na aftrek van de eigen verbranding van de plant",
+                "Bruto is de biomassa van alle consumenten samen"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "De bruto primaire productie is alle zonne-energie die planten in organische stof vastleggen. Een klein deel gebruiken ze voor verbranding; de rest wordt plantaardige biomassa: de netto primaire productie."
+            },
+            {
+              "id": 665,
+              "type": "choose_all_that_apply",
+              "vraag": "Waardoor komt een groot deel van de biomassa en energie van een trofisch niveau niet in het volgende niveau terecht?",
+              "opties": [
+                "Een deel wordt gebruikt voor de verbranding",
+                "Een deel van het voedsel wordt onverteerd uitgescheiden",
+                "Een deel van de planten en dieren wordt niet opgegeten",
+                "Reducenten zetten energie om in nieuwe zonne-energie",
+                "Consumenten slaan alle energie op als vet"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Verbranding (bewegen, ademhalen, warm blijven), ontlasting en niet opgegeten delen zorgen ervoor dat maar 10-20% als groei en opslag in het volgende niveau terechtkomt."
+            },
+            {
+              "id": 666,
+              "type": "invullen",
+              "vraag": "Een plaats in de voedselkringloop, zoals producent of consument van de 2e orde, noem je een ___ niveau.",
+              "juiste_antwoord": "trofisch",
+              "uitleg": "Elk niveau (elke horizontale staaf) in de voedselpiramide of piramide van energie is een trofisch niveau."
+            },
+            {
+              "id": 667,
+              "type": "multiple_choice",
+              "vraag": "Hoe heet een grafiek die de biomassa per trofisch niveau van een levensgemeenschap weergeeft?",
+              "opties": [
+                "Piramide van biomassa",
+                "Voedselweb",
+                "S-curve",
+                "Koolstofkringloop"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "In een piramide van biomassa (voedselpiramide) staan de producenten aan de basis. Omdat per niveau veel biomassa verloren gaat, wordt elk volgend niveau kleiner."
+            },
+            {
+              "id": 668,
+              "type": "multiple_choice",
+              "vraag": "Ongeveer hoeveel procent van de energie in het voedsel van een consument wordt omgezet in groei en opslag (toename van biomassa)?",
+              "opties": [
+                "50 - 60%",
+                "80 - 90%",
+                "Bijna 100%",
+                "10 - 20%"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Het meeste wordt verbruikt voor bewegen, ademhalen, voortplanten en warm blijven, of niet verteerd. Alleen groei en opslag leveren toename van biomassa: niet meer dan 10-20%."
+            },
+            {
+              "id": 669,
+              "type": "multiple_choice",
+              "vraag": "Waarom zijn tropische regenwouden eigenlijk niet 'de longen van de aarde'?",
+              "opties": [
+                "Er groeien te weinig planten om zuurstof te maken",
+                "Afgestorven materiaal wordt er snel afgebroken, waarbij weer zuurstof wordt verbruikt",
+                "De bomen doen er alleen 's nachts aan fotosynthese",
+                "Er wordt daar netto veel meer CO₂ vastgelegd dan er bij afbraak en verbranding vrijkomt"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Er is een enorme productie, maar alles wat afsterft wordt snel afgebroken. Netto wordt er weinig CO₂ vastgelegd en weinig zuurstof afgegeven. De oceanen (plantaardig plankton) zijn eerder de 'longen' van de aarde."
+            },
+            {
+              "id": 670,
+              "type": "volgorde",
+              "vraag": "Zet deze ecosystemen in volgorde van hoge naar lage netto productiviteit.",
+              "opties": {
+                "A": "Loofbos in een gematigd klimaat",
+                "B": "Tropisch regenwoud",
+                "C": "Toendra"
+              },
+              "juiste_antwoord": "1:B, 2:A, 3:C",
+              "uitleg": "De productiviteit neemt af naarmate het kouder of droger is. Een tropisch regenwoud is altijd warm en vochtig en heeft de hoogste productiviteit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 47,
+      "leerdoel_titel": "Ecosystemen in beweging",
+      "paragraaf": "15.6",
+      "uitleg_tekst": "Een ecosysteem begint met pioniersoorten die tegen barre omstandigheden kunnen; zij vormen een pionierecosysteem en maken de omstandigheden minder extreem (beschutting, humus). Daarna verdringen nieuwe soorten de pioniers: successie. Het eindstadium is het climaxecosysteem (op land het bos): soortenrijk, gesloten kringlopen, biologisch evenwicht. Verlanding is successie van water naar land. Primaire successie begint op kale grond, secundaire na bijvoorbeeld een bosbrand en gaat sneller. Door positieve terugkoppeling kan een ecosysteem plotseling omslaan bij een kantelpunt, zoals helder water dat door eutrofiëring troebel wordt.",
+      "begrippen": [
+        {
+          "begrip": "pioniersoorten",
+          "definitie": "soorten die als eerste verschijnen in een gebied en tegen barre omstandigheden kunnen"
+        },
+        {
+          "begrip": "pionierecosysteem",
+          "definitie": "ecosysteem dat als eerste ontstaat in een gebied waar van tevoren geen of nauwelijks leven was"
+        },
+        {
+          "begrip": "successie",
+          "definitie": "opeenvolging; in de loop van de tijd verandering van soortensamenstelling in een levensgemeenschap"
+        },
+        {
+          "begrip": "climaxecosysteem",
+          "definitie": "ecosysteem dat als laatste in de successie ontstaat; kenmerkt zich door constante soortensamenstelling en gelijkblijvende abiotische factoren"
+        },
+        {
+          "begrip": "verlanding",
+          "definitie": "successie bij een meertje, sloot of poel waarbij water via riet, planten en struiken uiteindelijk land met bomen wordt"
+        },
+        {
+          "begrip": "primaire successie",
+          "definitie": "ontwikkeling van een compleet nieuw ecosysteem op een plaats waar daarvóór niets was"
+        },
+        {
+          "begrip": "secundaire successie",
+          "definitie": "successie die opnieuw begint na bijvoorbeeld een bosbrand, waarbij humus, wortels en zaden nog in de grond zitten"
+        },
+        {
+          "begrip": "humus",
+          "definitie": "organisch materiaal in de bodem, bestaand uit gedeeltelijk afgebroken plantaardige en dierlijke resten"
+        },
+        {
+          "begrip": "positieve terugkoppeling",
+          "definitie": "verschijnsel dat een proces gestimuleerd wordt door het effect van dit zelfde proces"
+        },
+        {
+          "begrip": "eutrofiëring",
+          "definitie": "voedselverrijking van water door een toename van voedingszouten"
+        },
+        {
+          "begrip": "uitspoeling",
+          "definitie": "in water opgeloste deeltjes in de bodem worden door neerslagwater van boven naar beneden verplaatst"
+        },
+        {
+          "begrip": "kantelpunt",
+          "definitie": "de tamelijk plotselinge overgang van een ecosysteem van de ene stabiele toestand naar een andere (ook omslagpunt of tipping point)"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "47.1",
+          "subdoel_titel": "Pioniers, successie en climax",
+          "uitleg_tekst": "Pioniersoorten hebben geen concurrenten en weinig vijanden en krijgen veel nakomelingen. Ze maken het milieu minder extreem. Tijdens successie nemen het aantal soorten, voedselketens en biomassa toe. Een climaxecosysteem heeft gesloten kringlopen, biologisch evenwicht, veel soorten, minder nakomelingen per soort en gematigde abiotische omstandigheden.",
+          "vragen": [
+            {
+              "id": 671,
+              "type": "multiple_choice",
+              "vraag": "Waarom kunnen pioniersoorten zich snel uitbreiden op kale duinen?",
+              "opties": [
+                "Ze kunnen tegen de barre omstandigheden en hebben geen concurrenten",
+                "De bodem is daar juist heel voedselrijk",
+                "Er leven veel dieren die hun zaden verspreiden",
+                "Ze worden beschermd door hoge bomen in de buurt die voor schaduw en vocht zorgen"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Pioniersoorten verdragen weinig beschutting, grote temperatuurverschillen en weinig water en voedsel. Andere planten kunnen dat niet, dus er is geen competitie, en er zijn vrijwel geen dieren die hen opeten."
+            },
+            {
+              "id": 672,
+              "type": "multiple_choice",
+              "vraag": "Waarom verdwijnen de pioniersoorten na verloop van tijd?",
+              "opties": [
+                "De pioniersoorten maken het milieu steeds extremer",
+                "Pioniersoorten krijgen steeds minder nakomelingen door ziekte",
+                "Nieuwe soorten kunnen er ook leven en winnen de competitie",
+                "Pioniersoorten kunnen niet tegen de humus in de bodem"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Pioniersoorten maken het milieu minder extreem (beschutting, vocht, humus). Daardoor kunnen andere soorten zich vestigen, die de pioniers verdringen in de competitie."
+            },
+            {
+              "id": 673,
+              "type": "volgorde",
+              "vraag": "Zet de stadia van successie in de kale duinen in de juiste volgorde.",
+              "opties": {
+                "A": "Pioniersoorten vestigen zich",
+                "B": "Kaal zand met alleen abiotische invloeden",
+                "C": "Climaxecosysteem: bos",
+                "D": "Andere planten- en diersoorten verdringen de pioniers",
+                "E": "Er ontstaat een laagje humus en kleine dieren verschijnen"
+              },
+              "juiste_antwoord": "1:B, 2:A, 3:E, 4:D, 5:C",
+              "uitleg": "Successie loopt van een kale plek via een pionierecosysteem en steeds nieuwe levensgemeenschappen naar het stabiele climaxecosysteem, op het land het bos."
+            },
+            {
+              "id": 674,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke kenmerken horen bij een climaxecosysteem?",
+              "opties": [
+                "Grote soortenrijkdom",
+                "Gesloten voedselkringlopen",
+                "Biologisch evenwicht",
+                "Veel nakomelingen per soort",
+                "Extreme abiotische omstandigheden"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Een climaxecosysteem is soortenrijk, heeft gesloten kringlopen en een biologisch evenwicht, met minder nakomelingen per soort en gematigde abiotische omstandigheden. Veel nakomelingen en extreme omstandigheden horen bij het pionierstadium."
+            },
+            {
+              "id": 675,
+              "type": "invullen",
+              "vraag": "De successie waarbij een meertje of sloot via riet, planten en struiken uiteindelijk land met bomen wordt, heet ___.",
+              "juiste_antwoord": "verlanding",
+              "uitleg": "Bij verlanding treedt successie op in water: waar eerst water was, is na verloop van tijd land."
+            },
+            {
+              "id": 676,
+              "type": "multiple_choice",
+              "vraag": "Waarom verloopt een secundaire successie na een bosbrand sneller dan een primaire successie?",
+              "opties": [
+                "Na een bosbrand zijn er geen pioniersoorten meer nodig",
+                "In de grond zitten nog humus, wortels en zaden van de vorige levensgemeenschap",
+                "Door de brand is de bodem steriel en zonder concurrentie, zodat pioniers vrij spel hebben",
+                "As bevat alle soorten zaden die in het bos leefden"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Bij secundaire successie zijn er al voedingsstoffen, wortels en zaden in de bodem. Daardoor vestigen planten zich eerder en volgen de successiestadia sneller op elkaar."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "47.2",
+          "subdoel_titel": "Positieve terugkoppeling en kantelpunt",
+          "uitleg_tekst": "In een sloot met veel onderwaterplanten halen die planten de voedingszouten weg, waardoor algen weinig groeien en het water helder blijft. Door bemesting en uitspoeling (eutrofiëring) groeien algen hard en wordt het water troebel. Daardoor sterven onderwaterplanten, komen er nog meer voedingszouten vrij en groeien de algen nog harder: positieve terugkoppeling. De plotselinge omslag heet het kantelpunt. Voor herstel moet je de voedingszouten verder terugdringen dan vóór de kanteling.",
+          "vragen": [
+            {
+              "id": 677,
+              "type": "volgorde",
+              "vraag": "Zet de gebeurtenissen in een sloot die van helder naar troebel kantelt in de juiste volgorde.",
+              "opties": {
+                "A": "Er komen nog meer voedingszouten vrij voor de algen",
+                "B": "Door uitspoeling komen meer voedingszouten in het water (eutrofiëring)",
+                "C": "Algen groeien hard en het water wordt troebel",
+                "D": "Een boer bemest het land naast de sloot",
+                "E": "Onderwaterplanten sterven door gebrek aan licht"
+              },
+              "juiste_antwoord": "1:D, 2:B, 3:C, 4:E, 5:A",
+              "uitleg": "Eutrofiëring laat algen groeien; troebel water doodt onderwaterplanten; daardoor komen nog meer voedingszouten vrij. De factoren versterken elkaar: positieve terugkoppeling."
+            },
+            {
+              "id": 678,
+              "type": "multiple_choice",
+              "vraag": "Waarom is het voorbeeld van de troebele sloot een voorbeeld van positieve terugkoppeling?",
+              "opties": [
+                "Het effect remt het proces dat het veroorzaakt",
+                "De algen en de onderwaterplanten hebben allebei voordeel van de extra voedingszouten",
+                "De boer zorgt ervoor dat de sloot weer helder wordt",
+                "Het effect (troebel water) versterkt het proces dat het veroorzaakt"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Bij positieve terugkoppeling wordt een proces gestimuleerd door zijn eigen effect: meer algen → troebeler water → minder onderwaterplanten → meer voedingszouten → nog meer algen."
+            },
+            {
+              "id": 679,
+              "type": "invullen",
+              "vraag": "Voedselverrijking van water door een toename van voedingszouten heet ___.",
+              "juiste_antwoord": "eutrofiëring",
+              "uitleg": "Eutrofiëring ontstaat bijvoorbeeld door uitspoeling van mest. Het leidt tot algengroei en kan een kantelpunt veroorzaken."
+            },
+            {
+              "id": 680,
+              "type": "multiple_choice",
+              "vraag": "Een natuurbeheerder wil troebel water weer helder maken. Wat moet er volgens het boek gebeuren?",
+              "opties": [
+                "Alleen stoppen met bemesten is genoeg om het water helder te maken",
+                "Er moeten meer algen in het water worden uitgezet",
+                "Het gehalte voedingszouten moet veel lager worden dan vóór de kanteling",
+                "Er moeten extra voedingszouten worden toegevoegd voor de onderwaterplanten"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Alleen de eutrofiëring stoppen is niet genoeg: de elkaar versterkende factoren houden de troebele toestand in stand. Pas bij veel minder voedingszouten dan vóór de kanteling kan het water weer helder worden."
+            },
+            {
+              "id": 681,
+              "type": "multiple_choice",
+              "vraag": "Welk ander voorbeeld van een kantelpunt noemt het boek?",
+              "opties": [
+                "Een savanne die door overbegrazing in korte tijd een woestijn wordt",
+                "Een kaal duin dat via successie in de loop van vele jaren langzaam een bos wordt",
+                "Een meertje dat langzaam verlandt",
+                "Een bos dat na een brand weer aangroeit"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Een kantelpunt is een vrij plotselinge omslag naar een andere stabiele toestand. Successie en verlanding zijn juist geleidelijke veranderingen."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

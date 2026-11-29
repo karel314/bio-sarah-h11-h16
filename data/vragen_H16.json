@@ -1,0 +1,1007 @@
+{
+  "vak": "Biologie",
+  "hoofdstuk": "16 - Mens, milieu en duurzaamheid",
+  "methode": "10 voor Biologie havo",
+  "scope": "16.1 t/m 16.4",
+  "totaal_vragen": 56,
+  "leerdoelen": [
+    {
+      "leerdoel_id": 48,
+      "leerdoel_titel": "Landbouw en veeteelt",
+      "paragraaf": "16.1",
+      "uitleg_tekst": "Duurzaamheid betekent de aarde zo achterlaten dat volgende generaties er ook goed kunnen leven. Natuurlijke mest bestaat uit organische stoffen; kunstmest uit anorganische voedingszouten. Te veel kunstmest verstoort de kringloop: wat planten niet opnemen spoelt uit naar het oppervlaktewater. Circulaire landbouw streeft naar een gesloten kringloop op het eigen bedrijf. Monoculturen en bio-industrie geven grote risico's; chemische bestrijding (herbiciden, insecticiden, fungiciden) heeft als nadelen resistentie, niet-selectief zijn en persistentie met accumulatie in de voedselketen. Alternatieven zijn biologische bestrijding en geïntegreerde bestrijding. Genetische modificatie (Bt-maïs, gouden rijst) kan het gebruik van bestrijdingsmiddelen beperken.",
+      "begrippen": [
+        {
+          "begrip": "duurzaamheid",
+          "definitie": "ervoor zorgen dat de huidige generaties mensen de aarde zó achterlaten dat de volgende generaties er ook goed kunnen leven, samen met alle andere soorten organismen"
+        },
+        {
+          "begrip": "natuurlijke mest",
+          "definitie": "mest die voornamelijk bestaat uit organische stoffen, die de kringloop van stoffen op een natuurlijke manier aanvullen"
+        },
+        {
+          "begrip": "kunstmest",
+          "definitie": "mest die voornamelijk bestaat uit anorganische stoffen: de voedingszouten"
+        },
+        {
+          "begrip": "uitspoeling",
+          "definitie": "in water opgeloste deeltjes in de bodem worden door neerslagwater van boven naar beneden verplaatst"
+        },
+        {
+          "begrip": "circulaire landbouw",
+          "definitie": "kringlooplandbouw; landbouw die streeft naar een gesloten kringloop binnen het bedrijf, waarbij voedingsstoffen, grondstoffen en energie op het eigen land worden geproduceerd en aangevuld"
+        },
+        {
+          "begrip": "bio-industrie",
+          "definitie": "intensieve veeteelt; het op grootschalige intensieve wijze houden van dezelfde soort dieren"
+        },
+        {
+          "begrip": "monocultuur",
+          "definitie": "groot oppervlak dat bebouwd is met maar één soort cultuurgewas"
+        },
+        {
+          "begrip": "bestrijdingsmiddelen",
+          "definitie": "middelen die de mens inzet om een plaag te bestrijden"
+        },
+        {
+          "begrip": "resistentie",
+          "definitie": "het steeds minder gevoelig worden van een plaagorganisme voor een gif"
+        },
+        {
+          "begrip": "persistent",
+          "definitie": "niet of nauwelijks op de natuurlijke manier afbreekbaar"
+        },
+        {
+          "begrip": "accumulatie",
+          "definitie": "ophoping, meestal gebruikt voor gifstoffen die zich in voedselketens ophopen"
+        },
+        {
+          "begrip": "biologische bestrijding",
+          "definitie": "plaagbestrijding met behulp van natuurlijke vijanden van de plaagorganismen"
+        },
+        {
+          "begrip": "geïntegreerde bestrijding",
+          "definitie": "plaagbestrijding die gebruik maakt van een combinatie van (zo min mogelijk) gif en biologische bestrijding"
+        },
+        {
+          "begrip": "genetische modificatie",
+          "definitie": "een verandering van de genetische code door recombinant-DNA-technieken"
+        },
+        {
+          "begrip": "transgeen",
+          "definitie": "betreft een recombinant organisme met een ingebouwd gen dat afkomstig is uit een ander soort organisme"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "48.1",
+          "subdoel_titel": "Mest, kunstmest en circulaire landbouw",
+          "uitleg_tekst": "Op arme gronden raakt de bodem na oogsten steeds verder uitgeput. Vroeger werd daarom natuurlijke mest teruggebracht. Kunstmest is precies af te stemmen op het gewas, maar te veel ervan spoelt uit naar sloten en meren. Nederland heeft door de bio-industrie een mestoverschot, terwijl de bodem in de landen waar het veevoer vandaan komt wordt uitgeput.",
+          "vragen": [
+            {
+              "id": 682,
+              "type": "multiple_choice",
+              "vraag": "Wat is het verschil tussen natuurlijke mest en kunstmest?",
+              "opties": [
+                "Natuurlijke mest is vooral organisch, kunstmest bestaat vooral uit voedingszouten",
+                "Kunstmest is vooral organisch, natuurlijke mest bestaat vooral uit anorganische voedingszouten",
+                "Natuurlijke mest bevat geen stikstof, kunstmest wel",
+                "Kunstmest wordt door reducenten eerst afgebroken tot organische stof"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Natuurlijke mest (stalmest) bestaat vooral uit organische stoffen die de kringloop natuurlijk aanvullen. Kunstmest bestaat vooral uit anorganische voedingszouten, precies afgestemd op het gewas."
+            },
+            {
+              "id": 683,
+              "type": "multiple_choice",
+              "vraag": "Hoe kan het gebruik van kunstmest de kringloop van stoffen verstoren?",
+              "opties": [
+                "Kunstmest doodt alle reducenten in de bodem, waardoor er geen afbraak meer plaatsvindt",
+                "Kunstmest bevat te weinig stikstof voor de gewassen",
+                "Planten nemen niet alles op en de rest spoelt uit naar het oppervlaktewater",
+                "Kunstmest zorgt ervoor dat planten geen CO₂ meer opnemen"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Bij te veel kunstmest bevat de bodem meer voedingszouten dan de kringloop aankan. Wat de planten niet opnemen, spoelt met de regen naar sloten, kanalen en meren (uitspoeling) en vervuilt het water."
+            },
+            {
+              "id": 684,
+              "type": "multiple_choice",
+              "vraag": "Waarom is circulaire landbouw gunstig voor de duurzaamheid?",
+              "opties": [
+                "Er wordt extra kunstmest uit het buitenland aangevoerd",
+                "De kringloop binnen het bedrijf wordt zo veel mogelijk gesloten",
+                "Er wordt alleen één soort gewas op heel grote schaal verbouwd, zonder wisselteelt",
+                "Het veevoer komt zoveel mogelijk uit andere werelddelen"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Bij circulaire landbouw (kringlooplandbouw) worden voedingsstoffen, grondstoffen en energie op het eigen land geproduceerd en aangevuld. Zo raakt de kringloop van stoffen niet uit balans."
+            },
+            {
+              "id": 685,
+              "type": "multiple_choice",
+              "vraag": "Waarom heeft Nederland een mestoverschot?",
+              "opties": [
+                "Nederlandse koeien produceren meer mest dan koeien elders",
+                "Kunstmest wordt in Nederland omgezet in stalmest",
+                "Nederlandse bodems nemen geen mest op door het zoute grondwater",
+                "Het vee eet veevoer uit het buitenland, maar de mest blijft hier"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Voor de vele dieren in de bio-industrie is niet genoeg voedsel van eigen bodem. Het veevoer komt uit andere delen van de wereld, waar de bodem uitgeput raakt, terwijl wij de mest overhouden."
+            },
+            {
+              "id": 686,
+              "type": "invullen",
+              "vraag": "Landbouw die streeft naar een gesloten kringloop van stoffen binnen het eigen bedrijf, heet ___ landbouw.",
+              "juiste_antwoord": "circulaire",
+              "uitleg": "Circulaire landbouw heet ook kringlooplandbouw. Bij mega-landbouwbedrijven is dit nog niet mogelijk."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "48.2",
+          "subdoel_titel": "Chemische bestrijding en de nadelen",
+          "uitleg_tekst": "In monoculturen kan één ziekte of plaag rampzalig zijn. Herbiciden werken tegen onkruid, insecticiden tegen insecten, fungiciden tegen schimmels. Nadelen: resistentie (plaagorganismen worden minder gevoelig), niet selectief (ook onschadelijke soorten sterven) en persistent (niet afbreekbaar), waardoor gif zich ophoopt in de voedselketen (accumulatie) tot de toppredator sterft.",
+          "vragen": [
+            {
+              "id": 687,
+              "type": "volgorde",
+              "vraag": "Een boer spuit een persistent insecticide. Zet de gevolgen in de juiste volgorde.",
+              "opties": {
+                "A": "Het gif komt in de planten en insecten",
+                "B": "De toppredator sterft",
+                "C": "Insectenetende vogels eten veel vergiftigde insecten",
+                "D": "Roofvogels die deze vogels eten krijgen de hoogste concentratie",
+                "E": "Het gif hoopt zich op in de vogels"
+              },
+              "juiste_antwoord": "1:A, 2:C, 3:E, 4:D, 5:B",
+              "uitleg": "Een persistent gif wordt niet afgebroken en steeds doorgegeven naar de volgende schakel. Omdat elke schakel veel prooien eet, stijgt de concentratie: accumulatie. Aan de top is de concentratie zo hoog dat de toppredator sterft."
+            },
+            {
+              "id": 688,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke nadelen van chemische bestrijdingsmiddelen noemt het boek?",
+              "opties": [
+                "Plaagorganismen worden resistent",
+                "Ze doden ook soorten die niet schadelijk zijn",
+                "Ze zijn vaak persistent en hopen zich op in voedselketens",
+                "Ze maken de bodem nitraatrijker",
+                "Ze vergroten de biodiversiteit op akkers"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Resistentie, het niet selectief zijn en persistentie met accumulatie zijn de drie genoemde nadelen. Nitraatrijkere bodems komen door (kunst)mest; bestrijdingsmiddelen verkleinen eerder de biodiversiteit."
+            },
+            {
+              "id": 689,
+              "type": "multiple_choice",
+              "vraag": "Waarom zijn monoculturen gevoelig voor plagen?",
+              "opties": [
+                "In een monocultuur leven juist heel veel natuurlijke vijanden",
+                "Monoculturen worden nooit met bestrijdingsmiddelen behandeld",
+                "Eén ziekte of plaag kan zich over het hele gewas verspreiden",
+                "In een monocultuur groeien veel verschillende gewassen door elkaar"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Een monocultuur is een groot gebied met maar één soort gewas. Een besmetting met één ziekte of plaagdier kan dan rampzalige gevolgen hebben."
+            },
+            {
+              "id": 690,
+              "type": "multiple_choice",
+              "vraag": "Een boer spuit een fungicide. Waartegen werkt dit middel?",
+              "opties": [
+                "Tegen schimmelbesmetting",
+                "Tegen onkruiden",
+                "Tegen plantenetende insecten",
+                "Tegen bacteriën in de bodem"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Fungiciden werken tegen schimmels, herbiciden tegen onkruiden en insecticiden tegen plantenetende insecten."
+            },
+            {
+              "id": 691,
+              "type": "invullen",
+              "vraag": "Een stof die niet of nauwelijks op natuurlijke wijze afbreekbaar is, noem je ___.",
+              "juiste_antwoord": "persistent",
+              "uitleg": "Persistente bestrijdingsmiddelen blijven vele jaren in het milieu en worden steeds doorgegeven in de voedselketen."
+            },
+            {
+              "id": 692,
+              "type": "invullen",
+              "vraag": "De ophoping van gifstoffen naarmate je verder in de voedselketen komt, heet ___.",
+              "juiste_antwoord": "accumulatie",
+              "uitleg": "Door accumulatie zijn de concentraties aan de top van de voedselpiramide zo hoog dat de toppredator kan sterven."
+            },
+            {
+              "id": 693,
+              "type": "multiple_choice",
+              "vraag": "Na jaren spuiten met hetzelfde gif sterven er steeds minder plaaginsecten. Hoe heet dit?",
+              "opties": [
+                "Accumulatie",
+                "Persistentie",
+                "Eutrofiëring",
+                "Resistentie"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Het plaagorganisme wordt steeds minder gevoelig voor het gif: resistentie. Gemuteerde organismen die het gif overleven, planten zich voort."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "48.3",
+          "subdoel_titel": "Biologische bestrijding en genetische modificatie",
+          "uitleg_tekst": "Bij biologische bestrijding gebruik je natuurlijke vijanden: roofvliegen waarvan de larven de larven van stalvliegen eten, of lokstofvallen met feromonen om mannetjes van de eikenprocessievlinder weg te vangen. Geïntegreerde bestrijding combineert zo min mogelijk gif met biologische bestrijding. Biologische landbouw gebruikt geen kunstmest en chemische middelen. Bij genetische modificatie bouw je DNA van een andere soort in (transgeen): Bt-maïs maakt zelf gif tegen rupsen, gouden rijst bevat extra provitamine A.",
+          "vragen": [
+            {
+              "id": 694,
+              "type": "multiple_choice",
+              "vraag": "Een veehouder koopt poppen van roofvliegen om stalvliegen te bestrijden. Hoe werkt dit?",
+              "opties": [
+                "De roofvliegen zuigen bloed bij de stalvliegen",
+                "De larven van de roofvlieg eten de larven van de stalvlieg",
+                "De roofvliegen maken een gif dat stalvliegen doodt",
+                "De roofvliegen lokken de stalvliegen met feromonen weg van het vee"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Dit is biologische bestrijding. Roofvliegen leggen hun eieren in de mest; hun larven eten de larven van de schadelijke stalvlieg. Zo wordt de stalvliegpopulatie vervangen door roofvliegen."
+            },
+            {
+              "id": 695,
+              "type": "multiple_choice",
+              "vraag": "Hoe werken lokstofvallen tegen de eikenprocessievlinder?",
+              "opties": [
+                "Feromonen lokken de mannetjes in de val, zodat ze niet meer kunnen paren",
+                "Het gif in de val doodt de rupsen in de boom",
+                "De val vangt de vrouwtjes voordat ze eitjes leggen",
+                "De lokstof maakt de brandharen van de rups onschadelijk voor mensen en dieren"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Feromonen zijn lokstoffen die vrouwtjes afscheiden om mannetjes te lokken. De mannetjes vliegen in de val en kunnen niet meer paren: een vorm van biologische bestrijding."
+            },
+            {
+              "id": 696,
+              "type": "invullen",
+              "vraag": "Plaagbestrijding met een combinatie van zo min mogelijk gif en biologische bestrijding heet ___ bestrijding.",
+              "juiste_antwoord": "geïntegreerde",
+              "uitleg": "Voor sommige plagen kan men (nog) niet zonder chemische middelen. Geïntegreerde bestrijding beperkt het gebruik ervan zoveel mogelijk."
+            },
+            {
+              "id": 697,
+              "type": "multiple_choice",
+              "vraag": "Hoe beperkt Bt-maïs het gebruik van chemische bestrijdingsmiddelen?",
+              "opties": [
+                "De plant is zo stevig en taai dat rupsen er niet meer doorheen kunnen bijten",
+                "De plant lokt roofvliegen aan die de rupsen opeten",
+                "De plant maakt zelf een gif tegen rupsen, dus spuiten is niet meer nodig",
+                "De plant groeit zo snel dat rupsen geen schade kunnen doen"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "In Bt-maïs is DNA van de bacterie Bacillus thuringiensis ingebouwd. De plant maakt zelf het gif; een rups die ervan eet gaat dood. Andere dieren worden niet ziek van dit gif."
+            },
+            {
+              "id": 698,
+              "type": "multiple_choice",
+              "vraag": "Waarom is gouden rijst ontwikkeld?",
+              "opties": [
+                "Om rijst resistent te maken tegen schimmels en insecten, zodat er niet gespoten hoeft te worden",
+                "Om vitamine A-tekort te bestrijden in landen waar rijst het hoofdvoedsel is",
+                "Om rijst sneller te laten groeien op arme grond",
+                "Om rijst geschikt te maken als biobrandstof"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Natuurlijke rijst bevat (vrijwel) geen vitamine A. Gouden rijst is een transgene variant met extra provitamine A, om ondervoeding te bestrijden."
+            },
+            {
+              "id": 699,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke organismen zijn transgeen?",
+              "opties": [
+                "Bt-katoen met DNA van een bacterie",
+                "Gouden rijst met extra provitamine A",
+                "De gloeivis: een zebravis met een gen van koraaldieren",
+                "Roofvliegen die stalvliegen bestrijden",
+                "Klaver met stikstofbindende bacteriën in wortelknolletjes"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Transgeen betekent dat er DNA van een andere soort is ingebouwd. Roofvliegen zijn gewone natuurlijke vijanden en de bacteriën in wortelknolletjes leven in symbiose met de klaver; hun DNA is niet veranderd."
+            },
+            {
+              "id": 700,
+              "type": "invullen",
+              "vraag": "Het inbouwen van stukjes DNA van het ene organisme in het DNA van een andere soort heet genetische ___.",
+              "juiste_antwoord": "modificatie",
+              "uitleg": "Genetische modificatie (GM) is een verandering van de genetische code met recombinant-DNA-technieken. Organismen met ingebouwd DNA van een andere soort heten transgeen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 49,
+      "leerdoel_titel": "Energie en duurzaamheid",
+      "paragraaf": "16.2",
+      "uitleg_tekst": "Fossiele brandstoffen (steenkool, aardolie, aardgas) zijn miljoenen jaren geleden ontstaan uit plantenresten die niet werden afgebroken; de koolstof lag buiten de kringloop. Door ze in korte tijd te verbranden komt veel extra CO₂ vrij. Broeikasgassen (CO₂, waterdamp, methaan) houden warmte vast: het natuurlijke broeikaseffect. Meer CO₂ geeft een versterkt broeikaseffect en klimaatverandering. Hernieuwbare energiebronnen (wind, zon, waterkracht, aardwarmte, biomassa) raken niet op. Biobrandstoffen: 1e generatie uit voedselgewassen, 2e generatie uit niet-eetbare resten (o.a. biogas), 3e generatie uit algen of niet-eetbare grassen. Kernenergie geeft geen CO₂, maar wordt door het afval niet als duurzaam gezien.",
+      "begrippen": [
+        {
+          "begrip": "fossiele brandstoffen",
+          "definitie": "brandstoffen (steenkool, aardolie en aardgas) die in vroegere (oer)tijden gevormd zijn; de afvalstoffen van de verbranding worden in de huidige kringlopen op aarde toegevoegd"
+        },
+        {
+          "begrip": "broeikaseffect",
+          "definitie": "verschijnsel waarbij bepaalde gassen en waterdamp in de dampkring de warmte-uitstraling door het aardoppervlak tegenhouden"
+        },
+        {
+          "begrip": "versterkt broeikaseffect",
+          "definitie": "extra opwarming van de aarde doordat de hoeveelheid broeikasgassen, vooral CO₂, door menselijke activiteiten toeneemt"
+        },
+        {
+          "begrip": "niet-hernieuwbare energiebronnen",
+          "definitie": "energiebronnen die (ooit) opraken, zoals fossiele brandstoffen"
+        },
+        {
+          "begrip": "hernieuwbare energiebronnen",
+          "definitie": "energiebronnen die steeds worden aangevuld en niet opraken, zoals wind, zon, waterkracht, aardwarmte en biomassa"
+        },
+        {
+          "begrip": "duurzame energie",
+          "definitie": "groene energie; energie afkomstig van natuurlijke bronnen die steeds worden aangevuld"
+        },
+        {
+          "begrip": "biobrandstof",
+          "definitie": "brandstof in de vorm van biomassa"
+        },
+        {
+          "begrip": "biomassa",
+          "definitie": "massa van een organisme of een groep organismen"
+        },
+        {
+          "begrip": "biogas",
+          "definitie": "methaan (CH₄) dat ontstaat doordat anaerobe bacteriën mest en organisch afval vergisten"
+        },
+        {
+          "begrip": "energieneutraal",
+          "definitie": "het zelf opwekken van alle energie die nodig is voor de bedrijfsvoering"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "49.1",
+          "subdoel_titel": "Fossiele brandstoffen en het broeikaseffect",
+          "uitleg_tekst": "In het Carboon werden plantenresten op zuurstofloze plaatsen niet afgebroken en veranderden in veen, bruinkool, steenkool, aardolie en aardgas. Verbranding brengt die oude koolstof in korte tijd terug als CO₂. Het natuurlijke broeikaseffect houdt de aarde leefbaar; het versterkte broeikaseffect door extra CO₂ veroorzaakt klimaatveranderingen.",
+          "vragen": [
+            {
+              "id": 701,
+              "type": "multiple_choice",
+              "vraag": "Waarom draagt het verbranden van fossiele brandstoffen bij aan de opwarming van de aarde?",
+              "opties": [
+                "Bij verbranding van fossiele brandstoffen komt vooral warmte vrij die in de lucht blijft hangen",
+                "Fossiele brandstoffen nemen bij verbranding CO₂ uit de lucht op",
+                "Bij verbranding ontstaat zuurstof, wat de aarde opwarmt",
+                "Koolstof die lang buiten de kringloop lag, komt in korte tijd als extra CO₂ vrij"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "De koolstof in fossiele brandstoffen deed miljoenen jaren niet mee aan de C-kringloop. Door de verbranding komt die in korte tijd als extra CO₂ in de atmosfeer, wat het broeikaseffect versterkt."
+            },
+            {
+              "id": 702,
+              "type": "volgorde",
+              "vraag": "Zet de stadia van de vorming van steenkool in de juiste volgorde.",
+              "opties": {
+                "A": "Veen",
+                "B": "Steenkool",
+                "C": "Bruinkool",
+                "D": "Plantenresten hopen zich op zonder zuurstof"
+              },
+              "juiste_antwoord": "1:D, 2:A, 3:C, 4:B",
+              "uitleg": "Op plaatsen zonder zuurstof werden plantenresten niet afgebroken. Door hoge druk en temperatuur werden ze eerst veen, later bruinkool en nog later steenkool."
+            },
+            {
+              "id": 703,
+              "type": "multiple_choice",
+              "vraag": "Wat zou er gebeuren zonder het natuurlijke broeikaseffect?",
+              "opties": [
+                "Het zou op aarde veel warmer zijn",
+                "Er zou geen fotosynthese meer mogelijk zijn",
+                "Het zou op aarde veel kouder zijn",
+                "Er zouden geen fossiele brandstoffen meer bestaan"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Broeikasgassen houden een deel van de warmte vast. Zonder dit natuurlijke broeikaseffect zou het op aarde veel kouder zijn dan de huidige gemiddelde temperatuur van ongeveer 15 graden."
+            },
+            {
+              "id": 704,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke gassen noemt het boek als broeikasgassen?",
+              "opties": [
+                "Koolstofdioxide (CO₂)",
+                "Waterdamp",
+                "Methaan (CH₄)",
+                "Zuurstof (O₂)",
+                "Stikstofgas (N₂)"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "CO₂, waterdamp en methaan houden warmtestraling vast. Zuurstof en stikstofgas zijn geen broeikasgassen."
+            },
+            {
+              "id": 705,
+              "type": "invullen",
+              "vraag": "De extra opwarming door een toename van broeikasgassen door menselijke activiteiten heet het ___ broeikaseffect.",
+              "juiste_antwoord": "versterkt",
+              "uitleg": "Het CO₂-gehalte is vooral door het verbranden van fossiele brandstoffen gestegen. Dat versterkte broeikaseffect leidt tot klimaatveranderingen."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "49.2",
+          "subdoel_titel": "Hernieuwbare energie en kernenergie",
+          "uitleg_tekst": "Niet-hernieuwbare bronnen raken op en stoten broeikasgassen uit. Hernieuwbare bronnen (wind, zon, waterkracht, aardwarmte, buitenluchtwarmte, biomassa, biobrandstoffen) worden steeds aangevuld en zijn niet schadelijk voor het milieu. Kernenergie geeft geen CO₂, maar het stralingsgevaarlijke afval moet heel lang veilig worden opgeslagen.",
+          "vragen": [
+            {
+              "id": 706,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke energiebronnen zijn hernieuwbaar?",
+              "opties": [
+                "Windenergie",
+                "Zonne-energie",
+                "Aardwarmte",
+                "Aardgas",
+                "Steenkool"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Wind, zon en aardwarmte worden steeds aangevuld en raken niet op. Aardgas en steenkool zijn fossiele brandstoffen en dus niet-hernieuwbaar."
+            },
+            {
+              "id": 707,
+              "type": "multiple_choice",
+              "vraag": "Wat maakt een energiebron hernieuwbaar?",
+              "opties": [
+                "Hij wordt van nature steeds aangevuld en raakt niet op",
+                "Hij levert bij verbranding helemaal geen gassen op",
+                "Hij is miljoenen jaren geleden ontstaan uit planten",
+                "Hij wordt in kerncentrales omgezet in elektriciteit"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Hernieuwbare energiebronnen komen van natuurlijke bronnen die steeds worden aangevuld. Fossiele brandstoffen zijn juist miljoenen jaren geleden ontstaan en raken op."
+            },
+            {
+              "id": 708,
+              "type": "multiple_choice",
+              "vraag": "Waarom zijn fossiele brandstoffen niet-hernieuwbare energiebronnen?",
+              "opties": [
+                "Ze leveren geen energie meer na de winning",
+                "Ze kunnen alleen in kerncentrales worden gebruikt",
+                "Ze worden door planten elk jaar opnieuw aangemaakt",
+                "Ze raken (ooit) op en worden niet aangevuld"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Fossiele brandstoffen zijn miljoenen jaren geleden ontstaan. Als ze opgebruikt zijn, komen ze niet terug. Bovendien stoten ze veel broeikasgassen uit."
+            },
+            {
+              "id": 709,
+              "type": "multiple_choice",
+              "vraag": "Kernenergie levert geen CO₂. Waarom wordt het toch niet als duurzame energie beschouwd?",
+              "opties": [
+                "Kerncentrales stoten veel methaan uit tijdens het opwekken van stroom",
+                "Het afval is honderden jaren of langer stralingsgevaarlijk",
+                "Er is enorm veel grondstof nodig voor weinig energie",
+                "Kernenergie versterkt het broeikaseffect"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Bij kernenergie komt uit weinig grondstof veel energie vrij zonder CO₂. Maar het afval is zeer lang stralingsgevaarlijk en moet veilig worden opgeslagen; daarom geldt het niet als duurzaam."
+            },
+            {
+              "id": 710,
+              "type": "multiple_choice",
+              "vraag": "Een tuinder verwarmt zijn kassen met biogas uit zijn eigen afval. Hoe noem je zo'n bedrijf?",
+              "opties": [
+                "Energieneutraal",
+                "Circulair",
+                "Transgeen",
+                "Biologisch afbreekbaar"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Een energieneutraal bedrijf wekt de energie die het nodig heeft zelf op, bijvoorbeeld met biogas uit eigen afval."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "49.3",
+          "subdoel_titel": "Biobrandstoffen: drie generaties",
+          "uitleg_tekst": "Biomassa verbranden levert CO₂ uit de huidige kringloop en draagt dus niet bij aan het versterkt broeikaseffect. 1e generatie: uit voedselgewassen (biodiesel uit mais-, koolzaad-, palm- en sojaolie; bio-ethanol uit suikerbiet, suikerriet, granen); nadeel: ontbossing voor plantages. 2e generatie: niet-eetbare delen en resten (stengels, houtsnippers, mest, frituurvet); in een biogasinstallatie vergisten anaerobe bacteriën mest tot methaan. 3e generatie: speciaal gekweekte algen of niet-eetbare grassen; geen landbouwgrond of mest nodig.",
+          "vragen": [
+            {
+              "id": 711,
+              "type": "multiple_choice",
+              "vraag": "Waarom draagt het verbranden van biomassa niet bij aan het versterkt broeikaseffect?",
+              "opties": [
+                "Bij verbranding van biomassa komt helemaal geen CO₂ vrij",
+                "Biomassa neemt tijdens het verbranden CO₂ uit de lucht op",
+                "De CO₂ die vrijkomt, hoort bij de huidige koolstofkringloop",
+                "Biomassa bestaat niet uit koolstofverbindingen"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Verbranding van biomassa levert wel CO₂, maar die is pas kort geleden door planten uit de lucht opgenomen, net als de CO₂ die je uitademt. Er komt dus geen extra CO₂ bij, zoals bij fossiele brandstoffen."
+            },
+            {
+              "id": 712,
+              "type": "multiple_choice",
+              "vraag": "Bio-ethanol wordt gemaakt van suikerriet. Tot welke generatie biobrandstoffen hoort dit?",
+              "opties": [
+                "Tweede generatie",
+                "Eerste generatie",
+                "Derde generatie",
+                "Het is geen biobrandstof, maar een fossiele brandstof"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Eerste generatie biobrandstoffen komen uit voedselgewassen die ook geschikt zijn voor mens of dier, zoals suikerriet, suikerbiet, granen en plantaardige oliën."
+            },
+            {
+              "id": 713,
+              "type": "multiple_choice",
+              "vraag": "Wat is een belangrijk nadeel van eerste generatie biobrandstoffen?",
+              "opties": [
+                "Er komt veel extra fossiele CO₂ vrij",
+                "Ze kunnen alleen uit algen worden gemaakt",
+                "Ze bevatten geen energie",
+                "Er wordt regenwoud gekapt voor plantages"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Om plaats te maken voor bijvoorbeeld oliepalmplantages wordt regenwoud gekapt. Bovendien concurreren ze met voedsel. Daarom werden tweede generatie biobrandstoffen ontwikkeld."
+            },
+            {
+              "id": 714,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke grondstoffen horen bij tweede generatie biobrandstoffen?",
+              "opties": [
+                "Houtsnippers",
+                "Mest van dieren",
+                "Gebruikt frituurvet",
+                "Maïsolie",
+                "Speciaal gekweekte algen"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Tweede generatie biobrandstoffen gebruiken niet-eetbare delen en resten: stengels, wortels, houtsnippers, mest, frituurvet en restafval. Maïsolie is eerste generatie, algen derde generatie."
+            },
+            {
+              "id": 715,
+              "type": "multiple_choice",
+              "vraag": "Wat gebeurt er in een biogasinstallatie?",
+              "opties": [
+                "Algen maken met fotosynthese lipiden waaruit biodiesel wordt geperst",
+                "Suikerbieten worden vergist tot bio-ethanol",
+                "Anaerobe bacteriën vergisten mest en organisch afval tot methaan",
+                "Fossiele brandstoffen worden omgezet in groen gas"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "In een biogasinstallatie zetten anaerobe bacteriën organische stoffen door gisting om in biogas (methaan, CH₄). Wat overblijft, kan als compost worden gebruikt."
+            },
+            {
+              "id": 716,
+              "type": "multiple_choice",
+              "vraag": "Waarom zijn derde generatie biobrandstoffen uit algen veelbelovend?",
+              "opties": [
+                "Er is geen landbouwgrond of (kunst)mest voor nodig",
+                "Algen bevatten geen koolstof en geven dus geen CO₂",
+                "Algen zijn voedselgewassen die ook veel voedsel opleveren",
+                "Algen maken zonder licht vetten aan"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Algen maken met fotosynthese lipiden waaruit biodiesel wordt geperst. Het kweken ervan gaat niet ten koste van de voedselproductie of het milieu, omdat er geen landbouwgrond of mest voor nodig is."
+            },
+            {
+              "id": 717,
+              "type": "volgorde",
+              "vraag": "Zet de generaties biobrandstoffen in de juiste volgorde, van eerste naar derde generatie.",
+              "opties": {
+                "A": "Biodiesel uit koolzaadolie",
+                "B": "Biodiesel uit speciaal gekweekte algen",
+                "C": "Biogas uit mest en restafval"
+              },
+              "juiste_antwoord": "1:A, 2:C, 3:B",
+              "uitleg": "Eerste generatie: uit voedselgewassen (koolzaad). Tweede generatie: uit resten en niet-eetbare delen (biogas uit mest). Derde generatie: uit speciaal gekweekte algen of niet-eetbare grassen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 50,
+      "leerdoel_titel": "Grondstoffen, afval en drinkwater",
+      "paragraaf": "16.3",
+      "uitleg_tekst": "Natuurlijke hulpbronnen zijn natuurproducten, grondstoffen en eetbare organismen die mensen winnen, delven en vangen. Delfstoffen (ertsen, fossiele brandstoffen) zijn niet-hernieuwbaar: ze raken op. Hernieuwbare grondstoffen (hout, vis) worden aangevuld als je bijvoorbeeld bomen terugplant of vispopulaties laat herstellen. Duurzaam gebruik betekent: hernieuwbare bronnen niet sneller gebruiken dan ze herstellen, niet-hernieuwbare minimaal gebruiken en hergebruiken, bij winning het ecosysteem niet verstoren en niet sneller vervuilen dan de vervuiling onschadelijk wordt. Gescheiden afval kan worden gerecycled, levert grondstoffen of energie. Rioolwater wordt gezuiverd zodat rivieren schoon blijven voor drinkwater.",
+      "begrippen": [
+        {
+          "begrip": "natuurlijke hulpbronnen",
+          "definitie": "natuurproducten, grondstoffen en (eetbare) organismen die door mensen worden gewonnen, gedolven en gevangen"
+        },
+        {
+          "begrip": "delfstoffen",
+          "definitie": "grondstoffen die afkomstig zijn uit de aarde, zoals ijzererts, kopererts en bauxiet"
+        },
+        {
+          "begrip": "niet-hernieuwbare grondstoffen",
+          "definitie": "grondstoffen die opraken als je ze gebruikt, zoals delfstoffen"
+        },
+        {
+          "begrip": "hernieuwbare grondstoffen",
+          "definitie": "grondstoffen die van nature of door de mens aangevuld worden en nooit opraken, zoals hout en vis"
+        },
+        {
+          "begrip": "huishoudelijk afval",
+          "definitie": "afval uit huishoudens dat wordt gescheiden in gft, papier/karton, glas, verpakkingen, plastic en restafval"
+        },
+        {
+          "begrip": "afvalwaterzuiveringsinstallaties",
+          "definitie": "installaties waarin rioolwater wordt gezuiverd voordat het in rivieren terechtkomt"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "50.1",
+          "subdoel_titel": "Natuurlijke hulpbronnen en grondstoffen",
+          "uitleg_tekst": "Voorbeelden van natuurlijke hulpbronnen: wilde dieren, hout, ertsen, mineralen, steenkool, aardolie en aardgas. Uitputting van de bron, vervuiling en aantasting van het ecosysteem zijn drie grote milieuproblemen bij winning. Hout wordt hernieuwbaar door bomen terug te planten.",
+          "vragen": [
+            {
+              "id": 718,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke grondstoffen zijn niet-hernieuwbaar?",
+              "opties": [
+                "IJzererts",
+                "Bauxiet",
+                "Aardolie",
+                "Hout van een bos waar bomen worden teruggeplant",
+                "Vis uit een goed beheerde zee"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Delfstoffen zoals ertsen en fossiele brandstoffen raken op. Hout wordt hernieuwbaar als je nieuwe bomen plant, en vis als de populatie de tijd krijgt om te herstellen."
+            },
+            {
+              "id": 719,
+              "type": "multiple_choice",
+              "vraag": "Wanneer wordt hout een hernieuwbare grondstof?",
+              "opties": [
+                "Als het hout eerst wordt omgezet in steenkool",
+                "Als je alleen hout uit tropisch regenwoud gebruikt",
+                "Als het hout na gebruik wordt verbrand in een biogasinstallatie voor energie",
+                "Als voor elke gekapte boom een nieuwe boom wordt teruggeplant"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Hernieuwbare grondstoffen worden van nature of door de mens aangevuld. Plant je na het kappen een nieuwe boom, dan heb je na verloop van tijd weer hout."
+            },
+            {
+              "id": 720,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke voorbeelden zijn natuurlijke hulpbronnen?",
+              "opties": [
+                "Hout",
+                "Dieren in het wild",
+                "Ertsen van metalen als ijzer en koper",
+                "Plastic verpakkingen",
+                "Kunstmest"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Natuurlijke hulpbronnen zijn natuurproducten, grondstoffen en (eetbare) organismen die mensen winnen, delven en vangen. Plastic en kunstmest zijn door de mens gemaakte producten."
+            },
+            {
+              "id": 721,
+              "type": "invullen",
+              "vraag": "Grondstoffen die uit de aarde worden gehaald, zoals ijzererts en kopererts, heten ___.",
+              "juiste_antwoord": "delfstoffen",
+              "uitleg": "Delfstoffen raken op als je ze uit de grond haalt. Daarom zijn het niet-hernieuwbare grondstoffen."
+            },
+            {
+              "id": 722,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke drie grote milieuproblemen noemt het boek bij de winning van delfstoffen?",
+              "opties": [
+                "Uitputting van de bron",
+                "Vervuiling",
+                "Aantasting van het ecosysteem",
+                "Versterking van de fotosynthese",
+                "Toename van de biodiversiteit"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Bij de winning van delfstoffen raken bronnen uitgeput, wordt de omgeving vervuild en wordt het ecosysteem aangetast."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "50.2",
+          "subdoel_titel": "Duurzaam gebruik, afval en drinkwater",
+          "uitleg_tekst": "Voorwaarden voor duurzaam gebruik: hernieuwbare bronnen niet méér gebruiken dan de natuurlijke herstelsnelheid; niet-hernieuwbare minimaal gebruiken, alternatieven zoeken en hergebruiken; bij winning het ecosysteem niet verstoren; vervuiling niet sneller lozen dan ze onschadelijk wordt. Afval scheiden maakt recycling, terugwinning van grondstoffen en energieopwekking mogelijk.",
+          "vragen": [
+            {
+              "id": 723,
+              "type": "multiple_choice",
+              "vraag": "Wanneer mag je het vangen van vis duurzaam noemen?",
+              "opties": [
+                "Als er alleen met grote schepen wordt gevist",
+                "Als er niet meer gevangen wordt dan er door natuurlijk herstel bijkomt",
+                "Als de vis daarna wordt ingevroren",
+                "Als er zoveel mogelijk vis in korte tijd wordt gevangen, zodat de schepen minder brandstof verbruiken"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Voor hernieuwbare grondstoffen (grond, water, bos, vis) geldt: het gebruik mag niet groter zijn dan wat door de natuurlijke herstelsnelheid terugkomt."
+            },
+            {
+              "id": 724,
+              "type": "choose_all_that_apply",
+              "vraag": "Aan welke voorwaarden moet duurzame winning en gebruik van grondstoffen voldoen?",
+              "opties": [
+                "Niet-hernieuwbare grondstoffen zo weinig mogelijk gebruiken en hergebruiken",
+                "Bij winning het natuurlijke ecosysteem niet verstoren",
+                "Niet sneller vervuilen dan de vervuiling onschadelijk kan worden gemaakt",
+                "Hernieuwbare grondstoffen sneller gebruiken dan ze herstellen",
+                "Zoveel mogelijk delfstoffen winnen zolang ze er zijn"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Duurzaam betekent onder andere: zuinig zijn met niet-hernieuwbare grondstoffen en ze hergebruiken, het ecosysteem niet verstoren en niet sneller vervuilen dan de natuur aankan. Sneller gebruiken dan het herstel is juist niet duurzaam."
+            },
+            {
+              "id": 725,
+              "type": "multiple_choice",
+              "vraag": "Hoe komt het scheiden van huishoudelijk afval de duurzaamheid ten goede?",
+              "opties": [
+                "Materialen kunnen worden hergebruikt of leveren energie",
+                "Gescheiden afval kan veilig in zee worden gedumpt",
+                "Gescheiden afval hoeft niet meer te worden opgehaald",
+                "Door scheiden verdwijnt het afval vanzelf uit het milieu"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Door gft, papier, glas, verpakkingen en plastic apart in te zamelen, kun je materialen hergebruiken en grondstoffen terugwinnen. Dat spaart (niet-hernieuwbare) grondstoffen."
+            },
+            {
+              "id": 726,
+              "type": "multiple_choice",
+              "vraag": "Waarom is het belangrijk dat rioolwater in Nederland wordt gezuiverd voordat het in de rivieren komt?",
+              "opties": [
+                "Rivierwater wordt in Nederland nooit voor drinkwater gebruikt, alleen voor landbouw",
+                "Gezuiverd rioolwater bevat extra nitraat voor de landbouw",
+                "Het westen van Nederland maakt drinkwater van oppervlaktewater uit de rivieren",
+                "Zo ontstaat er biogas in de rivieren"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Het westen van Nederland is voor drinkwater grotendeels afhankelijk van schoon oppervlaktewater uit de Rijn, de Maas en het IJsselmeer. Daarom wordt rioolwater gezuiverd in afvalwaterzuiveringsinstallaties."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 51,
+      "leerdoel_titel": "Meer bedreigingen voor het milieu",
+      "paragraaf": "16.4",
+      "uitleg_tekst": "Ontbossing voor landbouw, brandhout en hardhout leidt tot erosie en modderlawines, omdat boomwortels de bodem niet meer vasthouden. In Nederland raken leefgebieden versnipperd door wegen en bebouwing; populaties worden gesplitst en dieren worden overreden. Ecoducten en paddentunnels verbinden leefgebieden. Bedreigde soorten staan op de rode lijst; exoten zijn soorten die hier van oorsprong niet voorkwamen. Zure neerslag ontstaat uit zwavel- en stikstofverbindingen (verbranding, ammoniak uit mest) en maakt giftige metalen in de bodem vrij. Extra stikstof geeft eutrofiëring en daardoor soortenverarming.",
+      "begrippen": [
+        {
+          "begrip": "ontbossing",
+          "definitie": "het op grote schaal kappen van bos, bijvoorbeeld voor landbouwgrond, brandhout of hardhout"
+        },
+        {
+          "begrip": "versnippering",
+          "definitie": "het opdelen van leefgebieden in kleinere stukken, bijvoorbeeld door wegen, waardoor ze voor veel soorten te klein of te gevaarlijk worden"
+        },
+        {
+          "begrip": "exoot",
+          "definitie": "organisme dat zich heeft gevestigd in een gebied waar het oorspronkelijk niet vandaan komt"
+        },
+        {
+          "begrip": "zure neerslag",
+          "definitie": "neerslag met zwavelzuur en salpeterzuur, ontstaan uit zwavel- en stikstofverbindingen in de atmosfeer"
+        },
+        {
+          "begrip": "eutrofiëring",
+          "definitie": "voedselverrijking van de grond en het oppervlaktewater"
+        },
+        {
+          "begrip": "soortenverarming",
+          "definitie": "afname van het aantal soorten, bijvoorbeeld doordat snelgroeiende soorten door eutrofiëring andere soorten verdringen"
+        },
+        {
+          "begrip": "waterbloei",
+          "definitie": "het in oppervlaktewater massaal groeien van algen of bacteriën als gevolg van eutrofiering"
+        },
+        {
+          "begrip": "biodiversiteit",
+          "definitie": "soortenrijkdom"
+        },
+        {
+          "begrip": "habitat",
+          "definitie": "woonplaats van een soort binnen een ecosysteem"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "51.1",
+          "subdoel_titel": "Ontbossing en versnippering",
+          "uitleg_tekst": "Boomwortels houden bodemdeeltjes vast en de bosbodem werkt als een spons. Na grootschalige kap spoelt de bodem bij hevige regen weg. Door versnippering worden populaties gesplitst en geïsoleerd; kleine dieren kunnen een snelweg niet oversteken en padden worden overreden.",
+          "vragen": [
+            {
+              "id": 727,
+              "type": "multiple_choice",
+              "vraag": "Waarom kan grootschalige ontbossing leiden tot erosie en modderlawines?",
+              "opties": [
+                "Zonder bomen valt er veel meer regen in het gebied",
+                "Zonder boomwortels wordt de bodem bij hevige regen weggespoeld",
+                "Zonder bomen wordt de bodem te zuur voor alle planten",
+                "Zonder bomen stijgt het grondwater tot boven de bodem"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Boomwortels houden de bodemdeeltjes vast en de bodem werkt als een spons die veel water kan verwerken. Zonder bomen wordt de bodem bij elke hevige bui weggespoeld."
+            },
+            {
+              "id": 728,
+              "type": "multiple_choice",
+              "vraag": "Een natuurgebied van 20 hectare wordt door een snelweg in twee stukken van 10 hectare gedeeld. Waarom bedreigt dit de biodiversiteit?",
+              "opties": [
+                "Het totale oppervlak natuur wordt door de weg gehalveerd",
+                "Er komen door de weg te veel nieuwe soorten in het gebied",
+                "De weg zorgt voor eutrofiëring van het hele gebied",
+                "Populaties raken gesplitst en van elkaar geïsoleerd"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Het oppervlak blijft vrijwel gelijk, maar veel kleine dieren, zoals loopkevers en muizen, kunnen een snelweg niet oversteken. Populaties worden gesplitst en dieren die wél oversteken worden vaak overreden."
+            },
+            {
+              "id": 729,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke maatregelen helpen tegen de gevolgen van versnippering?",
+              "opties": [
+                "Ecoducten over snelwegen",
+                "Paddentunnels onder wegen",
+                "Meer wegen door natuurgebieden aanleggen",
+                "Extra kunstmest gebruiken langs de wegen",
+                "Exoten uitzetten in de kleine gebieden"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1
+              ],
+              "uitleg": "Ecoducten en paddentunnels verbinden leefgebieden, zodat dieren veilig kunnen oversteken. Meer wegen vergroten de versnippering juist."
+            },
+            {
+              "id": 730,
+              "type": "invullen",
+              "vraag": "Het opdelen van leefgebieden in kleinere stukken, bijvoorbeeld door de aanleg van wegen, heet ___.",
+              "juiste_antwoord": "versnippering",
+              "uitleg": "Door versnippering worden leefgebieden te klein of te gevaarlijk en raken populaties van elkaar geïsoleerd."
+            },
+            {
+              "id": 731,
+              "type": "multiple_choice",
+              "vraag": "De wasbeer en de halsbandparkiet leven tegenwoordig in Nederland, maar kwamen hier van oorsprong niet voor. Hoe noem je zulke soorten?",
+              "opties": [
+                "Pioniersoorten",
+                "Rode-lijstsoorten",
+                "Exoten",
+                "Transgene soorten"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Exoten zijn organismen die zich hebben gevestigd in een gebied waar ze oorspronkelijk niet vandaan komen. Rode-lijstsoorten zijn juist bedreigde soorten."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "51.2",
+          "subdoel_titel": "Zure neerslag en eutrofiëring",
+          "uitleg_tekst": "Bij verbranding van fossiele brandstoffen komen zwavel- en stikstofverbindingen vrij, die hoog in de atmosfeer zwavelzuur en salpeterzuur worden. Ook ammoniak uit mest veroorzaakt zure neerslag; daarom wordt mest onder de graszoden geïnjecteerd. Verzuring maakt giftige metalen (aluminium, cadmium) vrij die wortels beschadigen, en tast de waslaag van bladeren en de schors aan. Extra stikstof veroorzaakt eutrofiëring: snelgroeiers als brandnetels verdringen soorten van voedselarme grond (soortenverarming). Herstel kan door de verrijkte bovenlaag af te graven.",
+          "vragen": [
+            {
+              "id": 732,
+              "type": "volgorde",
+              "vraag": "Zet de stappen van het ontstaan van zure neerslag in de juiste volgorde.",
+              "opties": {
+                "A": "Hoog in de atmosfeer ontstaan zwavelzuur en salpeterzuur",
+                "B": "Het gaat regenen: zure neerslag",
+                "C": "Er komen zwavel- en stikstofverbindingen vrij",
+                "D": "Fossiele brandstoffen worden verbrand"
+              },
+              "juiste_antwoord": "1:D, 2:C, 3:A, 4:B",
+              "uitleg": "Bij verbranding ontstaan naast CO₂ en water ook zwavel- en stikstofverbindingen. Die worden in de atmosfeer omgezet in zwavelzuur (H₂SO₄) en salpeterzuur (HNO₃), die met de regen neerkomen."
+            },
+            {
+              "id": 733,
+              "type": "choose_all_that_apply",
+              "vraag": "Wat zijn gevolgen van zure neerslag voor bomen en planten?",
+              "opties": [
+                "Giftige metalen zoals aluminium en cadmium komen vrij in de bodem",
+                "Beschadigde wortels nemen minder goed water en voedingszouten op",
+                "De waslaag van bladeren en de schors worden aangetast",
+                "De bodem wordt minder zuur",
+                "Bomen worden beter bestand tegen ziekteverwekkers"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Verzuring maakt giftige metalen vrij die wortels beschadigen. Ook worden waslaag en schors aangetast, waardoor de weerstand tegen ziekteverwekkers juist afneemt."
+            },
+            {
+              "id": 734,
+              "type": "multiple_choice",
+              "vraag": "Waarom injecteren boeren vloeibare mest onder de graszoden?",
+              "opties": [
+                "Om de hoeveelheid ammoniak in de lucht, en dus zure neerslag, te beperken",
+                "Om de mest sneller te laten verbranden in de bodem",
+                "Om te voorkomen dat regenwormen de mest opeten",
+                "Om de bodem zuurder en daardoor vruchtbaarder te maken voor het gras en de klaver"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Ammoniak (NH₃) uit mest draagt bij aan zure neerslag. Door de mest onder de graszoden te injecteren, komt er minder ammoniak in de lucht."
+            },
+            {
+              "id": 735,
+              "type": "multiple_choice",
+              "vraag": "Hoe leidt eutrofiëring door zure neerslag tot soortenverarming?",
+              "opties": [
+                "Alle planten sterven door het extra nitraat in de bodem",
+                "Er komen juist meer soorten bij die op arme grond groeien",
+                "Eutrofiëring maakt de bodem voedselarmer, zodat er minder soorten groeien",
+                "Snelgroeiende soorten zoals brandnetels verdringen soorten van voedselarme grond"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Extra stikstofverbindingen zijn voedsel voor snelgroeiers als brandnetels en bepaalde grassen. Die gedijen goed ten koste van soorten die het best groeien op voedselarme grond."
+            },
+            {
+              "id": 736,
+              "type": "invullen",
+              "vraag": "Door eutrofiëring verdringen snelgroeiers zoals brandnetels de soorten van voedselarme grond, waardoor er minder soorten overblijven. Dit heet ___.",
+              "juiste_antwoord": "soortenverarming",
+              "uitleg": "Eutrofiëring (voedselverrijking) leidt op land tot soortenverarming en in het water tot waterbloei: massale groei van algen of bacteriën."
+            },
+            {
+              "id": 737,
+              "type": "multiple_choice",
+              "vraag": "Hoe kan een natuurbeheerder eutrofiëring van een heideveld ongedaan maken?",
+              "opties": [
+                "Door extra kunstmest te strooien",
+                "Door de verrijkte bovenlaag af te graven",
+                "Door brandnetels te zaaien",
+                "Door de grond extra te bekalken en daarna flink te bemesten met stalmest"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Door de voedselrijke bovenlaag af te graven, krijgen de organismen van voedselarme grond weer een kans."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

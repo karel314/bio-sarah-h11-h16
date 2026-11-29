@@ -1,0 +1,1927 @@
+{
+  "vak": "Biologie",
+  "hoofdstuk": "11 - Energie en stofwisseling",
+  "methode": "10 voor Biologie havo",
+  "scope": "11.1 t/m 11.9",
+  "totaal_vragen": 112,
+  "leerdoelen": [
+    {
+      "leerdoel_id": 28,
+      "leerdoel_titel": "Energie in organismen",
+      "paragraaf": "11.1",
+      "uitleg_tekst": "Er zijn verschillende vormen van energie: chemische energie, kinetische energie (bewegingsenergie), licht, elektrische energie en warmte. Volgens de wet van behoud van energie gaat energie niet verloren, maar gaat de ene vorm over in een andere. Warmte kan een organisme niet meer omzetten in een andere vorm; in de biologie noem je dat 'energieverlies'.",
+      "begrippen": [
+        {
+          "begrip": "energie",
+          "definitie": "komt voor in verschillende vormen, zoals chemische energie, kinetische energie (bewegingsenergie), licht, elektrische energie en warmte; de ene vorm kan overgaan in een andere vorm"
+        },
+        {
+          "begrip": "kinetische energie",
+          "definitie": "bewegingsenergie"
+        },
+        {
+          "begrip": "fotosynthese",
+          "definitie": "koolstofassimilatie met behulp van (zon)licht"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "28.1",
+          "subdoel_titel": "Vormen van energie en energieomzettingen",
+          "uitleg_tekst": "De chemische energie in glucose komt uit zonlicht (fotosynthese). Spiercellen zetten chemische energie om in kinetische energie, zenuwcellen in elektrische energie en lichtgevende cellen van vuurvliegjes in licht.",
+          "vragen": [
+            {
+              "id": 391,
+              "type": "multiple_choice",
+              "vraag": "Een spiercel trekt samen. Welke energieomzetting vindt hierbij plaats?",
+              "opties": [
+                "Chemische energie wordt omgezet in kinetische energie",
+                "Kinetische energie wordt omgezet in chemische energie",
+                "Elektrische energie uit zenuwcellen wordt omgezet in kinetische energie",
+                "Warmte wordt omgezet in kinetische energie"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Spiercellen halen chemische energie uit de afbraak van glucose en zetten die om in beweging (kinetische energie). Warmte kan een cel juist níet meer omzetten in een andere energievorm."
+            },
+            {
+              "id": 392,
+              "type": "multiple_choice",
+              "vraag": "Een vuurvliegje geeft 's nachts licht. Waar komt de energie voor dat licht vandaan?",
+              "opties": [
+                "Uit warmte die het vuurvliegje overdag in zijn lichaam heeft opgeslagen",
+                "Uit elektrische energie die zenuwcellen opwekken",
+                "Uit chemische energie die in de lichtgevende cellen wordt omgezet",
+                "Uit zonlicht dat direct in de cellen wordt bewaard"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Lichtgevende cellen van vuurvliegjes zetten chemische energie om in licht. Zonlicht kan niet als licht bewaard worden en warmte is voor het organisme niet meer om te zetten."
+            },
+            {
+              "id": 393,
+              "type": "invullen",
+              "vraag": "Volgens de wet van ___ van energie gaat energie niet verloren en ontstaat het ook niet uit het niets.",
+              "juiste_antwoord": "behoud",
+              "uitleg": "Dit is de eerste wet van de thermodynamica. Energie verdwijnt niet, maar gaat over in een andere vorm (energieomzetting)."
+            },
+            {
+              "id": 394,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke uitspraken passen bij de wet van behoud van energie?",
+              "opties": [
+                "Energie gaat niet verloren",
+                "Energie ontstaat niet uit het niets",
+                "De ene vorm van energie kan overgaan in een andere vorm",
+                "Warmte verdwijnt helemaal uit het heelal",
+                "Een cel kan uit het niets nieuwe energie maken"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "De eerste wet van de thermodynamica zegt dat energie niet verloren gaat en niet uit het niets ontstaat; er vinden wel energieomzettingen plaats. Ook warmte verdwijnt dus niet, al kan een organisme die warmte niet meer gebruiken."
+            },
+            {
+              "id": 395,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke energieomzettingen in organismen worden juist beschreven?",
+              "opties": [
+                "Fotosynthese: lichtenergie wordt chemische energie in glucose",
+                "Zenuwcel: chemische energie wordt elektrische energie",
+                "Spiercel: warmte wordt kinetische energie",
+                "Plantencel: warmte wordt chemische energie in glucose",
+                "Vuurvliegje: chemische energie wordt licht"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                4
+              ],
+              "uitleg": "Bij fotosynthese wordt licht vastgelegd als chemische energie; zenuwcellen maken elektrische energie en vuurvliegjes licht uit chemische energie. Warmte kan een organisme níet meer omzetten in een andere vorm, dus de opties met warmte als bron zijn fout."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "28.2",
+          "subdoel_titel": "Warmte als energieverlies",
+          "uitleg_tekst": "Bij elke energieomzetting komt warmte vrij. Die warmte is nuttig om het lichaam warm te houden, maar kan niet meer worden omgezet in chemische energie. Daarom spreek je in de biologie van energieverlies, hoewel natuurkundig gezien geen energie verdwijnt.",
+          "vragen": [
+            {
+              "id": 396,
+              "type": "multiple_choice",
+              "vraag": "Waarom spreken biologen van 'energieverlies' als er bij een omzetting warmte vrijkomt?",
+              "opties": [
+                "De warmte verdwijnt volledig uit het heelal en bestaat daarna niet meer",
+                "Het organisme kan die warmte niet meer omzetten in een andere vorm",
+                "Warmte is schadelijk voor alle processen in de cel",
+                "Warmte wordt meteen omgezet in chemische energie"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Natuurkundig verdwijnt er geen energie (wet van behoud van energie). Maar een organisme kan warmte niet meer gebruiken om bijvoorbeeld chemische energie van te maken, dus voor het organisme is die energie 'verloren'. Warmte is overigens wel nuttig om het lichaam warm te houden."
+            },
+            {
+              "id": 397,
+              "type": "multiple_choice",
+              "vraag": "Welke uitspraak over warmte in organismen is juist?",
+              "opties": [
+                "Warmte is de belangrijkste brandstof van spiercellen",
+                "Warmte ontstaat alleen bij fotosynthese in planten",
+                "Warmte wordt in ATP opgeslagen en later weer omgezet in chemische energie",
+                "Warmte helpt het lichaam warm te houden, maar is niet meer om te zetten"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "De warmte die vrijkomt is gunstig voor processen in de cel en het warm houden van het lichaam. Het lichaam kan deze warmte alleen niet meer omzetten in bijvoorbeeld chemische energie."
+            },
+            {
+              "id": 398,
+              "type": "volgorde",
+              "vraag": "Zet de energievormen in de juiste volgorde, van zonlicht tot de beweging van een hardloper.",
+              "opties": {
+                "A": "Kinetische energie: de spier beweegt",
+                "B": "Chemische energie in glucose (via fotosynthese)",
+                "C": "Chemische energie wordt vrijgemaakt bij afbraak in spiercellen",
+                "D": "Lichtenergie van de zon"
+              },
+              "juiste_antwoord": "1:D, 2:B, 3:C, 4:A",
+              "uitleg": "Planten leggen zonlicht vast als chemische energie in glucose. Die glucose komt via voedsel in de spiercellen, waar de chemische energie vrijkomt en wordt omgezet in beweging."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 29,
+      "leerdoel_titel": "Anorganische en organische stoffen",
+      "paragraaf": "11.2",
+      "uitleg_tekst": "Anorganische stoffen komen uit de levenloze natuur (water, gassen, zouten/ionen, metalen). Organische stoffen zijn afkomstig van organismen en bevatten altijd C en H, bijna altijd O en vaak N, P of S. Belangrijke organische stoffen zijn koolhydraten (mono-, di- en polysachariden), eiwitten (ketens van aminozuren) en vetten (glycerol + drie vetzuren).",
+      "begrippen": [
+        {
+          "begrip": "anorganische stoffen",
+          "definitie": "stoffen waaruit de levenloze natuur is opgebouwd, zoals metalen, mineralen, zuurstof en water"
+        },
+        {
+          "begrip": "organische stoffen",
+          "definitie": "verbindingen die afkomstig zijn van organismen; ze bevatten altijd koolstof (C) en waterstof (H), bijna altijd zuurstof (O) en vaak stikstof (N), fosfor (P) en zwavel (S)"
+        },
+        {
+          "begrip": "koolhydraten",
+          "definitie": "suikers, vezels, zetmeel en glycogeen"
+        },
+        {
+          "begrip": "monosacharide",
+          "definitie": "suikermolecuul dat uit één ring van 5 of 6 C-atomen bestaat"
+        },
+        {
+          "begrip": "disacharide",
+          "definitie": "suiker bestaande uit twee monosachariden"
+        },
+        {
+          "begrip": "polysacharide",
+          "definitie": "een koolhydraat dat uit meer dan vijf monosachariden bestaat"
+        },
+        {
+          "begrip": "zetmeel",
+          "definitie": "plantaardige polysacharide bestaand uit een lange keten (polymeer) van glucosemoleculen"
+        },
+        {
+          "begrip": "cellulose",
+          "definitie": "polymeer van bèta-glucose; bestanddeel van de celwand"
+        },
+        {
+          "begrip": "glycogeen",
+          "definitie": "dierlijk koolhydraat, polymeer van glucosemoleculen; opslagstof van glucose bij dieren"
+        },
+        {
+          "begrip": "glycerol",
+          "definitie": "alcohol met drie OH-groepen per molecuul; bestanddeel van vetten: een molecuul glycerol bindt drie vetzuren"
+        },
+        {
+          "begrip": "fosfolipiden",
+          "definitie": "vetachtige stoffen waarin het element fosfor (P) is ingebouwd; celmembranen bestaan er grotendeels uit"
+        },
+        {
+          "begrip": "bouwstof",
+          "definitie": "stof waarmee een organisme zijn lichaam opbouwt, zoals cellulose voor de celwand"
+        },
+        {
+          "begrip": "reservestof",
+          "definitie": "stof die wordt opgeslagen als voorraad, zoals zetmeel als reservestof voor glucose"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "29.1",
+          "subdoel_titel": "Organisch versus anorganisch",
+          "uitleg_tekst": "Organische stoffen bevatten altijd C en H. Water, zuurstof, koolstofdioxide, stikstofgas en zouten zijn anorganisch. Ionen als nitraat, fosfaat en sulfaat leveren N, P en S om organische stoffen op te bouwen.",
+          "vragen": [
+            {
+              "id": 399,
+              "type": "multiple_choice",
+              "vraag": "Welke stof is een organische stof?",
+              "opties": [
+                "Koolstofdioxide",
+                "Water",
+                "Zetmeel",
+                "Nitraat"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Organische stoffen zijn afkomstig van organismen en bevatten altijd C én H. Zetmeel is een polysacharide uit glucose. Koolstofdioxide bevat wel C maar geen H en is een anorganisch gas; water en nitraat zijn ook anorganisch."
+            },
+            {
+              "id": 400,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke stoffen zijn anorganische stoffen?",
+              "opties": [
+                "Zuurstof (O₂)",
+                "Glucose",
+                "Sulfaationen (SO₄²⁻)",
+                "Water (H₂O)",
+                "Glycogeen"
+              ],
+              "juiste_antwoorden": [
+                0,
+                2,
+                3
+              ],
+              "uitleg": "Gassen uit de lucht, ionen uit zouten en water zijn anorganisch. Glucose en glycogeen zijn koolhydraten en dus organisch."
+            },
+            {
+              "id": 401,
+              "type": "multiple_choice",
+              "vraag": "Planten nemen nitraat- en sulfaationen op uit de bodem. Waarvoor gebruiken ze deze ionen vooral?",
+              "opties": [
+                "Om er organische stoffen zoals eiwitten mee op te bouwen",
+                "Als brandstof voor de verbranding in de mitochondriën van de wortel",
+                "Om er zetmeel en cellulose van te maken",
+                "Om de groene kleur van bladgroen te veroorzaken"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "De N en S uit nitraat en sulfaat worden ingebouwd in organische stoffen, zoals aminozuren en dus eiwitten. Zetmeel en cellulose bestaan alleen uit C, H en O, dus daar zijn deze ionen niet voor nodig."
+            },
+            {
+              "id": 402,
+              "type": "invullen",
+              "vraag": "De meest voorkomende anorganische stof in organismen is ___.",
+              "juiste_antwoord": "water",
+              "uitleg": "Cellen bestaan voor een groot deel uit water. Een persoon van 65 kg bestaat voor ongeveer 65% uit water."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "29.2",
+          "subdoel_titel": "Koolhydraten",
+          "uitleg_tekst": "Monosachariden (glucose, fructose, ribose, galactose) bestaan uit één ring. Disachariden (lactose, sacharose) uit twee. Polysachariden (zetmeel, cellulose, glycogeen, pectine, chitine) uit lange ketens. Zetmeel is reservestof, cellulose bouwstof. Het verschil zit in de manier van koppelen van de glucosemoleculen.",
+          "vragen": [
+            {
+              "id": 403,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke stoffen zijn monosachariden?",
+              "opties": [
+                "Glucose",
+                "Sacharose",
+                "Fructose",
+                "Ribose",
+                "Zetmeel"
+              ],
+              "juiste_antwoorden": [
+                0,
+                2,
+                3
+              ],
+              "uitleg": "Glucose, fructose en ribose (en galactose) bestaan uit één sacharide-ring. Sacharose is een disacharide (glucose + fructose) en zetmeel is een polysacharide."
+            },
+            {
+              "id": 404,
+              "type": "multiple_choice",
+              "vraag": "Lactose (melksuiker) is een disacharide. Uit welke monosachariden is lactose opgebouwd?",
+              "opties": [
+                "Glucose en fructose",
+                "Twee glucosemoleculen",
+                "Ribose en glucose",
+                "Galactose en glucose"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Lactose bestaat uit één galactose- en één glucosemolecuul. Glucose + fructose vormt sacharose (tafelsuiker)."
+            },
+            {
+              "id": 405,
+              "type": "volgorde",
+              "vraag": "Zet deze koolhydraten in volgorde van het aantal monosachariden per molecuul, van weinig naar veel.",
+              "opties": {
+                "A": "Glycogeen",
+                "B": "Lactose",
+                "C": "Ribose"
+              },
+              "juiste_antwoord": "1:C, 2:B, 3:A",
+              "uitleg": "Ribose is een monosacharide (één ring), lactose een disacharide (galactose + glucose) en glycogeen een polysacharide: een lange keten van glucosemoleculen."
+            },
+            {
+              "id": 406,
+              "type": "multiple_choice",
+              "vraag": "Zetmeel en cellulose zijn allebei opgebouwd uit glucose. Waardoor hebben ze toch verschillende eigenschappen?",
+              "opties": [
+                "Cellulose bevat ook stikstofatomen",
+                "De glucosemoleculen zijn op een andere manier gekoppeld",
+                "Zetmeel bestaat uit ketens van fructose in plaats van glucose",
+                "Cellulose is een disacharide en zetmeel niet"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Beide zijn polysachariden van glucose. De manier van koppelen verschilt: cellulose wordt daardoor vezelig en stevig (bouwstof), zetmeel heeft een lossere structuur (reservestof)."
+            },
+            {
+              "id": 407,
+              "type": "multiple_choice",
+              "vraag": "Wat is de functie van cellulose in een plant?",
+              "opties": [
+                "Bouwstof voor de celwand",
+                "Reservestof voor glucose",
+                "Brandstof voor de verbranding",
+                "Bestanddeel van het celmembraan"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Cellulose is vezelig en stevig en daardoor heel geschikt als bouwstof voor celwanden. Zetmeel is de reservestof; fosfolipiden vormen het celmembraan."
+            },
+            {
+              "id": 408,
+              "type": "invullen",
+              "vraag": "Glycogeen heeft in dierlijke cellen dezelfde functie als zetmeel in plantencellen. Daarom noem je glycogeen ook wel dierlijk ___.",
+              "juiste_antwoord": "zetmeel",
+              "uitleg": "Glycogeen is een lange keten van glucosemoleculen en dient als opslagstof van glucose, net als zetmeel bij planten."
+            },
+            {
+              "id": 409,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke polysachariden zijn bouwstoffen (en geen reservestoffen)?",
+              "opties": [
+                "Cellulose",
+                "Chitine",
+                "Zetmeel",
+                "Glycogeen",
+                "Pectine"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                4
+              ],
+              "uitleg": "Cellulose (celwand), chitine (celwand schimmels, skelet geleedpotigen) en pectine (middenlamel) zijn bouwstoffen. Zetmeel en glycogeen zijn opslagstoffen (reservestoffen) voor glucose."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "29.3",
+          "subdoel_titel": "Eiwitten en vetten",
+          "uitleg_tekst": "Eiwitten zijn ketens van aminozuren. Er zijn 20 aminozuren, die naast C, H en O ook N bevatten; ze verschillen in hun restgroep. Een vetmolecuul bestaat uit één glycerol en drie vetzuren (een 'harkje'). Vet is vooral brandstof, maar ook bouwstof: fosfolipiden vormen het celmembraan.",
+          "vragen": [
+            {
+              "id": 410,
+              "type": "multiple_choice",
+              "vraag": "Hoe is een vetmolecuul opgebouwd?",
+              "opties": [
+                "Drie moleculen glycerol met één vetzuur",
+                "Een keten van twintig aminozuren",
+                "Eén molecuul glycerol met drie vetzuren",
+                "Twee glucosemoleculen met een vetzuur"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Een vetmolecuul heeft één glycerol met drie lange vetzuurketens eraan: het lijkt op een harkje met drie lange tanden."
+            },
+            {
+              "id": 411,
+              "type": "invullen",
+              "vraag": "Vetachtige stoffen met het element fosfor erin, waaruit celmembranen grotendeels bestaan, heten ___.",
+              "juiste_antwoord": "fosfolipiden",
+              "uitleg": "Vetten zijn niet alleen brandstof maar ook bouwstof. Fosfolipiden zijn vetachtige stoffen met fosfor (P) en vormen het grootste deel van het celmembraan."
+            },
+            {
+              "id": 412,
+              "type": "multiple_choice",
+              "vraag": "Welk element bevatten alle aminozuren wél, maar suikers niet?",
+              "opties": [
+                "Koolstof (C)",
+                "Stikstof (N)",
+                "Zuurstof (O)",
+                "Waterstof (H)"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Aminozuren bevatten behalve C, H en O ook altijd N. Koolhydraten bestaan alleen uit C, H en O."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 30,
+      "leerdoel_titel": "Meer over eiwitten",
+      "paragraaf": "11.3",
+      "uitleg_tekst": "Een aminozuur heeft een centraal C-atoom met een aminogroep (-NH₂), een carbonzuurgroep (-COOH) en een restgroep (-R). Er zijn 20 restgroepen en dus 20 aminozuren. Korte ketens tot ongeveer 100 aminozuren heten peptiden, langere ketens eiwitten. Eiwitten hebben veel functies: bouwstof, enzym, transport, receptor, spierwerking, afweer, hormonen, bloedstolling, zenuwstelsel en noodbrandstof.",
+      "begrippen": [
+        {
+          "begrip": "aminozuren",
+          "definitie": "organische verbindingen met carboxyl-, amino- en restgroep; er zijn 20 verschillende aminozuren die de bouwstenen van alle eiwitten vormen"
+        },
+        {
+          "begrip": "aminogroep",
+          "definitie": "-NH₂-groep die aan het centrale C-atoom van een aminozuur vastzit"
+        },
+        {
+          "begrip": "carbonzuurgroep",
+          "definitie": "-COOH-groep (zuurgroep) die aan het centrale C-atoom van een aminozuur vastzit"
+        },
+        {
+          "begrip": "restgroep",
+          "definitie": "het deel (-R) dat per aminozuur verschilt; er zijn twintig verschillende restgroepen"
+        },
+        {
+          "begrip": "peptiden",
+          "definitie": "aminozuurketens met een relatief korte keten tot ongeveer 100 aminozuren"
+        },
+        {
+          "begrip": "eiwitten",
+          "definitie": "ketens van aan elkaar gekoppelde aminozuren (meer dan 100 aminozuren)"
+        },
+        {
+          "begrip": "peptidebinding",
+          "definitie": "binding tussen twee aminozuren; de aminogroep van het ene aminozuur is gebonden aan de carboxylgroep van het andere"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "30.1",
+          "subdoel_titel": "Bouw van een aminozuur",
+          "uitleg_tekst": "Aan het centrale C-atoom zitten een aminogroep (-NH₂), een carbonzuurgroep (-COOH), een H-atoom en een restgroep (-R). De restgroep bepaalt welk aminozuur het is. Alle organismen gebruiken dezelfde twintig aminozuren.",
+          "vragen": [
+            {
+              "id": 413,
+              "type": "multiple_choice",
+              "vraag": "In de figuur zie je de bouw van een aminozuur. Welk deel verschilt per aminozuur?",
+              "opties": [
+                "De aminogroep (-NH₂)",
+                "De carbonzuurgroep (-COOH)",
+                "Het centrale C-atoom",
+                "De restgroep (-R)"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Elk aminozuur heeft dezelfde aminogroep, carbonzuurgroep en centraal C-atoom. Alleen de restgroep verschilt; er zijn 20 restgroepen en dus 20 aminozuren.",
+              "afbeelding": "images/H11/11.3_fig1.jpeg"
+            },
+            {
+              "id": 414,
+              "type": "multiple_choice",
+              "vraag": "Welke groep in een aminozuur heeft de formule -COOH?",
+              "opties": [
+                "De aminogroep",
+                "De restgroep",
+                "De carbonzuurgroep",
+                "De fosfaatgroep van ATP"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "-COOH is de carbonzuurgroep, ook wel zuurgroep genoemd. De aminogroep is -NH₂.",
+              "afbeelding": "images/H11/11.3_fig1.jpeg"
+            },
+            {
+              "id": 415,
+              "type": "invullen",
+              "vraag": "De groep -NH₂ van een aminozuur heet de ___.",
+              "juiste_antwoord": "aminogroep",
+              "uitleg": "De aminogroep bevat stikstof (N). Daarom bevatten alle aminozuren stikstof."
+            },
+            {
+              "id": 416,
+              "type": "invullen",
+              "vraag": "De binding tussen de aminogroep van het ene aminozuur en de carboxylgroep (zuurgroep) van het andere heet een ___.",
+              "juiste_antwoord": "peptidebinding",
+              "uitleg": "Door peptidebindingen worden aminozuren aan elkaar gekoppeld tot peptiden en eiwitten."
+            },
+            {
+              "id": 417,
+              "type": "multiple_choice",
+              "vraag": "Alle organismen op aarde zijn opgebouwd uit dezelfde twintig aminozuren. Waarvoor is dit volgens het boek een sterk argument?",
+              "opties": [
+                "De evolutietheorie",
+                "De wet van behoud van energie",
+                "Het sleutel-slot-model",
+                "De celtheorie van planten"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Dat alle organismen dezelfde bouwstenen gebruiken, wijst op een gemeenschappelijke afstamming: een sterk argument voor de evolutietheorie."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "30.2",
+          "subdoel_titel": "Peptiden, eiwitten en hun functies",
+          "uitleg_tekst": "Het aantal en de combinatie van aminozuren bepalen welk eiwit ontstaat. Tot ongeveer 100 aminozuren: peptide; meer: eiwit. Eiwitten zijn onder andere bouwstof, enzym, transporteiwit, receptor, actine/myosine in spieren, antistof, hormoon, stollingsfactor en neurotransmitter. Eiwitten kun je niet als reserve opslaan.",
+          "vragen": [
+            {
+              "id": 418,
+              "type": "multiple_choice",
+              "vraag": "Een keten bestaat uit 60 aan elkaar gekoppelde aminozuren. Hoe noem je deze keten?",
+              "opties": [
+                "Een eiwit",
+                "Een polysacharide",
+                "Een fosfolipide",
+                "Een peptide"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Ketens tot ongeveer 100 aminozuren heten peptiden; pas bij meer dan 100 aminozuren spreek je van een eiwit."
+            },
+            {
+              "id": 419,
+              "type": "volgorde",
+              "vraag": "Zet de stappen van de vorming van een eiwit in de juiste volgorde.",
+              "opties": {
+                "A": "Er ontstaat een korte keten tot ongeveer 100 aminozuren: een peptide",
+                "B": "Aminozuren worden aan elkaar gekoppeld",
+                "C": "Losse aminozuren met elk een eigen restgroep",
+                "D": "De keten groeit tot meer dan 100 aminozuren: een eiwit"
+              },
+              "juiste_antwoord": "1:C, 2:B, 3:A, 4:D",
+              "uitleg": "Aminozuren worden aan elkaar gekoppeld tot een keten. Tot ongeveer 100 aminozuren heet die keten een peptide, daarboven een eiwit."
+            },
+            {
+              "id": 420,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke voorbeelden zijn functies van eiwitten in het lichaam?",
+              "opties": [
+                "Antistoffen voor de afweer",
+                "Actine en myosine voor spiersamentrekking",
+                "Cellulose als stevige celwand",
+                "Receptoren die chemische signalen opvangen",
+                "Glycogeen als opslag in de lever"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                3
+              ],
+              "uitleg": "Antistoffen, actine/myosine en receptoreiwitten zijn allemaal eiwitten. Cellulose en glycogeen zijn polysachariden (koolhydraten), geen eiwitten."
+            },
+            {
+              "id": 421,
+              "type": "multiple_choice",
+              "vraag": "Waarom moet je elke dag een minimale hoeveelheid eiwitten eten?",
+              "opties": [
+                "Eiwitten zijn de favoriete brandstof van cellen",
+                "Je lichaam kan geen reserve-eiwitten opslaan",
+                "Eiwitten worden in de lever omgezet in vet",
+                "Je lichaam kan zelf geen enkel aminozuur maken"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Omdat je geen reserve-eiwitten kunt opslaan (zoals wel kan met vet en glycogeen), moeten eiwitten dagelijks in voldoende mate in je voedsel zitten. Je kunt wel een deel van de aminozuren zelf maken."
+            },
+            {
+              "id": 422,
+              "type": "invullen",
+              "vraag": "De samentrekking van een spier gebeurt door het in elkaar schuiven van de eiwitten actine en ___.",
+              "juiste_antwoord": "myosine",
+              "uitleg": "Spierwerking is een van de functies van eiwitten: actine en myosine schuiven in elkaar waardoor de spier korter wordt."
+            },
+            {
+              "id": 423,
+              "type": "multiple_choice",
+              "vraag": "Wanneer gebruikt het lichaam eiwitten als energiebron?",
+              "opties": [
+                "In noodgevallen, als er geen glucose of vetten meer zijn",
+                "Altijd als eerste, nog vóórdat glucose en vetten worden gebruikt",
+                "Alleen tijdens de nacht",
+                "Alleen in spiercellen tijdens sport"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Eiwitten zijn een noodenergiebron: het lichaam gaat pas eiwitten verbranden als de koolhydraat- en vetvoorraden op zijn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 31,
+      "leerdoel_titel": "Enzymen",
+      "paragraaf": "11.4",
+      "uitleg_tekst": "Enzymen zijn eiwitten die als katalysator stofwisselingsreacties versnellen zonder zelf verbruikt te worden. Ze zijn reactiespecifiek en substraatspecifiek: het substraat past als een sleutel in een slot (enzym-substraat-complex). Enzymen werken alleen tussen een minimum en maximum van temperatuur en pH, en het best bij het optimum. Bij te hoge temperatuur of sterk afwijkende pH denatureren ze onomkeerbaar.",
+      "begrippen": [
+        {
+          "begrip": "enzym",
+          "definitie": "biokatalysator; stof die een biochemische reactie versnelt"
+        },
+        {
+          "begrip": "katalysator",
+          "definitie": "reactieversneller"
+        },
+        {
+          "begrip": "reactiespecifiek",
+          "definitie": "elke stofwisselingsreactie vereist zijn eigen enzym"
+        },
+        {
+          "begrip": "substraat",
+          "definitie": "de stof waarop een enzym specifiek werkt"
+        },
+        {
+          "begrip": "enzym-substraat-complex",
+          "definitie": "het tijdelijke geheel dat ontstaat als het substraat ruimtelijk precies in het enzym past, zoals een sleutel in een slot"
+        },
+        {
+          "begrip": "substraatspecifiek",
+          "definitie": "een enzym kan door zijn specifieke ruimtelijke structuur maar één substraat bewerken"
+        },
+        {
+          "begrip": "denatureren",
+          "definitie": "het onomkeerbaar verliezen van de structuur van een eiwit, bijvoorbeeld door te hoge temperatuur of een sterk afwijkende zuurgraad"
+        },
+        {
+          "begrip": "optimum",
+          "definitie": "de beste waarde (van temperatuur of pH) tussen minimum en maximum, waarbij een enzym het best werkt"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "31.1",
+          "subdoel_titel": "Rol en werking van enzymen",
+          "uitleg_tekst": "Zonder enzymen zouden reacties in de cel niet of veel te traag verlopen. Het substraat past in het enzym (sleutel-slot), er ontstaat een enzym-substraat-complex, de reactie wordt versneld, daarna komen ze los en is het enzym opnieuw beschikbaar. Enzymnamen eindigen meestal op -ase: amylase (zetmeel), lipase (vet), cellulase (cellulose).",
+          "vragen": [
+            {
+              "id": 424,
+              "type": "multiple_choice",
+              "vraag": "Wat gebeurt er met een enzym nadat het een reactie heeft gekatalyseerd?",
+              "opties": [
+                "Het wordt afgebroken en moet opnieuw gemaakt worden",
+                "Het wordt ingebouwd in het reactieproduct",
+                "Het komt los van het product en kan opnieuw werken",
+                "Het denatureert en wordt onwerkzaam"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Een enzym wordt zelf niet opgebruikt. Na de reactie koppelen enzym en product los en kan het enzym de reactie zoveel keer als nodig opnieuw katalyseren."
+            },
+            {
+              "id": 425,
+              "type": "invullen",
+              "vraag": "Het tijdelijke geheel van een enzym met de stof waarop het werkt, heet het enzym-___-complex.",
+              "juiste_antwoord": "substraat",
+              "uitleg": "Het substraat past ruimtelijk precies in het enzym, zoals een sleutel in een slot. Zo ontstaat het enzym-substraat-complex."
+            },
+            {
+              "id": 426,
+              "type": "multiple_choice",
+              "vraag": "Een enzym kan door zijn ruimtelijke structuur maar één stof bewerken. Hoe noem je deze eigenschap?",
+              "opties": [
+                "Reactiespecifiek",
+                "Substraatspecifiek",
+                "Temperatuurspecifiek",
+                "pH-specifiek"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Substraatspecifiek betekent dat een enzym maar op één substraat werkt. Reactiespecifiek betekent dat elke reactie haar eigen enzym nodig heeft – een verwant maar ander begrip."
+            },
+            {
+              "id": 427,
+              "type": "multiple_choice",
+              "vraag": "Er is een enzym dat glucose koppelt tot zetmeel en een ánder enzym dat zetmeel weer splitst. Welke eigenschap van enzymen laat dit zien?",
+              "opties": [
+                "Enzymen zijn temperatuurgevoelig",
+                "Enzymen worden niet verbruikt",
+                "Enzymen denatureren bij hoge pH",
+                "Enzymen zijn reactiespecifiek"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Elke stofwisselingsreactie vereist zijn eigen enzym: koppelen en splitsen zijn twee verschillende reacties, dus twee verschillende enzymen."
+            },
+            {
+              "id": 428,
+              "type": "multiple_choice",
+              "vraag": "Lipase is een enzym. Welke stof breekt lipase af?",
+              "opties": [
+                "Zetmeel",
+                "Cellulose",
+                "Vet",
+                "Eiwit"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Enzymnamen zijn meestal het substraat + -ase. Lipide = vet, dus lipase breekt vet af. Amylase breekt zetmeel (amylum) af en cellulase cellulose."
+            },
+            {
+              "id": 429,
+              "type": "invullen",
+              "vraag": "Een enzym versnelt een reactie zonder zelf verbruikt te worden. Een stof die dat doet, heet een ___ (reactieversneller).",
+              "juiste_antwoord": "katalysator",
+              "uitleg": "Enzymen zijn biokatalysatoren: ze katalyseren (versnellen) stofwisselingsreacties en zijn daarna opnieuw beschikbaar."
+            },
+            {
+              "id": 430,
+              "type": "volgorde",
+              "vraag": "Zet de stappen van de werking van een enzym in de juiste volgorde.",
+              "opties": {
+                "A": "Het substraat past in het enzym, zoals een sleutel in een slot",
+                "B": "Het enzym versnelt de chemische reactie",
+                "C": "Enzym en product koppelen los; het enzym is weer beschikbaar",
+                "D": "Er ontstaat een enzym-substraat-complex"
+              },
+              "juiste_antwoord": "1:A, 2:D, 3:B, 4:C",
+              "uitleg": "Eerst bindt het substraat aan het enzym (sleutel-slot), dan ontstaat het enzym-substraat-complex, de reactie wordt versneld en daarna komen ze los zodat het enzym opnieuw kan werken."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "31.2",
+          "subdoel_titel": "Optimale werking en denaturatie",
+          "uitleg_tekst": "Een enzym werkt tussen een minimum en maximum en het best bij het optimum. Menselijke enzymen hebben een temperatuuroptimum rond 38 °C. Pepsine in de maag heeft een pH-optimum rond 2, trypsine in de darm rond 8. Te hoge temperatuur of te sterk afwijkende pH laat het enzym denatureren: het kan het substraat dan niet meer binden.",
+          "vragen": [
+            {
+              "id": 431,
+              "type": "multiple_choice",
+              "vraag": "In de grafiek zie je de activiteit van pepsine en trypsine bij verschillende pH. Wat kun je hieruit afleiden?",
+              "opties": [
+                "Pepsine werkt het best in zuur milieu, trypsine in licht basisch milieu",
+                "Beide enzymen werken het best bij pH 7",
+                "Trypsine werkt het best in de zure maag en pepsine in de minder zure darm",
+                "Pepsine is actiever bij pH 8 dan trypsine"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Pepsine heeft zijn optimum rond pH 2 (maag, zuur) en trypsine rond pH 8 (darm). Elk enzym heeft een pH-optimum dat past bij de plek waar het werkt.",
+              "afbeelding": "images/H11/11.4_fig3.jpeg"
+            },
+            {
+              "id": 432,
+              "type": "invullen",
+              "vraag": "Als een eiwit door te hoge temperatuur onomkeerbaar zijn structuur verliest, noem je dat ___.",
+              "juiste_antwoord": "denatureren",
+              "uitleg": "Bij denatureren verliest een eiwit zijn ruimtelijke structuur. Een gedenatureerd enzym kan het substraat niet meer binden. Een voorbeeld is het koken van een ei."
+            },
+            {
+              "id": 433,
+              "type": "multiple_choice",
+              "vraag": "Je zet een menselijk enzym eerst op 70 °C en laat het daarna afkoelen tot 37 °C. Wat verwacht je?",
+              "opties": [
+                "Het enzym werkt weer optimaal zodra de temperatuur terug is op 37 °C",
+                "Het enzym werkt daarna sneller dan eerst",
+                "Het enzym werkt alleen nog bij 70 °C",
+                "Het enzym blijft onwerkzaam, omdat denaturatie onomkeerbaar is"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Boven de maximumtemperatuur denatureert het enzym. Dit is onomkeerbaar: ook na afkoelen kan het enzym het substraat niet meer binden."
+            },
+            {
+              "id": 434,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke factoren kunnen ervoor zorgen dat een enzym denatureert?",
+              "opties": [
+                "Een te hoge temperatuur",
+                "Een zuurgraad die sterk afwijkt van de normale werkomstandigheden",
+                "Te veel substraat",
+                "Een lage temperatuur net boven het minimum",
+                "Hergebruik van het enzym"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1
+              ],
+              "uitleg": "Denaturatie ontstaat door te hoge temperatuur of een te sterk afwijkende pH. Bij lage temperatuur werkt een enzym trager, maar het denatureert niet. Hergebruik is juist normaal: enzymen worden niet verbruikt."
+            },
+            {
+              "id": 435,
+              "type": "multiple_choice",
+              "vraag": "Wat betekent het optimum van een enzym?",
+              "opties": [
+                "De hoogste temperatuur waarbij het enzym nog net substraat kan binden",
+                "De waarde waarbij per tijdseenheid het meeste substraat wordt omgezet",
+                "De laagste pH waarbij het enzym nog werkt",
+                "De temperatuur waarbij het enzym denatureert"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Het optimum ligt tussen minimum en maximum en is de beste waarde: daar werkt het enzym het snelst. De hoogste temperatuur waarbij het nog werkt is het maximum."
+            },
+            {
+              "id": 436,
+              "type": "volgorde",
+              "vraag": "Zet de begrippen bij de werking van een menselijk enzym in volgorde van lage naar hoge temperatuur.",
+              "opties": {
+                "A": "Minimum: het enzym begint net te werken",
+                "B": "Maximum: het enzym werkt nog net",
+                "C": "Boven het maximum: het enzym denatureert",
+                "D": "Optimum: rond 38 °C werkt het enzym het best"
+              },
+              "juiste_antwoord": "1:A, 2:D, 3:B, 4:C",
+              "uitleg": "Tussen minimum en maximum werkt een enzym; het best bij het optimum (voor menselijke enzymen rond 38 °C). Boven het maximum denatureert het enzym onomkeerbaar."
+            },
+            {
+              "id": 437,
+              "type": "multiple_choice",
+              "vraag": "Thermofiele bacteriën leven in heetwaterbronnen. Wat verwacht je van hun enzymen?",
+              "opties": [
+                "Hun temperatuuroptimum ligt veel hoger dan 38 °C",
+                "Ze denatureren al bij temperaturen boven de 38 °C",
+                "Ze hebben geen temperatuuroptimum",
+                "Ze werken alleen bij pH 2"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Hittetolerante (thermofiele) bacteriën hebben enzymen met een veel hoger temperatuuroptimum dan menselijke enzymen, die rond 38 °C het best werken."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 32,
+      "leerdoel_titel": "ATP",
+      "paragraaf": "11.5",
+      "uitleg_tekst": "Bij dissimilatie (vooral in de mitochondriën) komt energie vrij. Die wordt tijdelijk opgeslagen door ADP om te zetten in ATP (ADP + P + energie → ATP). ATP bestaat uit adenine, ribose en drie fosfaatgroepen; de laatste fosfaatgroep zit met een energierijke binding vast. Waar energie nodig is, wordt die fosfaatgroep losgekoppeld: ATP → ADP + P + energie. ATP is zo een oplaadbare 'bio-accu'.",
+      "begrippen": [
+        {
+          "begrip": "ADP",
+          "definitie": "adenosinedifosfaat; vormt met anorganisch fosfaat en een hoeveelheid energie de energierijke binding ATP (adenosinetrifosfaat)"
+        },
+        {
+          "begrip": "ATP",
+          "definitie": "adenosinetrifosfaat; energierijke organische verbinding; als ATP omgezet wordt in ADP en P (een anorganische fosfaatgroep), komt energie vrij die in de cel gebruikt wordt"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "32.1",
+          "subdoel_titel": "Vorming en functie van ATP",
+          "uitleg_tekst": "In de mitochondriën wordt met energie uit dissimilatie ADP + P omgezet in ATP. ATP gaat naar het cytoplasma en levert elders energie, bijvoorbeeld bij het koppelen van glucose tot zetmeel.",
+          "vragen": [
+            {
+              "id": 438,
+              "type": "invullen",
+              "vraag": "Het meeste ATP wordt gevormd in de ___ van de cel.",
+              "juiste_antwoord": "mitochondriën",
+              "uitleg": "Dissimilatie, waarbij energie vrijkomt, gebeurt voornamelijk in de mitochondriën. Daar wordt met die energie ADP omgezet in ATP."
+            },
+            {
+              "id": 439,
+              "type": "invullen",
+              "vraag": "ATP is opgebouwd uit adenine, ribose en ___ fosfaatgroepen. (vul een getal in)",
+              "juiste_antwoord": "3",
+              "uitleg": "ATP = adenosinetrifosfaat: tri = drie (3). ADP (adenosinedifosfaat) heeft er twee."
+            },
+            {
+              "id": 440,
+              "type": "multiple_choice",
+              "vraag": "Waarom wordt ATP een 'bio-accu' genoemd?",
+              "opties": [
+                "Het slaat elektrische energie op, net als een accu in een telefoon",
+                "Het wordt na één keer gebruik afgebroken",
+                "Het kan steeds opnieuw energie opnemen en weer afstaan",
+                "Het levert alleen energie in de mitochondriën"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "ATP wordt opgeladen (ADP + P + energie → ATP) en ontladen (ATP → ADP + P + energie). Zo transporteert het energie naar de plek in de cel waar die nodig is."
+            },
+            {
+              "id": 441,
+              "type": "multiple_choice",
+              "vraag": "Welke reactie levert energie op voor een proces in de cel?",
+              "opties": [
+                "ADP + P → ATP",
+                "ATP → ADP + P",
+                "ADP → ATP + P",
+                "Glucose → zetmeel"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Bij het loskoppelen van de buitenste fosfaatgroep van ATP komt de energie uit de energierijke binding vrij. ADP + P → ATP kost juist energie, net als het koppelen van glucose tot zetmeel.",
+              "afbeelding": "images/H11/11.5_fig2.jpeg"
+            },
+            {
+              "id": 442,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke uitspraken over ATP zijn juist?",
+              "opties": [
+                "De energierijke binding zit bij de buitenste fosfaatgroep",
+                "ATP bevat de monosacharide ribose",
+                "ATP wordt alleen in plantencellen gemaakt",
+                "Bij het koppelen van glucose tot zetmeel wordt ATP gebruikt",
+                "ATP is een anorganische stof"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                3
+              ],
+              "uitleg": "De laatste fosfaatgroep zit met een energierijke binding vast. ATP bevat ribose (een C5-monosacharide) en is dus organisch. Alle cellen maken ATP. Opbouwreacties zoals zetmeelvorming kosten ATP."
+            },
+            {
+              "id": 443,
+              "type": "volgorde",
+              "vraag": "Zet de stappen van de energieoverdracht via ATP in de juiste volgorde.",
+              "opties": {
+                "A": "ATP gaat naar het cytoplasma",
+                "B": "Met de vrijgekomen energie wordt ADP + P omgezet in ATP",
+                "C": "Dissimilatie van glucose in het mitochondrium",
+                "D": "Op de plek waar energie nodig is: ATP → ADP + P + energie"
+              },
+              "juiste_antwoord": "1:C, 2:B, 3:A, 4:D",
+              "uitleg": "Energie uit dissimilatie wordt opgeslagen in ATP, dat naar een andere plek in de cel gaat en daar door het afsplitsen van een fosfaatgroep zijn energie weer afstaat."
+            },
+            {
+              "id": 444,
+              "type": "multiple_choice",
+              "vraag": "Wanneer gebruikt een cel ATP?",
+              "opties": [
+                "Alleen als er geen zuurstof is",
+                "Als er glucose wordt verbrand",
+                "Als de cel warmte moet afgeven om het lichaam op temperatuur te houden",
+                "Als een reactie energie kost, zoals een opbouwreactie"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "ATP wordt ingezet als een reactie energie kost, bijvoorbeeld bij het koppelen van glucosemoleculen tot zetmeel. Bij verbranding van glucose wordt juist ATP gevormd."
+            },
+            {
+              "id": 445,
+              "type": "multiple_choice",
+              "vraag": "Bij het koppelen van glucosemoleculen tot zetmeel wordt ATP gebruikt. Wanneer komt die energie weer vrij?",
+              "opties": [
+                "Meteen tijdens het koppelen, als warmte",
+                "Nooit meer: de energie is verbruikt",
+                "Als het zetmeel weer wordt afgebroken",
+                "Pas als het zetmeel in de bastvaten wordt vervoerd naar de wortels"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Opbouwreacties kosten energie (ATP), die in de chemische bindingen wordt vastgelegd. Als het zetmeel wordt afgebroken, komt die energie weer vrij."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 33,
+      "leerdoel_titel": "Dissimilatie",
+      "paragraaf": "11.6",
+      "uitleg_tekst": "Dissimilatie is de afbraak van organische stoffen waarbij energie vrijkomt, grotendeels opgeslagen in ATP. Aerobe dissimilatie (verbranding) gebruikt zuurstof: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 38ATP. Anaerobe dissimilatie (gisting) gebeurt zonder zuurstof: alcoholgisting (C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + 2ATP) en melkzuurgisting (C₆H₁₂O₆ → 2C₃H₆O₃ + 2ATP). Beide beginnen met de glycolyse. Gisting is een onvolledige afbraak en levert daarom veel minder energie op.",
+      "begrippen": [
+        {
+          "begrip": "dissimilatie",
+          "definitie": "afbraak van organische moleculen waarbij energie vrijkomt"
+        },
+        {
+          "begrip": "aerobe dissimilatie",
+          "definitie": "chemisch afbraakproces, waarbij zuurstof nodig is"
+        },
+        {
+          "begrip": "verbranding",
+          "definitie": "aerobe dissimilatie"
+        },
+        {
+          "begrip": "anaerobe dissimilatie",
+          "definitie": "gisting; chemisch afbraakproces waarbij geen zuurstof nodig is"
+        },
+        {
+          "begrip": "glycolyse",
+          "definitie": "omzetting van glucose in pyrodruivezuur; gebeurt in het cytoplasma"
+        },
+        {
+          "begrip": "alcoholgisting",
+          "definitie": "anaerobe dissimilatie waarbij glucose wordt afgebroken tot alcohol en koolstofdioxide; levert 2 ATP"
+        },
+        {
+          "begrip": "melkzuurgisting",
+          "definitie": "anaerobe dissimilatie waarbij glucose wordt afgebroken tot melkzuur; levert 2 ATP"
+        },
+        {
+          "begrip": "melkzuur",
+          "definitie": "organisch zuur, ontstaat als reststof bij de anaerobe dissimilatie in spieren en in bepaalde bacteriën"
+        },
+        {
+          "begrip": "rottingsbacteriën",
+          "definitie": "bacteriën die de eiwitten van organische resten veelal in zuurstofloze omstandigheden afbreken"
+        },
+        {
+          "begrip": "vetzuurketens",
+          "definitie": "lange koolstofketens die aan glycerol gekoppeld zijn in een vetmolecuul"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "33.1",
+          "subdoel_titel": "Aerobe dissimilatie (verbranding)",
+          "uitleg_tekst": "Glycolyse: glucose → 2 pyrodruivenzuur in het cytoplasma, zonder zuurstof, 2 ATP. Daarna wordt pyrodruivenzuur in het mitochondrium met zuurstof afgebroken tot CO₂ en H₂O. Totaal maximaal 38 ATP. De afbraak is volledig: de eindproducten zijn anorganisch en bevatten geen bruikbare chemische energie meer.",
+          "vragen": [
+            {
+              "id": 446,
+              "type": "multiple_choice",
+              "vraag": "Welke reactievergelijking hoort bij de aerobe dissimilatie van glucose?",
+              "opties": [
+                "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 38ATP",
+                "6CO₂ + 6H₂O + lichtenergie → C₆H₁₂O₆ + 6O₂",
+                "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + 2ATP",
+                "C₆H₁₂O₆ → 2C₃H₆O₃ + 2ATP"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Bij verbranding reageert glucose met zuurstof tot koolstofdioxide en water, met maximaal 38 ATP. De vergelijking met lichtenergie is fotosynthese (het spiegelbeeld!); de vergelijkingen met C₂H₅OH en C₃H₆O₃ horen bij alcoholgisting en melkzuurgisting."
+            },
+            {
+              "id": 447,
+              "type": "multiple_choice",
+              "vraag": "Waar vindt de glycolyse plaats?",
+              "opties": [
+                "In het mitochondrium",
+                "In de bladgroenkorrel",
+                "In de celkern",
+                "In het cytoplasma"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "De glycolyse (glucose → 2 pyrodruivenzuur) gebeurt in het cytoplasma en heeft geen zuurstof nodig. De verdere afbraak met zuurstof gebeurt in het mitochondrium."
+            },
+            {
+              "id": 448,
+              "type": "invullen",
+              "vraag": "De splitsing van glucose in twee moleculen pyrodruivenzuur heet de ___.",
+              "juiste_antwoord": "glycolyse",
+              "uitleg": "Glycolyse is de eerste stap van zowel verbranding als gisting. Ze levert 2 ATP op en er is geen zuurstof voor nodig."
+            },
+            {
+              "id": 449,
+              "type": "volgorde",
+              "vraag": "Zet de stappen van de aerobe dissimilatie van glucose in de juiste volgorde.",
+              "opties": {
+                "A": "Glucose wordt in het cytoplasma gesplitst in twee pyrodruivenzuur (2 ATP)",
+                "B": "Met zuurstof wordt pyrodruivenzuur in een reeks enzymreacties afgebroken",
+                "C": "Pyrodruivenzuur gaat het mitochondrium in",
+                "D": "Er ontstaan CO₂ en H₂O; in totaal maximaal 38 ATP"
+              },
+              "juiste_antwoord": "1:A, 2:C, 3:B, 4:D",
+              "uitleg": "Eerst de glycolyse in het cytoplasma, daarna de verdere afbraak met zuurstof in het mitochondrium. Eindproducten zijn CO₂ en H₂O en maximaal 38 ATP."
+            },
+            {
+              "id": 450,
+              "type": "multiple_choice",
+              "vraag": "Een cel gebruikt glycogeen als brandstof. Wat gebeurt er eerst?",
+              "opties": [
+                "Glycogeen wordt in zijn geheel direct in het mitochondrium verbrand",
+                "Enzymen splitsen het glycogeen in losse glucosemoleculen",
+                "Glycogeen wordt eerst omgezet in vet",
+                "Glycogeen wordt omgezet in melkzuur"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Polysachariden zoals zetmeel en glycogeen worden eerst door enzymen gesplitst in glucosemoleculen. Elk glucosemolecuul wordt daarna verbrand."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "33.2",
+          "subdoel_titel": "Anaerobe dissimilatie (gisting)",
+          "uitleg_tekst": "Bij alcoholgisting (gistcellen) wordt pyrodruivenzuur gesplitst in alcohol en CO₂; bij melkzuurgisting (melkzuurbacteriën, spiercellen) wordt het omgezet in melkzuur. Beide leveren alleen de 2 ATP van de glycolyse. Alcohol en melkzuur zijn organische stoffen die nog energie bevatten maar niet verder kunnen worden afgebroken: onvolledige afbraak. Toepassingen: wijn (alcoholgisting), yoghurt en zuurkool (melkzuurgisting).",
+          "vragen": [
+            {
+              "id": 451,
+              "type": "multiple_choice",
+              "vraag": "Waarom levert verbranding van glucose veel meer energie op dan gisting?",
+              "opties": [
+                "Bij gisting blijft een organische stof over die nog energie bevat",
+                "Bij gisting wordt de glycolyse overgeslagen",
+                "Bij gisting gaat alle energie als warmte verloren",
+                "Bij verbranding worden per keer meer glucosemoleculen tegelijk afgebroken"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Gisting is een onvolledige afbraak: alcohol of melkzuur bevat nog chemische energie die de cel niet kan gebruiken. Bij verbranding is de afbraak volledig tot CO₂ en H₂O. Gisting begint wél met de glycolyse."
+            },
+            {
+              "id": 452,
+              "type": "invullen",
+              "vraag": "Bij alcoholgisting levert één molecuul glucose ___ ATP op. (alleen het getal)",
+              "juiste_antwoord": "2",
+              "uitleg": "Alcoholgisting levert alleen de 2 ATP van de glycolyse. Bij het splitsen van pyrodruivenzuur in alcohol en CO₂ komt geen energie vrij."
+            },
+            {
+              "id": 453,
+              "type": "volgorde",
+              "vraag": "Zet de stappen van de alcoholgisting in een gistcel in de juiste volgorde.",
+              "opties": {
+                "A": "Pyrodruivenzuur wordt gesplitst in alcohol en koolstofdioxide",
+                "B": "De cel geeft de giftige alcohol af aan de omgeving",
+                "C": "Bij deze glycolyse ontstaan 2 ATP",
+                "D": "Glucose wordt in het cytoplasma gesplitst in twee pyrodruivenzuur"
+              },
+              "juiste_antwoord": "1:D, 2:C, 3:A, 4:B",
+              "uitleg": "Alcoholgisting begint met de glycolyse (2 ATP). Daarna wordt pyrodruivenzuur zonder energiewinst gesplitst in alcohol en CO₂. Alcohol is giftig en wordt afgegeven."
+            },
+            {
+              "id": 454,
+              "type": "multiple_choice",
+              "vraag": "Welke stoffen ontstaan bij alcoholgisting?",
+              "opties": [
+                "Melkzuur en koolstofdioxide",
+                "Koolstofdioxide en water",
+                "Alcohol en koolstofdioxide",
+                "Alcohol en zuurstof"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + 2ATP. Bij melkzuurgisting ontstaat alleen melkzuur (geen CO₂). CO₂ en water zijn de eindproducten van verbranding."
+            },
+            {
+              "id": 455,
+              "type": "multiple_choice",
+              "vraag": "Een sprinter voelt na een lange sprint zijn beenspieren 'verzuren'. Wat is de oorzaak?",
+              "opties": [
+                "Spiercellen gaan over op alcoholgisting",
+                "Door zuurstoftekort gaan spiercellen over op melkzuurgisting",
+                "Er ontstaat te veel koolstofdioxide in de spier",
+                "De enzymen in de spier denatureren door de warmte die bij inspanning vrijkomt"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Als de zuurstofaanvoer onvoldoende is, schakelen spiercellen over op melkzuurgisting. Het melkzuur heeft een ongunstig effect op de spierkracht: 'verzuren'."
+            },
+            {
+              "id": 456,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke voedingsmiddelen worden gemaakt met behulp van melkzuurgisting?",
+              "opties": [
+                "Yoghurt",
+                "Wijn",
+                "Zuurkool",
+                "Brood dat rijst door CO₂",
+                "Bier"
+              ],
+              "juiste_antwoorden": [
+                0,
+                2
+              ],
+              "uitleg": "Yoghurt (Lactobacillus bulgaricus zet lactose om in melkzuur) en zuurkool ontstaan door melkzuurgisting. Wijn en bier zijn producten van alcoholgisting door gistcellen; daarbij ontstaat ook CO₂."
+            },
+            {
+              "id": 457,
+              "type": "multiple_choice",
+              "vraag": "Waarom stopt de alcoholvorming in wijn bij een alcoholpercentage van ongeveer 10 à 12%?",
+              "opties": [
+                "Alle zuurstof in de afgesloten fles is dan helemaal verbruikt",
+                "De gistcellen gaan over op verbranding",
+                "Alcohol wordt dan weer omgezet in glucose",
+                "De gistcellen gaan dood door de giftige alcohol"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Alcohol is giftig. Bij 10 à 12% sterven de gistcellen en stopt de gisting. Sterke drank krijgt een hoger percentage door destillatie."
+            },
+            {
+              "id": 458,
+              "type": "multiple_choice",
+              "vraag": "Welke reactievergelijking hoort bij melkzuurgisting?",
+              "opties": [
+                "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + 2ATP",
+                "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 38ATP",
+                "C₆H₁₂O₆ → 2C₃H₆O₃ + 2ATP",
+                "2C₃H₆O₃ → C₆H₁₂O₆ + 2ATP"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Bij melkzuurgisting wordt glucose afgebroken tot twee moleculen melkzuur (C₃H₆O₃) en 2 ATP, zonder CO₂. Let op het verschil met alcoholgisting, waarbij ook CO₂ ontstaat."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "33.3",
+          "subdoel_titel": "Dissimilatie van vetten en eiwitten",
+          "uitleg_tekst": "Vetverbranding levert per gram iets meer dan twee keer zoveel energie als glucose. Eerst worden de vetzuurketens van de glycerol losgemaakt en in stukjes gesplitst; elk stukje wordt verwerkt zoals pyrodruivenzuur. Eiwitten worden pas verbrand als vet- en koolhydraatvoorraden op zijn. Rotting is anaerobe afbraak van eiwitten door rottingsbacteriën; daarbij ontstaan NH₃, CH₄ en H₂S.",
+          "vragen": [
+            {
+              "id": 459,
+              "type": "multiple_choice",
+              "vraag": "Waarom is vet een goede reservestof?",
+              "opties": [
+                "Het levert veel energie en is tegelijk licht",
+                "Het lost goed op in het cytoplasma",
+                "Het kan zonder enzymen worden afgebroken in het cytoplasma",
+                "Het wordt sneller verbrand dan glucose"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Vet levert per gram iets meer dan twee keer zoveel energie als glucose en is licht. Daarom wordt het in speciale vetcellen in grote voorraden opgeslagen."
+            },
+            {
+              "id": 460,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke gassen ontstaan bij rotting van eiwitten door rottingsbacteriën?",
+              "opties": [
+                "Ammoniak (NH₃)",
+                "Zuurstof (O₂)",
+                "Methaan (CH₄)",
+                "Zwavelwaterstof (H₂S)",
+                "Stikstofgas (N₂)"
+              ],
+              "juiste_antwoorden": [
+                0,
+                2,
+                3
+              ],
+              "uitleg": "Bij rotting wordt de aminogroep omgezet in ammoniak. Daarnaast ontstaan methaan en, uit zwavelhoudende aminozuren, het stinkende zwavelwaterstof (rotte eieren)."
+            },
+            {
+              "id": 461,
+              "type": "volgorde",
+              "vraag": "Zet de stappen van de vetverbranding in de juiste volgorde.",
+              "opties": {
+                "A": "Elk stukje wordt verwerkt zoals pyrodruivenzuur",
+                "B": "Een enzym maakt de vetzuurketens los van de glycerol",
+                "C": "De vetzuurketens worden in kleine stukjes gesplitst",
+                "D": "Er komt veel energie vrij die wordt vastgelegd in ATP"
+              },
+              "juiste_antwoord": "1:B, 2:C, 3:A, 4:D",
+              "uitleg": "Eerst worden de vetzuurketens van de glycerol gehaald, dan in stukjes geknipt. Elk stukje wordt verbrand zoals pyrodruivenzuur; een vetmolecuul levert 20-30 stukjes en dus veel ATP."
+            },
+            {
+              "id": 462,
+              "type": "invullen",
+              "vraag": "Anaerobe afbraak van eiwitten door bacteriën noem je ___.",
+              "juiste_antwoord": "rotting",
+              "uitleg": "Rotting is anaerobe dissimilatie van eiwitten door rottingsbacteriën. Daarbij ontstaan onder andere ammoniak, methaan en zwavelwaterstof."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 34,
+      "leerdoel_titel": "Koolstofassimilatie",
+      "paragraaf": "11.7",
+      "uitleg_tekst": "Koolstofassimilatie is de opbouw van glucose uit anorganische stoffen (CO₂ en water). Bij fotosynthese komt de energie uit licht: 6CO₂ + 6H₂O + lichtenergie → C₆H₁₂O₆ + 6O₂. Dit gebeurt in de bladgroenkorrels; bladgroen absorbeert vooral blauw-violet en rood licht en kaatst groen terug. Glucose wordt meteen omgezet in onoplosbaar zetmeel vanwege de osmotische waarde. Bij chemosynthese komt de energie uit oxidatie van anorganische stoffen, zoals bij nitriet- en nitraatbacteriën.",
+      "begrippen": [
+        {
+          "begrip": "koolstofassimilatie",
+          "definitie": "glucosevorming uit koolstofdioxide en water of een andere waterstofdonor"
+        },
+        {
+          "begrip": "chemosynthese",
+          "definitie": "koolstofassimilatie waarbij de benodigde energie wordt verkregen uit oxidatie van anorganische stoffen"
+        },
+        {
+          "begrip": "bladgroenkorrels",
+          "definitie": "chloroplasten; organellen in plantencellen waarin de fotosynthese plaatsvindt"
+        },
+        {
+          "begrip": "bladgroen",
+          "definitie": "groene kleurstof in de bladgroenkorrels die licht absorbeert"
+        },
+        {
+          "begrip": "lichtreactie",
+          "definitie": "deel van het fotosyntheseproces waarbij lichtenergie in ATP wordt vastgelegd en waterstof aan een co-enzym wordt gebonden"
+        },
+        {
+          "begrip": "donkerreactie",
+          "definitie": "fase van de fotosynthese waarin koolstofdioxide omgezet wordt in glucose met behulp van waterstof en ATP"
+        },
+        {
+          "begrip": "osmotische waarde",
+          "definitie": "osmotische druk van een oplossing wanneer deze met een semi-permeabele wand gescheiden is van het zuivere oplosmiddel (water)"
+        },
+        {
+          "begrip": "bastvaten",
+          "definitie": "transportkanalen in de bast van de plant; vervoeren organische stoffen"
+        },
+        {
+          "begrip": "nitrietbacteriën",
+          "definitie": "chemoautotrofe bacteriën; zetten ammonium om in nitriet (oxidatie) en gebruiken de daarbij vrijkomende energie voor de koolstofassimilatie"
+        },
+        {
+          "begrip": "nitraatbacteriën",
+          "definitie": "chemoautotrofe bacteriën; zetten nitriet om in nitraat (oxidatie) en gebruiken de daarbij vrijkomende energie voor de koolstofassimilatie"
+        },
+        {
+          "begrip": "nitrificatie",
+          "definitie": "omzetting van ammoniumverbindingen via nitriet in nitraat door nitrificerende bacteriën"
+        },
+        {
+          "begrip": "denitrificatie",
+          "definitie": "de omzetting van nitraat, via nitriet, in vrije stikstof"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "34.1",
+          "subdoel_titel": "Fotosynthese",
+          "uitleg_tekst": "Fotosynthese gebeurt in cellen met bladgroenkorrels. Bladgroen absorbeert blauw, violet en rood licht; groen licht wordt teruggekaatst. In de lichtreactie wordt lichtenergie in ATP vastgelegd en komt zuurstof vrij; in de donkerreactie wordt met ATP glucose uit CO₂ gevormd. Glucose wordt omgezet in zetmeel, dat 's nachts weer glucose wordt en via de bastvaten wordt vervoerd.",
+          "vragen": [
+            {
+              "id": 463,
+              "type": "multiple_choice",
+              "vraag": "Welke reactievergelijking hoort bij de fotosynthese?",
+              "opties": [
+                "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energie",
+                "6O₂ + 6H₂O + lichtenergie → C₆H₁₂O₆ + 6CO₂",
+                "C₆H₁₂O₆ + lichtenergie → 6CO₂ + 6H₂O",
+                "6CO₂ + 6H₂O + lichtenergie → C₆H₁₂O₆ + 6O₂"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Bij fotosynthese worden koolstofdioxide en water met lichtenergie omgezet in glucose en zuurstof. De vergelijking C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energie is verbranding: precies het spiegelbeeld."
+            },
+            {
+              "id": 464,
+              "type": "multiple_choice",
+              "vraag": "Waarom zijn planten groen?",
+              "opties": [
+                "Bladgroen absorbeert vooral groen licht",
+                "Bladgroen kaatst groen licht terug in plaats van het te absorberen",
+                "Groen licht levert de meeste energie voor de fotosynthese in het blad",
+                "Zetmeel in de bladeren heeft een groene kleur"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Bladgroen absorbeert vooral blauw, violet en rood licht. Groen licht wordt teruggekaatst en dat zie je: daarom is een plant groen."
+            },
+            {
+              "id": 465,
+              "type": "choose_all_that_apply",
+              "vraag": "Welk licht wordt vooral door bladgroen geabsorbeerd?",
+              "opties": [
+                "Blauw licht",
+                "Groen licht",
+                "Rood licht",
+                "Violet licht",
+                "Geel-groen licht"
+              ],
+              "juiste_antwoorden": [
+                0,
+                2,
+                3
+              ],
+              "uitleg": "Bladgroen absorbeert vooral blauw-violet en oranje-rood licht en gebruikt die energie voor de fotosynthese. Groen licht wordt teruggekaatst."
+            },
+            {
+              "id": 466,
+              "type": "multiple_choice",
+              "vraag": "Waarom zet een plantencel de gevormde glucose meteen om in zetmeel?",
+              "opties": [
+                "Opgeloste glucose zou de osmotische waarde van de cel te hoog maken",
+                "Zetmeel levert bij verbranding meer energie dan glucose",
+                "Glucose is giftig voor de bladgroenkorrels",
+                "Zetmeel kan via de bastvaten sneller naar de wortels vervoerd worden"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Glucose lost op in het cytoplasma en verhoogt de osmotische waarde, wat slecht is voor de cel. Grote, onoplosbare zetmeelmoleculen hebben daar geen invloed op. Vervoer gebeurt juist als opgeloste glucose."
+            },
+            {
+              "id": 467,
+              "type": "invullen",
+              "vraag": "Opgelost in water wordt glucose 's nachts via de ___ door de hele plant verspreid.",
+              "juiste_antwoord": "bastvaten",
+              "uitleg": "Bastvaten vervoeren organische stoffen zoals glucose. 's Nachts wordt het zetmeel in de bladeren weer omgezet in glucose voor dit transport."
+            },
+            {
+              "id": 468,
+              "type": "multiple_choice",
+              "vraag": "Wat gebeurt er in de donkerreactie van de fotosynthese?",
+              "opties": [
+                "Lichtenergie wordt in ATP vastgelegd",
+                "Zuurstof wordt opgenomen uit de lucht",
+                "Glucose wordt gevormd uit CO₂ met behulp van ATP",
+                "Zetmeel wordt in de bladgroenkorrels weer omgezet in glucose"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "In de lichtreactie wordt lichtenergie in ATP vastgelegd (en komt zuurstof vrij). In de donkerreactie wordt met die ATP en waterstof glucose uit CO₂ gemaakt."
+            },
+            {
+              "id": 469,
+              "type": "volgorde",
+              "vraag": "Zet de gebeurtenissen in een blad in de juiste volgorde, van overdag tot de volgende ochtend.",
+              "opties": {
+                "A": "Licht valt op de bladgroenkorrels; er wordt glucose gevormd",
+                "B": "Glucose wordt via de bastvaten naar andere delen van de plant vervoerd",
+                "C": "'s Nachts wordt het zetmeel weer omgezet in glucose",
+                "D": "Glucose wordt omgezet in zetmeel en opgeslagen"
+              },
+              "juiste_antwoord": "1:A, 2:D, 3:C, 4:B",
+              "uitleg": "Overdag maakt de plant glucose en slaat dit meteen op als zetmeel. 's Nachts wordt het zetmeel weer glucose, dat via de bastvaten wordt vervoerd naar bijvoorbeeld de wortels."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "34.2",
+          "subdoel_titel": "Chemosynthese",
+          "uitleg_tekst": "Bij chemosynthese gebruiken bacteriën de energie uit oxidatie van anorganische stoffen om glucose uit CO₂ te maken. Nitrietbacteriën oxideren ammoniak (NH₃) tot nitriet (NO₂⁻); nitraatbacteriën oxideren nitriet tot nitraat (NO₃⁻). Samen heten ze nitrificerende bacteriën; ze spelen een rol in de stikstofkringloop.",
+          "vragen": [
+            {
+              "id": 470,
+              "type": "multiple_choice",
+              "vraag": "Wat is het verschil tussen fotosynthese en chemosynthese?",
+              "opties": [
+                "Bij chemosynthese ontstaat geen glucose",
+                "De energiebron: licht of de oxidatie van anorganische stoffen",
+                "Chemosynthese gebeurt alleen in de bladgroenkorrels van groene planten",
+                "Bij chemosynthese is geen koolstofdioxide nodig"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Beide zijn koolstofassimilatie: er wordt glucose gemaakt uit CO₂. Bij fotosynthese komt de energie uit licht, bij chemosynthese uit chemische omzettingen (oxidatie van anorganische stoffen)."
+            },
+            {
+              "id": 471,
+              "type": "multiple_choice",
+              "vraag": "Wat doen nitrietbacteriën?",
+              "opties": [
+                "Ze oxideren nitriet tot nitraat",
+                "Ze zetten nitraat om in stikstofgas",
+                "Ze breken eiwitten af tot ammoniak",
+                "Ze oxideren ammoniak tot nitriet"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Nitrietbacteriën maken nitriet (NO₂⁻) uit ammoniak (NH₃). Nitraatbacteriën oxideren dat nitriet verder tot nitraat. Nitraat omzetten in stikstofgas is denitrificatie."
+            },
+            {
+              "id": 472,
+              "type": "volgorde",
+              "vraag": "Zet de stoffen in de volgorde waarin nitrificerende bacteriën ze omzetten.",
+              "opties": {
+                "A": "Nitriet (NO₂⁻)",
+                "B": "Ammoniak (NH₃)",
+                "C": "Nitraat (NO₃⁻)"
+              },
+              "juiste_antwoord": "1:B, 2:A, 3:C",
+              "uitleg": "Nitrietbacteriën oxideren ammoniak tot nitriet, en nitraatbacteriën oxideren nitriet tot nitraat. Dit heet nitrificatie."
+            },
+            {
+              "id": 473,
+              "type": "invullen",
+              "vraag": "Koolstofassimilatie waarbij de energie uit de oxidatie van anorganische stoffen komt, heet ___.",
+              "juiste_antwoord": "chemosynthese",
+              "uitleg": "Bij chemosynthese komt de energie niet van de zon. Nitrificerende bacteriën zijn een bekend voorbeeld."
+            },
+            {
+              "id": 474,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke uitspraken over koolstofassimilatie zijn juist?",
+              "opties": [
+                "Er wordt glucose gemaakt uit anorganische stoffen",
+                "Fotosynthese en chemosynthese zijn allebei vormen van koolstofassimilatie",
+                "Bij koolstofassimilatie komt energie vrij voor de cel",
+                "Alleen groene planten kunnen koolstofassimilatie uitvoeren",
+                "Koolstofdioxide is een uitgangsstof"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                4
+              ],
+              "uitleg": "Koolstofassimilatie is opbouw van glucose uit CO₂ (en water) en kost juist energie. Behalve planten (fotosynthese) doen ook bepaalde bacteriën het (chemosynthese)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 35,
+      "leerdoel_titel": "Voortgezette assimilatie",
+      "paragraaf": "11.8",
+      "uitleg_tekst": "Voortgezette assimilatie is de opbouw van lichaamseigen stoffen uit andere organische stoffen; het kost energie en voor elke reactie is een enzym nodig. Autotrofe planten maken uit glucose en anorganische stoffen (zoals nitraat en sulfaat) al hun stoffen: zetmeel, cellulose, fructose, sacharose, vetten, aminozuren, DNA. Heterotrofe dieren moeten organische stoffen eten en maken daaruit glycogeen, chitine, vetten en eiwitten. Essentiële aminozuren en vetzuren kunnen ze niet zelf maken.",
+      "begrippen": [
+        {
+          "begrip": "assimilatie",
+          "definitie": "aanmaak van organische stoffen; opbouwstofwisseling; anabolisme"
+        },
+        {
+          "begrip": "voortgezette assimilatie",
+          "definitie": "secundaire aanmaak van organische stoffen uit producten van de koolstofassimilatie; hierbij ontstaan vetten, eiwitten en koolhydraten"
+        },
+        {
+          "begrip": "autotroof",
+          "definitie": "in staat om energierijke organische verbindingen te maken met energie uit zonlicht of energie uit oxidatie van anorganische stoffen"
+        },
+        {
+          "begrip": "heterotroof",
+          "definitie": "niet in staat tot koolstofassimilatie"
+        },
+        {
+          "begrip": "chitine",
+          "definitie": "polysacharide uit glucose; bouwstof van de celwanden van schimmels en het uitwendig skelet van geleedpotigen"
+        },
+        {
+          "begrip": "essentiële vetzuren",
+          "definitie": "vetzuren die dieren niet zelf kunnen opbouwen en dus met het voedsel moeten opnemen, zoals linolzuur"
+        },
+        {
+          "begrip": "essentiële aminozuren",
+          "definitie": "aminozuren die de mens niet kan maken"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "35.1",
+          "subdoel_titel": "Voortgezette assimilatie bij planten",
+          "uitleg_tekst": "Planten zetten glucose om in zetmeel (opslag in aardappels, zaden, wortelstokken), cellulose (celwand), fructose, maltose, sacharose (suikerbiet), vetten (fosfolipiden, reservestof in zaden zoals pinda's) en aminozuren. Voor aminozuren zijn nitraat (stikstofbron) en sulfaat (zwavelbron) uit de bodem nodig. Bladgroen werkt niet zonder magnesium.",
+          "vragen": [
+            {
+              "id": 475,
+              "type": "multiple_choice",
+              "vraag": "Een plant groeit op een bodem zonder nitraat. Welke stof kan de plant dan niet maken?",
+              "opties": [
+                "Zetmeel",
+                "Cellulose",
+                "Aminozuren",
+                "Fosfolipiden"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Elk aminozuur bevat stikstof. Nitraat is de stikstofbron van de plant. Zetmeel en cellulose bestaan alleen uit C, H en O, en fosfolipiden bevatten wel P maar geen N; die kunnen dus zonder nitraat gemaakt worden."
+            },
+            {
+              "id": 476,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke stoffen maakt een plant door voortgezette assimilatie uit glucose?",
+              "opties": [
+                "Cellulose",
+                "Sacharose",
+                "Glycogeen",
+                "Fosfolipiden",
+                "Chitine"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                3
+              ],
+              "uitleg": "Planten maken onder andere cellulose, sacharose en fosfolipiden. Glycogeen is een dierlijke opslagstof en chitine wordt door geleedpotigen (en schimmels) gemaakt."
+            },
+            {
+              "id": 477,
+              "type": "invullen",
+              "vraag": "Planten zijn ___: ze maken glucose zelf met behulp van anorganische stoffen en zonlicht.",
+              "juiste_antwoord": "autotroof",
+              "uitleg": "Autotrofe organismen kunnen energierijke organische stoffen maken uit anorganische stoffen. Heterotrofe organismen kunnen dat niet."
+            },
+            {
+              "id": 478,
+              "type": "invullen",
+              "vraag": "De anorganische stof die een plant als zwavelbron gebruikt voor de aanmaak van aminozuren is ___.",
+              "juiste_antwoord": "sulfaat",
+              "uitleg": "Sommige aminozuren bevatten zwavel (S). Die haalt de plant uit sulfaat (SO₄²⁻) in het bodemwater. Nitraat is de stikstofbron."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "35.2",
+          "subdoel_titel": "Voortgezette assimilatie bij dieren",
+          "uitleg_tekst": "Dieren zijn heterotroof: ze nemen organische stoffen op en verwerken die tot lichaamseigen stoffen. Ze maken glycogeen (opslag in lever en spieren), chitine (uitwendig skelet van geleedpotigen), vetten (ook uit koolhydraten) en eiwitten. Essentiële vetzuren (zoals linolzuur) en acht essentiële aminozuren moeten in het voedsel zitten. Eiwitten kunnen niet worden opgeslagen.",
+          "vragen": [
+            {
+              "id": 479,
+              "type": "multiple_choice",
+              "vraag": "Waarom zijn heterotrofe organismen afhankelijk van autotrofe organismen?",
+              "opties": [
+                "Ze kunnen zelf geen organische stoffen maken uit anorganische stoffen",
+                "Ze kunnen zelf geen ATP maken",
+                "Ze hebben de zuurstof van planten nodig voor gisting",
+                "Ze kunnen helemaal geen enkele lichaamseigen stof zelf opbouwen uit voedsel"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Heterotrofe organismen kunnen geen koolstofassimilatie uitvoeren. De organische stoffen die ze nodig hebben, komen uiteindelijk van autotrofe organismen. Ze kunnen daarna wél zelf lichaamseigen stoffen opbouwen."
+            },
+            {
+              "id": 480,
+              "type": "invullen",
+              "vraag": "Aminozuren die je lichaam niet zelf kan maken en die dus in je voedsel moeten zitten, heten ___ aminozuren.",
+              "juiste_antwoord": "essentiële",
+              "uitleg": "Een deel van de twintig aminozuren is essentieel. Omdat eiwitten niet opgeslagen kunnen worden, moet je ze elke dag binnenkrijgen."
+            },
+            {
+              "id": 481,
+              "type": "multiple_choice",
+              "vraag": "Waar slaan veel dieren glycogeen op?",
+              "opties": [
+                "In de vetcellen onder de huid",
+                "In de bastvaten",
+                "In het uitwendig skelet",
+                "In de lever en de spieren"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Glycogeen wordt uit glucose gebouwd en opgeslagen in de lever en de spieren. In het uitwendig skelet van geleedpotigen zit chitine."
+            },
+            {
+              "id": 482,
+              "type": "multiple_choice",
+              "vraag": "Dieren kunnen vetten maken uit koolhydraten. Waarom hebben ze toch vet in hun voedsel nodig?",
+              "opties": [
+                "Vetten uit koolhydraten zijn giftig voor dieren",
+                "Sommige vetzuren kunnen ze niet zelf opbouwen",
+                "Glycerol kunnen dieren niet zelf maken",
+                "Vet in het voedsel is de enige bron van glucose"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Essentiële vetzuren, zoals linolzuur, moeten via het voedsel binnenkomen. Ook zijn vetten nodig om bepaalde vitamines in op te lossen, zodat ze in het bloed worden opgenomen."
+            },
+            {
+              "id": 483,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke stoffen moeten dieren kant-en-klaar uit hun voedsel halen?",
+              "opties": [
+                "Essentiële aminozuren",
+                "Glycogeen",
+                "Vitamines (op een enkele uitzondering na)",
+                "Bouwstenen van DNA",
+                "Hormonen"
+              ],
+              "juiste_antwoorden": [
+                0,
+                2,
+                3
+              ],
+              "uitleg": "Essentiële aminozuren, de meeste vitamines en de bouwstenen van DNA moeten in het voedsel zitten. Glycogeen en hormonen kunnen dieren zelf maken."
+            },
+            {
+              "id": 484,
+              "type": "multiple_choice",
+              "vraag": "Een kreeft maakt uit glucosemoleculen een polysacharide voor zijn uitwendig skelet. Welke stof is dat?",
+              "opties": [
+                "Chitine",
+                "Cellulose",
+                "Glycogeen",
+                "Pectine"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Geleedpotigen zoals insecten, kreeften en krabben maken van glucose de polysacharide chitine voor hun uitwendig skelet. Cellulose zit in celwanden van planten."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "35.3",
+          "subdoel_titel": "Belang van voortgezette assimilatie",
+          "uitleg_tekst": "Glucose is brandstof én basisstof. Met voortgezette assimilatie bouwt een organisme zijn eigen bouwstoffen, reservestoffen en hulpstoffen op. Elke assimilatiereactie kost energie (ATP) en vereist een eigen enzym.",
+          "vragen": [
+            {
+              "id": 485,
+              "type": "multiple_choice",
+              "vraag": "Welke uitspraak over voortgezette assimilatie is juist?",
+              "opties": [
+                "Het levert energie op die in ATP wordt opgeslagen",
+                "Het gebeurt alleen bij autotrofe organismen",
+                "Het kost energie en voor elke reactie is een ander enzym nodig",
+                "Het is de vorming van glucose uit koolstofdioxide en water met lichtenergie"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Alle assimilatieprocessen kosten energie. Voortgezette assimilatie gebeurt bij planten én dieren. De vorming van glucose uit CO₂ is koolstofassimilatie, niet voortgezette assimilatie."
+            },
+            {
+              "id": 486,
+              "type": "volgorde",
+              "vraag": "Zet de processen in een plant in de juiste volgorde, van CO₂ tot een eiwit.",
+              "opties": {
+                "A": "Fotosynthese: er ontstaat glucose",
+                "B": "CO₂ en water worden opgenomen",
+                "C": "Glucose wordt met nitraat en sulfaat omgezet in aminozuren",
+                "D": "Aminozuren worden gekoppeld tot eiwitten"
+              },
+              "juiste_antwoord": "1:B, 2:A, 3:C, 4:D",
+              "uitleg": "Eerst koolstofassimilatie (fotosynthese) tot glucose; daarna voortgezette assimilatie: glucose + nitraat/sulfaat → aminozuren → eiwitten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "leerdoel_id": 36,
+      "leerdoel_titel": "Het organisme als geheel",
+      "paragraaf": "11.9",
+      "uitleg_tekst": "In een plant gebeuren fotosynthese en verbranding tegelijk; de gemeten gaswisseling is het verschil. Bruto fotosynthese = netto O₂-afgifte + O₂-verbruik voor verbranding. Bij het compensatiepunt is de netto gaswisseling nul en groeit de plant niet. Een stofwisselingsproces wordt altijd begrensd door een beperkende factor (licht, CO₂, temperatuur...). Een organisme groeit in biomassa (gemeten als drooggewicht) als assimilatie groter is dan dissimilatie. Bij dieren onderscheid je basaalstofwisseling en arbeidsstofwisseling.",
+      "begrippen": [
+        {
+          "begrip": "gaswisseling",
+          "definitie": "de uitwisseling van zuurstof en koolstofdioxide tussen een organisme en zijn omgeving"
+        },
+        {
+          "begrip": "compensatiepunt",
+          "definitie": "lichtintensiteit waarbij de fotosynthese en de aerobe dissimilatie aan elkaar gelijk zijn; er vinden geen opname en afgifte van koolstofdioxide en zuurstof plaats"
+        },
+        {
+          "begrip": "beperkende factoren",
+          "definitie": "factoren die remmend werken op een fysiologisch of biologisch proces (zoals groei, ontwikkeling en populatievorming)"
+        },
+        {
+          "begrip": "biomassa",
+          "definitie": "massa van een organisme of een groep organismen"
+        },
+        {
+          "begrip": "reservestoffen",
+          "definitie": "opgeslagen stoffen (in bollen, knollen, zaden of als vet en glycogeen) die worden gebruikt als er onvoldoende energie beschikbaar is"
+        },
+        {
+          "begrip": "basaalstofwisseling",
+          "definitie": "ruststofwisseling; de minimale hoeveelheid energie die nodig is om de levensprocessen uit te voeren"
+        },
+        {
+          "begrip": "arbeidsstofwisseling",
+          "definitie": "de energie die nodig is om te werken, leren, sporten, enzovoorts"
+        },
+        {
+          "begrip": "energiebalans",
+          "definitie": "de verhouding tussen energie-inname en verbranding; wie wil afvallen moet de verbranding groter maken dan de energie-inname"
+        },
+        {
+          "begrip": "stofwisseling",
+          "definitie": "metabolisme; geheel van chemische omzettingen in (de cellen van) een organisme"
+        }
+      ],
+      "subdoelen": [
+        {
+          "subdoel_id": "36.1",
+          "subdoel_titel": "Assimilatie en dissimilatie in de plant",
+          "uitleg_tekst": "Overdag doet een plant aan fotosynthese en verbranding tegelijk. In het donker alleen verbranding (constant bij gelijke temperatuur). Bruto fotosynthese bereken je door de netto O₂-afgifte en het O₂-verbruik van de verbranding op te tellen. Bij het compensatiepunt is de netto gaswisseling nul.",
+          "vragen": [
+            {
+              "id": 487,
+              "type": "multiple_choice",
+              "vraag": "In de grafiek zie je het compensatiepunt. Wat geldt bij deze lichtintensiteit?",
+              "opties": [
+                "Er vindt geen fotosynthese plaats",
+                "Fotosynthese en verbranding zijn even groot",
+                "Er vindt geen verbranding plaats",
+                "De plant groeit het snelst, want er is genoeg licht"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Bij het compensatiepunt produceert de fotosynthese evenveel zuurstof als de verbranding verbruikt. Netto is er geen gaswisseling. De plant kan dan niet groeien.",
+              "afbeelding": "images/H11/11.9_fig1.jpeg"
+            },
+            {
+              "id": 488,
+              "type": "multiple_choice",
+              "vraag": "Waarom kun je de fotosynthese van een plant overdag niet direct meten?",
+              "opties": [
+                "Fotosynthese levert geen meetbare gassen op",
+                "Overdag is er geen gaswisseling",
+                "Fotosynthese gebeurt alleen 's nachts",
+                "Er vindt tegelijk ook verbranding plaats"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "Je meet alleen de netto gaswisseling: een deel van de zuurstof uit fotosynthese wordt meteen gebruikt voor de verbranding, en een deel van de CO₂ uit verbranding gaat weer naar de fotosynthese."
+            },
+            {
+              "id": 489,
+              "type": "invullen",
+              "vraag": "Een plant geeft overdag netto 30 mL O₂ per uur af. In het donker neemt hij 10 mL O₂ per uur op. Hoeveel mL O₂ per uur produceert de fotosynthese (bruto)? (alleen het getal)",
+              "juiste_antwoord": "40",
+              "uitleg": "De verbranding (10 mL O₂/uur) gaat overdag gewoon door. Bruto fotosynthese = netto afgifte + verbruik voor verbranding = 30 + 10 = 40 mL O₂ per uur."
+            },
+            {
+              "id": 490,
+              "type": "multiple_choice",
+              "vraag": "Bij welke lichtintensiteit in de grafiek neemt de plant netto zuurstof op?",
+              "opties": [
+                "Bij lichtintensiteiten hoger dan het compensatiepunt",
+                "Precies bij het compensatiepunt",
+                "Bij lichtintensiteiten lager dan het compensatiepunt",
+                "Alleen in het horizontale deel van de grafiek, bij veel licht"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Onder het compensatiepunt is de verbranding groter dan de fotosynthese, dus netto neemt de plant zuurstof op. Daarboven geeft de plant netto zuurstof af.",
+              "afbeelding": "images/H11/11.9_fig1.jpeg"
+            },
+            {
+              "id": 491,
+              "type": "volgorde",
+              "vraag": "Een plant krijgt steeds meer licht. Zet de situaties in de juiste volgorde, van donker naar veel licht.",
+              "opties": {
+                "A": "Compensatiepunt: geen netto gaswisseling",
+                "B": "Netto O₂-afgifte stijgt bij meer licht",
+                "C": "O₂-afgifte stijgt niet meer: CO₂ is de beperkende factor",
+                "D": "Alleen verbranding: de plant neemt netto zuurstof op"
+              },
+              "juiste_antwoord": "1:D, 2:A, 3:B, 4:C",
+              "uitleg": "In het donker is er alleen verbranding. Bij meer licht wordt het compensatiepunt bereikt, daarna geeft de plant netto zuurstof af. Uiteindelijk wordt CO₂ beperkend en stijgt de afgifte niet meer.",
+              "afbeelding": "images/H11/11.9_fig1.jpeg"
+            }
+          ]
+        },
+        {
+          "subdoel_id": "36.2",
+          "subdoel_titel": "Beperkende factoren",
+          "uitleg_tekst": "De snelheid van een stofwisselingsproces wordt altijd bepaald door een beperkende factor. Voor fotosynthese zijn lichtintensiteit, CO₂-concentratie (0,04% in de atmosfeer) en temperatuur belangrijke beperkende factoren. In het schuine deel van de grafiek is licht beperkend, in het horizontale deel de CO₂-concentratie.",
+          "vragen": [
+            {
+              "id": 492,
+              "type": "multiple_choice",
+              "vraag": "In de grafiek zie je de O₂-afgifte bij twee CO₂-concentraties. Welke factor is beperkend in het horizontale deel van de lijnen?",
+              "opties": [
+                "De CO₂-concentratie",
+                "De lichtintensiteit",
+                "De hoeveelheid bladgroen",
+                "De zuurstofconcentratie"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "In het horizontale deel helpt meer licht niet meer, maar bij een hogere CO₂-concentratie (0,06%) is de fotosynthese wél hoger. Dus is daar de CO₂-concentratie de beperkende factor.",
+              "afbeelding": "images/H11/11.9_fig3.jpeg"
+            },
+            {
+              "id": 493,
+              "type": "multiple_choice",
+              "vraag": "In het schuin oplopende deel van de grafiek liggen de twee lijnen vrijwel over elkaar. Welke factor is daar beperkend?",
+              "opties": [
+                "De CO₂-concentratie",
+                "De temperatuur",
+                "De watertoevoer",
+                "De lichtintensiteit"
+              ],
+              "juiste_antwoord": 3,
+              "uitleg": "In het schuine deel neemt de fotosynthese toe bij meer licht, en maakt extra CO₂ weinig verschil. Licht is daar dus de beperkende factor.",
+              "afbeelding": "images/H11/11.9_fig3.jpeg"
+            },
+            {
+              "id": 494,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke drie beperkende factoren voor de fotosynthese noemt het boek?",
+              "opties": [
+                "Lichtintensiteit",
+                "CO₂-concentratie",
+                "Zuurstofconcentratie",
+                "Temperatuur",
+                "Hoeveelheid glycogeen"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                3
+              ],
+              "uitleg": "Licht, CO₂-concentratie en temperatuur zijn de drie beperkende factoren voor fotosynthese. Zuurstof is een product van fotosynthese, geen grondstof; glycogeen komt in planten niet voor."
+            },
+            {
+              "id": 495,
+              "type": "multiple_choice",
+              "vraag": "Een tuinder verhoogt in zijn kas de CO₂-concentratie boven de 0,04% van de buitenlucht. Waarom doet hij dat?",
+              "opties": [
+                "CO₂ verlaagt de verbranding van de planten",
+                "Bij voldoende licht is CO₂ vaak de beperkende factor voor de fotosynthese",
+                "Meer CO₂ zorgt voor een hogere temperatuur in de kas",
+                "Planten kunnen CO₂ direct als bouwstof voor eiwitten en enzymen in het blad gebruiken"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "De lage CO₂-concentratie in de atmosfeer (0,04%) remt de fotosynthese. Bij meer CO₂ maakt de plant meer glucose en groeit hij harder."
+            },
+            {
+              "id": 496,
+              "type": "invullen",
+              "vraag": "Een factor die een stofwisselingsproces remt, noem je een ___ factor.",
+              "juiste_antwoord": "beperkende",
+              "uitleg": "Er is altijd minstens één factor die het proces remt. Los je die op, dan wordt vaak een andere factor beperkend."
+            }
+          ]
+        },
+        {
+          "subdoel_id": "36.3",
+          "subdoel_titel": "Biomassa en energiebalans",
+          "uitleg_tekst": "Een plant of dier groeit als de assimilatie groter is dan de dissimilatie: de biomassa neemt toe (gemeten als drooggewicht). Uitlopende bollen en kiemende zaden gebruiken reservestoffen en nemen in biomassa af. Bij dieren is de basaalstofwisseling de minimale energiebehoefte (geregeld door thyroxine); de arbeidsstofwisseling is de extra energie bij inspanning. De reservestoffen van de mens zijn vooral vet en een klein deel glycogeen.",
+          "vragen": [
+            {
+              "id": 497,
+              "type": "multiple_choice",
+              "vraag": "Wanneer neemt een organisme toe in biomassa?",
+              "opties": [
+                "Als de assimilatie groter is dan de dissimilatie",
+                "Als de dissimilatie groter is dan de assimilatie",
+                "Als assimilatie en dissimilatie even groot zijn",
+                "Als er alleen dissimilatie plaatsvindt"
+              ],
+              "juiste_antwoord": 0,
+              "uitleg": "Er is pas groei als er meer organische stof wordt geproduceerd dan verbruikt. Bij gelijke assimilatie en dissimilatie (het compensatiepunt bij planten) is er geen groei."
+            },
+            {
+              "id": 498,
+              "type": "invullen",
+              "vraag": "De toename van biomassa van een plant bepaal je precies door het ___ te meten.",
+              "juiste_antwoord": "drooggewicht",
+              "uitleg": "Bij het drooggewicht wordt de plant gedroogd, zodat je alleen de organische stof weegt. Water telt dan niet mee."
+            },
+            {
+              "id": 499,
+              "type": "multiple_choice",
+              "vraag": "Een tulpenbol loopt in het voorjaar ondergronds uit. Wat gebeurt er met de biomassa van de bol en de jonge plant samen?",
+              "opties": [
+                "Die neemt toe door fotosynthese in de bol",
+                "Die blijft gelijk, want de bol bevindt zich precies op het compensatiepunt",
+                "Die neemt af, omdat reservestoffen worden verbruikt zonder fotosynthese",
+                "Die neemt toe door opname van water"
+              ],
+              "juiste_antwoord": 2,
+              "uitleg": "Ondergronds is geen fotosynthese mogelijk. De plant groeit op de opgeslagen reservestoffen, die worden verbrand. De biomassa neemt daardoor af, net als bij kiemende zaden."
+            },
+            {
+              "id": 500,
+              "type": "invullen",
+              "vraag": "De minimale hoeveelheid energie die je lichaam in rust nodig heeft voor ademhaling, weefselherstel en warm houden, heet de ___.",
+              "juiste_antwoord": "basaalstofwisseling",
+              "uitleg": "De basaalstofwisseling (ruststofwisseling) hangt af van leeftijd, gewicht en geslacht en wordt geregeld door het hormoon thyroxine."
+            },
+            {
+              "id": 501,
+              "type": "multiple_choice",
+              "vraag": "Iemand wil afvallen. Wat moet er volgens de energiebalans gebeuren?",
+              "opties": [
+                "De energie-inname moet groter worden dan de verbranding",
+                "De verbranding moet groter worden dan de energie-inname",
+                "De basaalstofwisseling moet stoppen",
+                "Het lichaam moet meer glycogeen opslaan"
+              ],
+              "juiste_antwoord": 1,
+              "uitleg": "Als je meer eet dan je verbruikt, wordt het overschot opgeslagen (vooral als vet). Om af te vallen moet de energiebalans omdraaien: verbranding groter dan inname."
+            },
+            {
+              "id": 502,
+              "type": "choose_all_that_apply",
+              "vraag": "Welke uitspraken over de stofwisseling van de mens zijn juist?",
+              "opties": [
+                "Sporten verhoogt de arbeidsstofwisseling",
+                "Het grootste deel van de reservestoffen bestaat uit vet",
+                "Pubers hebben veel energie nodig om te groeien",
+                "De basaalstofwisseling is bij iedereen precies even groot",
+                "Eiwitten zijn de belangrijkste reservestof"
+              ],
+              "juiste_antwoorden": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Inspanning valt onder de arbeidsstofwisseling. De reserve bestaat vooral uit vet en een klein deel glycogeen. Groeiende kinderen en pubers hebben veel energie nodig. De basaalstofwisseling hangt af van leeftijd, gewicht en geslacht; eiwitten kun je niet opslaan."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

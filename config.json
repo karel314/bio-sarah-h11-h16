@@ -1,0 +1,258 @@
+{
+  "appId": "bio-sarah-h11-h16",
+  "title": "Bio Sarah",
+  "shortName": "Bio H11-16",
+  "subtitle": "Stofwisseling, vertering, ecologie & milieu",
+  "description": "Biologie quiz app voor Sarah — H11, H12, H15, H16",
+  "studentName": "Sarah",
+  "greeting": "Hoi Sarah! Vink je hoofdstukken aan en begin met oefenen.",
+  "lang": "nl",
+  "storageKey": "bio-sarah-h11-h16-progress",
+  "theme": {
+    "primary": "#16a34a",
+    "light": "#4ade80",
+    "dark": "#15803d",
+    "bg": "#f0fdf4",
+    "bgAccent": "#dcfce7"
+  },
+  "manifest": {
+    "name": "Bio Sarah H11-16",
+    "short_name": "Bio H11-16",
+    "description": "Biologie quiz app voor Sarah — H11, H12, H15, H16",
+    "theme_color": "#16a34a",
+    "background_color": "#f0fdf4"
+  },
+  "themeColorMeta": "#16a34a",
+  "appleMobileWebAppTitle": "Bio H11-16",
+  "gridColumns": "1fr 1fr",
+  "dataFiles": [
+    "data/vragen_H11.json",
+    "data/vragen_H12.json",
+    "data/vragen_H15.json",
+    "data/vragen_H16.json"
+  ],
+  "badges": {
+    "28": {
+      "name": "Energieomzetter",
+      "emoji": "⚡"
+    },
+    "29": {
+      "name": "Moleculenbouwer",
+      "emoji": "🧱"
+    },
+    "30": {
+      "name": "Eiwitexpert",
+      "emoji": "🥚"
+    },
+    "31": {
+      "name": "Enzymfluisteraar",
+      "emoji": "🔑"
+    },
+    "32": {
+      "name": "ATP-oplader",
+      "emoji": "🔋"
+    },
+    "33": {
+      "name": "Verbrandingsmeester",
+      "emoji": "🔥"
+    },
+    "34": {
+      "name": "Fotosynthesefan",
+      "emoji": "🌿"
+    },
+    "35": {
+      "name": "Bouwmeester",
+      "emoji": "🏗️"
+    },
+    "36": {
+      "name": "Compensatiepunter",
+      "emoji": "⚖️"
+    },
+    "37": {
+      "name": "Voedingsdeskundige",
+      "emoji": "🥦"
+    },
+    "38": {
+      "name": "Etiketlezer",
+      "emoji": "🏷️"
+    },
+    "39": {
+      "name": "Kauwkampioen",
+      "emoji": "🦷"
+    },
+    "40": {
+      "name": "Darmvlokdeskundige",
+      "emoji": "🦠"
+    },
+    "41": {
+      "name": "Reflexregelaar",
+      "emoji": "🧠"
+    },
+    "42": {
+      "name": "Biomenreiziger",
+      "emoji": "🌍"
+    },
+    "43": {
+      "name": "Tolerantietopper",
+      "emoji": "🌡️"
+    },
+    "44": {
+      "name": "Voedselwebwever",
+      "emoji": "🕸️"
+    },
+    "45": {
+      "name": "Populatieteller",
+      "emoji": "🦉"
+    },
+    "46": {
+      "name": "Kringloopkoning",
+      "emoji": "♻️"
+    },
+    "47": {
+      "name": "Successiespecialist",
+      "emoji": "🌳"
+    },
+    "48": {
+      "name": "Duurzame boer",
+      "emoji": "🚜"
+    },
+    "49": {
+      "name": "Groene-energieheld",
+      "emoji": "☀️"
+    },
+    "50": {
+      "name": "Afvalscheider",
+      "emoji": "🗑️"
+    },
+    "51": {
+      "name": "Natuurbeschermer",
+      "emoji": "🐸"
+    }
+  },
+  "correctMsgs": [
+    "Je bent een echte bio-accu vol kennis, Sarah!",
+    "Dat antwoord past als een sleutel in een slot!",
+    "Je enzymen werken op hun optimum!",
+    "38 ATP voor dit antwoord!",
+    "Fotosynthese? Jij legt kennis vast zoals een blad zonlicht!",
+    "Je zit ver boven het compensatiepunt, Sarah!",
+    "Geen gisting hier: dit was volledige verbranding van kennis!",
+    "Je beheerst de stofwisseling als een mitochondrium!",
+    "Amylase zou jaloers zijn op hoe jij dit splitst!",
+    "Die kennis is direct geresorbeerd, Sarah!",
+    "Je darmvlokken voor biologie zijn enorm!",
+    "Peristaltiek in je hersenen: alles gaat soepel door!",
+    "Je leest de stof als een voedingswaardetabel!",
+    "Gal voor vetten, jij voor biologie!",
+    "Jij bent de toppredator van dit voedselweb!",
+    "Je kennis groeit als een J-curve, Sarah!",
+    "Biologisch evenwicht: jij en de 10 horen bij elkaar!",
+    "De stikstofkringloop is rond, net als je antwoord!",
+    "Je zit midden in je tolerantiegebied: optimaal!",
+    "Van pionier naar climax: jouw kennis is volgroeid!",
+    "Mutualisme: jij hebt wat aan de stof en de stof aan jou!",
+    "Je zet kennis om als een nitraatbacterie: efficiënt!",
+    "Dit antwoord is 100% duurzaam, Sarah!",
+    "Groene energie: jij straalt van de kennis!",
+    "Geen versnippering in jouw kennis: alles hangt samen!",
+    "Je kennis is hernieuwbaar: hij raakt nooit op!",
+    "Biologische bestrijding van foute antwoorden: geslaagd!",
+    "Glycolyse, verbranding, 38 ATP: jij snapt het hele verhaal!",
+    "Je enzymen zijn substraatspecifiek: ze kiezen precies het goede antwoord!",
+    "Dat antwoord was netto productie, geen verlies!",
+    "Je bent een producent van goede antwoorden, Sarah!",
+    "Dit antwoord is direct in je bloed opgenomen: perfecte resorptie!",
+    "Microvilli vol kennis: wat een oppervlak!",
+    "Je voedselweb van kennis zit stevig in elkaar!",
+    "Je denkt als een reducent: alles netjes terug in de kringloop!",
+    "Dat antwoord heeft een hoge draagkracht, Sarah!",
+    "Echte climaxkennis: stabiel en soortenrijk!",
+    "Je scheidt de antwoorden net zo goed als je afval!",
+    "Ecoduct van kennis: alle feiten zijn verbonden!",
+    "Je zit boven het compensatiepunt: je kennis groeit!",
+    "Bladgroen absorbeert licht, jij absorbeert biologie!"
+  ],
+  "wrongMsgs": [
+    "Even een gedenatureerd enzym, Sarah. Maar jij herstelt wél!",
+    "Dat was melkzuurgisting: weinig energie. Probeer nog eens!",
+    "Onder het compensatiepunt... maar er komt meer licht aan!",
+    "Die sleutel paste net niet in het slot.",
+    "Dat antwoord is nog niet helemaal verteerd, Sarah.",
+    "Even de maagportier dicht, maar hij gaat zo weer open!",
+    "Oeps, dat is in de dikke darm beland in plaats van de dunne!",
+    "Die kennis moet nog even emulgeren.",
+    "Je zit net buiten je tolerantiegebied, maar dat schuift wel op!",
+    "Dat was een kantelpunt de verkeerde kant op!",
+    "Even een J-curve met een stippellijn... de volgende stijgt weer!",
+    "Die stikstof is even uitgespoeld, Sarah.",
+    "Een pioniersoort begint ook klein: jij groeit wel door!",
+    "Er is altijd een beperkende factor. Nu weet je welke!",
+    "Dat antwoord was niet duurzaam: probeer een hernieuwbaar antwoord!",
+    "Even een versnipperd leefgebied in je geheugen.",
+    "Ook een voedselweb heeft soms een losse draad, Sarah.",
+    "Dat antwoord hoopt zich op... in de rode vragen. Je komt terug!",
+    "Dat was anaeroob: weinig energie. Even ademhalen en door!",
+    "Die kennis zit nog in de maag; de dunne darm volgt zo!",
+    "Oeps, alcoholgisting in plaats van melkzuurgisting!",
+    "Dat antwoord is nog niet geëmulgeerd, Sarah.",
+    "Even een monocultuur in je hoofd; voeg wat variatie toe!",
+    "Dat antwoord was niet selectief genoeg.",
+    "Even resistent tegen het goede antwoord, maar dat slijt!",
+    "De pijl in je voedselweb wees net de verkeerde kant op.",
+    "Een beperkende factor! Volgende keer meer licht erop.",
+    "Dat antwoord is weggelekt uit de stikstofkringloop.",
+    "Even zure neerslag op je antwoord, Sarah. Het klaart op!",
+    "Geen zorgen: secundaire successie gaat altijd sneller!",
+    "Je zat net onder je optimum, maar binnen je tolerantiegebied!",
+    "Dat was fossiele kennis; tijd voor hernieuwbare!",
+    "Oeps! Lees de uitleg en je kringloop is weer rond.",
+    "Bijna! Je compensatiepunt komt eraan, Sarah.",
+    "Even een stippellijn in je J-curve. Je klimt zo weer!"
+  ],
+  "resultsMsgs": {
+    "perfect": [
+      "Perfecte score! Je stofwisseling draait op 38 ATP, Sarah!",
+      "100%! Jij bent de climax van dit ecosysteem!"
+    ],
+    "great": [
+      "Uitstekend, Sarah! Je zit bijna op je optimum!",
+      "Geweldig! Nog een paar enzymen bijschaven en het is perfect."
+    ],
+    "good": [
+      "Goed bezig! Je kennis groeit netjes als een S-curve.",
+      "Prima score, Sarah! Nog wat extra fotosynthese en je bent er."
+    ],
+    "okay": [
+      "Een goede start! Herhaal de begrippen met de flashcards.",
+      "Je bent op weg, Sarah! Elke kringloop begint met één stap."
+    ],
+    "low": [
+      "Niet getreurd! Ook een pionierecosysteem begint kaal. Probeer de flashcards!",
+      "Dit is je startpunt, Sarah. Lees de uitleg en groei door!"
+    ]
+  },
+  "confettiColors": [
+    "#16a34a",
+    "#4ade80",
+    "#f59e0b",
+    "#ec4899",
+    "#3b82f6",
+    "#a855f7"
+  ],
+  "uiStrings": {
+    "correct": "Goed!",
+    "wrong": "Helaas, fout!",
+    "next": "Volgende",
+    "seeResults": "Bekijk resultaten",
+    "stop": "Stoppen",
+    "confirmStop": "Wil je de quiz stoppen? Je voortgang wordt opgeslagen.",
+    "confirmReset": "Weet je zeker dat je alle voortgang voor dit hoofdstuk wilt wissen?",
+    "noProgress": "Begin met een quiz om je voortgang te zien!",
+    "typeLabels": {
+      "multiple_choice": "Meerkeuze",
+      "choose_all_that_apply": "Meerdere antwoorden",
+      "invullen": "Invullen",
+      "volgorde": "Volgorde"
+    }
+  }
+}
